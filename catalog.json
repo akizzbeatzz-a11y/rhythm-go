@@ -947,17 +947,8 @@
       "name": "Electric Anatolia",
       "shelf": "Side Routes",
       "range": "170–175",
-      "description": "Electric saz, fuzz guitars and hypnotic Turkish grooves. Anatolian psychedelic records meet contemporary psych, dub and electronics, from dusty originals to late-night reinterpretations.",
+      "description": "Electric saz, warm basslines and groove-led Anatolian psychedelia. Modern Turkish psych, soulful funk and Eastern Mediterranean grooves, with a few carefully chosen vintage roots.",
       "tracks": [
-        {
-          "title": "Gurbet",
-          "artist": "Derya Yıldırım & Grup Şimşek",
-          "bpm": 86,
-          "id": "51S7Q1z3UFKyS9hEmvJIAU",
-          "source": "https://songbpm.com/@derya-yildirim-grup-simsek/gurbet",
-          "durationSeconds": 247,
-          "review": "candidate"
-        },
         {
           "title": "Badi Sabah Olmadan",
           "artist": "Altin Gün",
@@ -965,115 +956,28 @@
           "id": "0clHX7YnFCB2prSGUKIXOs",
           "source": "https://songbpm.com/@altin-gun/badi-sabah-olmadan-qqqnb",
           "durationSeconds": 283,
-          "review": "candidate"
+          "review": "candidate",
+          "durationSource": "https://open.spotify.com/embed/track/0clHX7YnFCB2prSGUKIXOs"
         },
         {
-          "title": "Olam Boyun Kurbanı",
-          "artist": "Mustafa Özkent",
+          "title": "Kürk",
+          "artist": "Derya Yıldırım & Grup Şimşek",
+          "id": "0uT0ZFSxhGjnQWzEfkrcsP",
           "bpm": 172,
-          "id": "5lHAt12xIOf91eX22WhpDm",
-          "source": "https://songbpm.com/@mustafa-ozkent/olam-boyun-kurbani",
-          "durationSeconds": 204,
-          "review": "candidate"
+          "durationSeconds": 240,
+          "source": "https://songdata.io/track/0uT0ZFSxhGjnQWzEfkrcsP/Krk-by-Derya-Yldrm-Grup-imek",
+          "review": "candidate",
+          "durationSource": "https://open.spotify.com/embed/track/0uT0ZFSxhGjnQWzEfkrcsP"
         },
         {
-          "title": "Akrebin Gözleri",
-          "artist": "Erkin Koray",
-          "bpm": 172,
-          "id": "6bhpqDXLS2yiAyhUnTV69b",
-          "source": "https://songbpm.com/@erkin-koray/akrebin-gozleri-d316e79b-a42d-4d08-8915-43a4cfaffa6c",
-          "durationSeconds": 424,
-          "review": "candidate"
-        },
-        {
-          "title": "Aman Tertip Can Tertip",
-          "artist": "Ersen ve Dadaşlar",
-          "bpm": 87,
-          "id": "1LNRTpfRhdiDHi3NaylOqO",
-          "source": "https://songbpm.com/@ersen-ve-dadaslar/aman-tertip-can-tertip-b57zm",
-          "durationSeconds": 294,
-          "review": "candidate"
-        },
-        {
-          "title": "Mehmet Emmi",
-          "artist": "Edip Akbayram",
-          "bpm": 85,
-          "id": "2h8X75MEAAAkGKSBlKcB4G",
-          "source": "https://songbpm.com/@edip-akbayram/mehmet-emmi",
-          "durationSeconds": 301,
-          "review": "candidate"
-        },
-        {
-          "title": "Daha Neler",
-          "artist": "Moğollar",
-          "bpm": 172,
-          "id": "358x1rWqquuGtsKQPPd5PQ",
-          "source": "https://songbpm.com/@mogollar/daha-neler-vrfop",
-          "durationSeconds": 239,
-          "review": "candidate"
-        },
-        {
-          "title": "Nasıl? Ne Zaman",
-          "artist": "Hardal",
-          "bpm": 85,
-          "id": "69GgtDhk0zerzH1wGxTGav",
-          "source": "https://songbpm.com/@hardal/nasil-ne-zaman-DKxLO3MY1d",
-          "durationSeconds": 356,
-          "review": "candidate"
-        },
-        {
-          "title": "Esmerim Güzelim",
-          "artist": "Altin Gün",
-          "bpm": 86,
-          "id": "06VY4IXJO8SJwpZGu6f5xb",
-          "source": "https://songbpm.com/@altin-gun/esmerim-guzelim-PFI1oId36f",
-          "durationSeconds": 152,
-          "review": "candidate"
-        },
-        {
-          "title": "Krallar",
-          "artist": "Erkin Koray",
-          "bpm": 171,
-          "id": "04AQmnGTetvDTyI23I1UKP",
-          "source": "https://songbpm.com/@erkin-koray/krallar-simg3",
-          "durationSeconds": 237,
-          "review": "candidate"
-        },
-        {
-          "title": "Yağmur",
-          "artist": "Rana Alagöz",
-          "bpm": 87,
-          "id": "6PDxPqRgJOdSUVupSiQ9lM",
-          "source": "https://songbpm.com/@rana-alagoz/yagmur-aF9gp0rYWu",
-          "durationSeconds": 179,
-          "review": "candidate"
-        },
-        {
-          "title": "Vurulmuşum",
-          "artist": "Fikret Kızılok",
-          "bpm": 173,
-          "id": "1WnaJFLO0WDPLoNiEfhZ0i",
-          "source": "https://songbpm.com/@fikret-kizilok/vurulmusum-wBXIpIewKY",
-          "durationSeconds": 188,
-          "review": "candidate"
-        },
-        {
-          "title": "Hasretinle Yandı Gönlüm",
-          "artist": "Edip Akbayram",
-          "bpm": 172,
-          "id": "6skxveKIEYKUGusCkstPJb",
-          "source": "https://songbpm.com/@edip-akbayram/hasretinle-yandi-gonlum-a8c7242b-7f77-4011-ab2f-f7dd2a5272f4",
-          "durationSeconds": 283,
-          "review": "candidate"
-        },
-        {
-          "title": "Ellerim Böyle Boş",
-          "artist": "Mustafa Özkent",
-          "bpm": 175,
-          "id": "5ONDGvVbzy7Gc2mAfd2Qpz",
-          "source": "https://songbpm.com/@mustafa-ozkent/ellerim-boyle-bos-D0xzTFwxLP",
-          "durationSeconds": 170,
-          "review": "candidate"
+          "title": "Alpis",
+          "artist": "Sababa 5",
+          "bpm": 170,
+          "id": "2YgJ22NMYnwUPzbsXjMvBO",
+          "source": "https://songbpm.com/@sababa-5/alpis-3S0U7SXzk1",
+          "durationSeconds": 198,
+          "review": "candidate",
+          "durationSource": "https://open.spotify.com/embed/track/2YgJ22NMYnwUPzbsXjMvBO"
         },
         {
           "title": "Rakıya Su Katamam",
@@ -1082,97 +986,98 @@
           "id": "09ldATBEMsCivAZITkwAkZ",
           "source": "https://songbpm.com/@altin-gun/rakiya-su-katamam-421Xt7qS4E",
           "durationSeconds": 220,
-          "review": "candidate"
+          "review": "candidate",
+          "durationSource": "https://open.spotify.com/embed/track/09ldATBEMsCivAZITkwAkZ"
         },
         {
-          "title": "Melek misin",
-          "artist": "Erkin Koray",
-          "bpm": 172,
-          "id": "5CHSY9vzeutv4Lsle0LfHT",
-          "source": "https://songbpm.com/@erkin-koray/melek-misin-FrAiOXekw5",
-          "durationSeconds": 273,
-          "review": "candidate"
+          "title": "Dehliz",
+          "artist": "Kit Sebastian",
+          "id": "6xJEd7HQJs7Zheuv7dwicL",
+          "bpm": 170,
+          "durationSeconds": 226,
+          "source": "https://songdata.io/track/6xJEd7HQJs7Zheuv7dwicL/Dehliz-by-Kit-Sebastian",
+          "review": "candidate",
+          "durationSource": "https://open.spotify.com/embed/track/6xJEd7HQJs7Zheuv7dwicL"
         },
         {
-          "title": "Yürüyorum Dalgalar Üstünde",
-          "artist": "Hardal",
-          "bpm": 175,
-          "id": "0aNsJ1sORLLiUtMAl61gWK",
-          "source": "https://songbpm.com/@hardal/yuruyorum-dalgalar-ustunde",
-          "durationSeconds": 317,
-          "review": "candidate"
-        },
-        {
-          "title": "Yaşamak İstemem",
-          "artist": "Kurtalan Ekspres",
-          "bpm": 172,
-          "id": "6KSIDdTXj1zODebwPor0tf",
-          "source": "https://songbpm.com/@kurtalan-ekspres/yasamak-istemem",
-          "durationSeconds": 305,
-          "review": "candidate"
-        },
-        {
-          "title": "Aşkolsun Sana Çocuk",
-          "artist": "Edip Akbayram",
+          "title": "Kirpiklerini Ok Eyle",
+          "artist": "Ouzo Bazooka",
+          "id": "3cf9Qoo9y2w1sJguZSpaxs",
           "bpm": 173,
-          "id": "2U3YkqGMtIqmf5qgsfRYvh",
-          "source": "https://songbpm.com/@edip-akbayram/askolsun-sana-cocuk-lrMtPDKBg5",
-          "durationSeconds": 131,
-          "review": "candidate"
+          "durationSeconds": 262,
+          "source": "https://songdata.io/track/3cf9Qoo9y2w1sJguZSpaxs/Kirpiklerini-Ok-Eyle-by-Ouzo-Bazooka",
+          "review": "candidate",
+          "durationSource": "https://open.spotify.com/embed/track/3cf9Qoo9y2w1sJguZSpaxs"
         },
         {
-          "title": "Tek Başına",
+          "title": "Krallar",
           "artist": "Erkin Koray",
           "bpm": 171,
-          "id": "0CrzShyasw5dgt2mZoYAxW",
-          "source": "https://songbpm.com/@erkin-koray/tek-basina-F3CjJ1POmo",
-          "durationSeconds": 297,
-          "review": "candidate"
+          "id": "04AQmnGTetvDTyI23I1UKP",
+          "source": "https://songbpm.com/@erkin-koray/krallar-simg3",
+          "durationSeconds": 237,
+          "review": "candidate",
+          "durationSource": "https://open.spotify.com/embed/track/04AQmnGTetvDTyI23I1UKP"
         },
         {
-          "title": "Leylim Ley",
-          "artist": "Altin Gün",
+          "title": "Ellerim Böyle Boş",
+          "artist": "Mustafa Özkent",
           "bpm": 175,
-          "id": "03pNU0pdaTcSTfbl7ftdXy",
-          "source": "https://songbpm.com/@altin-gun/leylim-ley-DpbiX_Bq2U",
-          "durationSeconds": 255,
-          "review": "candidate"
+          "id": "5ONDGvVbzy7Gc2mAfd2Qpz",
+          "source": "https://songbpm.com/@mustafa-ozkent/ellerim-boyle-bos-D0xzTFwxLP",
+          "durationSeconds": 170,
+          "review": "candidate",
+          "durationSource": "https://open.spotify.com/embed/track/5ONDGvVbzy7Gc2mAfd2Qpz"
         },
         {
-          "title": "Oyun",
-          "artist": "Kirkbinsinek",
-          "bpm": 172,
-          "id": "69fCMmL1HSM5cH5SJN0Zcc",
-          "source": "https://songbpm.com/@kirkbinsinek/oyun",
-          "durationSeconds": 286,
-          "review": "candidate"
+          "title": "Zenith",
+          "artist": "Sababa 5",
+          "bpm": 87,
+          "id": "7bGyfg5oKEd1JcipKnBng6",
+          "source": "https://songbpm.com/@sababa-5/zenith-wj6pl",
+          "durationSeconds": 204,
+          "review": "candidate",
+          "durationSource": "https://open.spotify.com/embed/track/7bGyfg5oKEd1JcipKnBng6"
         },
         {
-          "title": "Crying Game",
-          "artist": "Nekropsi",
-          "bpm": 173,
-          "id": "69frMYB2LCpdZwRNnTB3Bg",
-          "source": "https://songbpm.com/@nekropsi/crying-game-VadnqxhVe7",
-          "durationSeconds": 166,
-          "review": "candidate"
+          "title": "Gurbet",
+          "artist": "Derya Yıldırım & Grup Şimşek",
+          "bpm": 86,
+          "id": "51S7Q1z3UFKyS9hEmvJIAU",
+          "source": "https://songbpm.com/@derya-yildirim-grup-simsek/gurbet",
+          "durationSeconds": 247,
+          "review": "candidate",
+          "durationSource": "https://open.spotify.com/embed/track/51S7Q1z3UFKyS9hEmvJIAU"
         },
         {
-          "title": "Aynı Bokun Mavisi",
-          "artist": "Lalalar",
+          "title": "Elegy for Love",
+          "artist": "Kit Sebastian",
           "bpm": 170,
-          "id": "0YgWa07NJvzxbvEFaqphCe",
-          "source": "https://songbpm.com/@lalalar/ayni-bokun-mavisi-SOCCXEG6mF",
-          "durationSeconds": 265,
-          "review": "candidate"
+          "id": "6fyAYtlwjVS3Je7O3yohDA",
+          "source": "https://songbpm.com/@kit-sebastian/elegy-for-love-6c4hSBYWvN",
+          "durationSeconds": 218,
+          "review": "candidate",
+          "durationSource": "https://open.spotify.com/embed/track/6fyAYtlwjVS3Je7O3yohDA"
         },
         {
-          "title": "Kurt Kapma",
-          "artist": "Baba Zula",
-          "bpm": 170,
-          "id": "7ES3WVYHl4umo9MiWFAPUY",
-          "source": "https://songbpm.com/@baba-zula/kurt-kapma-Uqo2HtqQXO",
-          "durationSeconds": 193,
-          "review": "candidate"
+          "title": "Esmerim Güzelim",
+          "artist": "Altin Gün",
+          "bpm": 86,
+          "id": "06VY4IXJO8SJwpZGu6f5xb",
+          "source": "https://songbpm.com/@altin-gun/esmerim-guzelim-PFI1oId36f",
+          "durationSeconds": 152,
+          "review": "candidate",
+          "durationSource": "https://open.spotify.com/embed/track/06VY4IXJO8SJwpZGu6f5xb"
+        },
+        {
+          "title": "Yapamam",
+          "artist": "Palmiyeler",
+          "bpm": 85,
+          "id": "39bSb5uL7q17IqxSV3ZGQ5",
+          "source": "https://songbpm.com/@palmiyeler/yapamam",
+          "durationSeconds": 141,
+          "review": "candidate",
+          "durationSource": "https://open.spotify.com/embed/track/39bSb5uL7q17IqxSV3ZGQ5"
         },
         {
           "title": "Şerefe",
@@ -1181,34 +1086,118 @@
           "id": "1o1gqd9NoDMv9KtEpc2D2Y",
           "source": "https://songbpm.com/@gaye-su-akyol/serefe-Xu7peqSKTX",
           "durationSeconds": 314,
-          "review": "candidate"
+          "review": "candidate",
+          "durationSource": "https://open.spotify.com/embed/track/1o1gqd9NoDMv9KtEpc2D2Y"
         },
         {
-          "title": "Şehristan",
-          "artist": "Orient Expressions",
+          "title": "Stella Marina",
+          "artist": "Charif Megarbane",
+          "id": "0mCStXXwCdaHBAzUf0gdSf",
+          "bpm": 172,
+          "durationSeconds": 169,
+          "source": "https://songdata.io/track/0mCStXXwCdaHBAzUf0gdSf/Stella-Marina-by-Charif-Megarbane",
+          "review": "candidate",
+          "durationSource": "https://open.spotify.com/embed/track/0mCStXXwCdaHBAzUf0gdSf"
+        },
+        {
+          "title": "Black Iris",
+          "artist": "Sven Wunder",
           "bpm": 170,
-          "id": "15ZnCLphx5XQClWiGKPOKQ",
-          "source": "https://songbpm.com/@orient-expressions/sehristan-gyfugV_7Y0",
-          "durationSeconds": 317,
-          "review": "candidate"
+          "id": "4Asjh3eFjarqyIdJjbgS2s",
+          "source": "https://songdata.io/track/4Asjh3eFjarqyIdJjbgS2s/Black-Iris-by-Sven-Wunder",
+          "review": "candidate",
+          "durationSeconds": 173,
+          "durationSource": "https://open.spotify.com/embed/track/4Asjh3eFjarqyIdJjbgS2s"
         },
         {
-          "title": "Hologram - Islandman Remix",
-          "artist": "Gaye Su Akyol",
-          "bpm": 174,
-          "id": "08y1pOjlbz9dgC4OrTbDKD",
-          "source": "https://songbpm.com/@gaye-su-akyol/hologram-islandman-remix-btr5w",
-          "durationSeconds": 280,
-          "review": "candidate"
+          "title": "Olam Boyun Kurbanı",
+          "artist": "Mustafa Özkent",
+          "bpm": 172,
+          "id": "5lHAt12xIOf91eX22WhpDm",
+          "source": "https://songbpm.com/@mustafa-ozkent/olam-boyun-kurbani",
+          "durationSeconds": 204,
+          "review": "candidate",
+          "durationSource": "https://open.spotify.com/embed/track/5lHAt12xIOf91eX22WhpDm"
         },
         {
-          "title": "Istanbul Lockdown",
-          "artist": "islandman",
+          "title": "Daha Neler",
+          "artist": "Moğollar",
+          "bpm": 172,
+          "id": "358x1rWqquuGtsKQPPd5PQ",
+          "source": "https://songbpm.com/@mogollar/daha-neler-vrfop",
+          "durationSeconds": 239,
+          "review": "candidate",
+          "durationSource": "https://open.spotify.com/embed/track/358x1rWqquuGtsKQPPd5PQ"
+        },
+        {
+          "title": "Akrebin Gözleri",
+          "artist": "Erkin Koray",
+          "bpm": 172,
+          "id": "6bhpqDXLS2yiAyhUnTV69b",
+          "source": "https://songbpm.com/@erkin-koray/akrebin-gozleri-d316e79b-a42d-4d08-8915-43a4cfaffa6c",
+          "durationSeconds": 420,
+          "review": "candidate",
+          "durationSource": "https://open.spotify.com/embed/track/6bhpqDXLS2yiAyhUnTV69b"
+        },
+        {
+          "title": "Leylim Ley",
+          "artist": "Altin Gün",
+          "bpm": 175,
+          "id": "03pNU0pdaTcSTfbl7ftdXy",
+          "source": "https://songbpm.com/@altin-gun/leylim-ley-DpbiX_Bq2U",
+          "durationSeconds": 255,
+          "review": "candidate",
+          "durationSource": "https://open.spotify.com/embed/track/03pNU0pdaTcSTfbl7ftdXy"
+        },
+        {
+          "title": "Mega Hafıza 2",
+          "artist": "Elektro Hafiz, Grup Ses",
           "bpm": 85,
-          "id": "4XB2UcddsRYiQedupgacNP",
-          "source": "https://songbpm.com/@islandman/istanbul-lockdown-05YuUh_Zjp",
-          "durationSeconds": 264,
-          "review": "candidate"
+          "id": "4qiec4nOjCzIBBP052h3CZ",
+          "source": "https://songbpm.com/@elektro-hafiz/mega-hafiza-2-tqXP1USEJQ",
+          "durationSeconds": 181,
+          "review": "candidate",
+          "durationSource": "https://open.spotify.com/embed/track/4qiec4nOjCzIBBP052h3CZ"
+        },
+        {
+          "title": "Aynı Bokun Mavisi",
+          "artist": "Lalalar",
+          "bpm": 170,
+          "id": "0YgWa07NJvzxbvEFaqphCe",
+          "source": "https://songbpm.com/@lalalar/ayni-bokun-mavisi-SOCCXEG6mF",
+          "durationSeconds": 265,
+          "review": "candidate",
+          "durationSource": "https://open.spotify.com/embed/track/0YgWa07NJvzxbvEFaqphCe"
+        },
+        {
+          "title": "Kurt Kapma",
+          "artist": "Baba Zula",
+          "bpm": 170,
+          "id": "7ES3WVYHl4umo9MiWFAPUY",
+          "source": "https://songbpm.com/@baba-zula/kurt-kapma-Uqo2HtqQXO",
+          "durationSeconds": 193,
+          "review": "candidate",
+          "durationSource": "https://open.spotify.com/embed/track/7ES3WVYHl4umo9MiWFAPUY"
+        },
+        {
+          "title": "Perperişan",
+          "artist": "Ko Shin Moon, Mabel Matiz",
+          "bpm": 170,
+          "id": "4no8tKeKhCWOCWwSW6slsk",
+          "source": "https://songbpm.com/@ko-shin-moon/perperisan-n7m8c",
+          "durationSeconds": 212,
+          "review": "candidate",
+          "durationSource": "https://open.spotify.com/embed/track/4no8tKeKhCWOCWwSW6slsk"
+        },
+        {
+          "title": "Ya Hiah",
+          "artist": "Sababa 5, Shiran Tzfira",
+          "bpm": 171,
+          "id": "6wi4Xd1tbzBReEMSMQy0W8",
+          "source": "https://songbpm.com/@sababa-5/ya-hiah-I1B3hZqwwB",
+          "durationSeconds": 281,
+          "review": "candidate",
+          "durationSource": "https://open.spotify.com/embed/track/6wi4Xd1tbzBReEMSMQy0W8"
         },
         {
           "title": "Ala Geyik",
@@ -1217,16 +1206,28 @@
           "id": "3g53KBsgAxPefitoHQv3OG",
           "source": "https://songbpm.com/@islandman/ala-geyik-ouufu",
           "durationSeconds": 337,
-          "review": "candidate"
+          "review": "candidate",
+          "durationSource": "https://open.spotify.com/embed/track/3g53KBsgAxPefitoHQv3OG"
         },
         {
-          "title": "Analog Anadolu - Dub Version",
-          "artist": "Baba Zula",
-          "bpm": 170,
-          "id": "5QKUCn01ZU03PjdoiO7IYN",
-          "source": "https://songbpm.com/@baba-zula/analog-anadolu---dub-version-CTA8PHKhdF",
-          "durationSeconds": 620,
-          "review": "candidate"
+          "title": "Hologram - Islandman Remix",
+          "artist": "Gaye Su Akyol, islandman",
+          "bpm": 174,
+          "id": "08y1pOjlbz9dgC4OrTbDKD",
+          "source": "https://songbpm.com/@gaye-su-akyol/hologram-islandman-remix-btr5w",
+          "durationSeconds": 280,
+          "review": "candidate",
+          "durationSource": "https://open.spotify.com/embed/track/08y1pOjlbz9dgC4OrTbDKD"
+        },
+        {
+          "title": "Shemirane",
+          "artist": "Ko Shin Moon, Ali Tekbaş",
+          "bpm": 85,
+          "id": "6pGSuqxHLJBB6hlDbTiPXG",
+          "source": "https://songbpm.com/@ko-shin-moon/shemirane-7P-E-ZIGV7",
+          "durationSeconds": 240,
+          "review": "candidate",
+          "durationSource": "https://open.spotify.com/embed/track/6pGSuqxHLJBB6hlDbTiPXG"
         },
         {
           "title": "Kum",
@@ -1235,7 +1236,8 @@
           "id": "2yAkWxOQwAqhC15vBK6ylR",
           "source": "https://songbpm.com/@islandman/kum-MHgLpIdIig",
           "durationSeconds": 385,
-          "review": "candidate"
+          "review": "candidate",
+          "durationSource": "https://open.spotify.com/embed/track/2yAkWxOQwAqhC15vBK6ylR"
         },
         {
           "title": "Self Hypnosis",
@@ -1244,34 +1246,8 @@
           "id": "6opwC6PK5zmG5Wqu30EsL7",
           "source": "https://songbpm.com/@islandman/self-hypnosis-_rgGqLEAuR",
           "durationSeconds": 348,
-          "review": "candidate"
-        },
-        {
-          "title": "Sad Walk",
-          "artist": "islandman",
-          "bpm": 174,
-          "id": "02Lho20c0vjQqBkXMHM98f",
-          "source": "https://songbpm.com/@islandman/sad-walk-kIqcrXk6Mp",
-          "durationSeconds": 331,
-          "review": "candidate"
-        },
-        {
-          "title": "Zengin Olur Giderim",
-          "artist": "Anadol",
-          "bpm": 85,
-          "id": "1iwiV5d9sDDn2DkP2iymdY",
-          "source": "https://songbpm.com/@anadol/zengin-olur-giderim-PhcVMXMgaY",
-          "durationSeconds": 121,
-          "review": "candidate"
-        },
-        {
-          "title": "Kırık Bir Aşk Hikayesi",
-          "artist": "Cahit Berkay",
-          "bpm": 85,
-          "id": "4gvZguDwHpHYWf5MvgOqlW",
-          "source": "https://songbpm.com/@cahit-berkay/kirik-bir-ask-hikayesi-qH67_KjtND",
-          "durationSeconds": 208,
-          "review": "candidate"
+          "review": "candidate",
+          "durationSource": "https://open.spotify.com/embed/track/6opwC6PK5zmG5Wqu30EsL7"
         }
       ]
     }
