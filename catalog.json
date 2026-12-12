@@ -117,6 +117,24 @@
           "bpm": 174,
           "id": "3enjxX3aOAsFyaKeH1O9jO",
           "source": "https://tunebat.com/Info/Track/3enjxX3aOAsFyaKeH1O9jO"
+        },
+        {
+          "title": "Innovation",
+          "artist": "Guts, Masta Ace",
+          "bpm": 87,
+          "id": "59DJlj1IwH4rq67uHDc1sp",
+          "source": "https://songdata.io/track/59DJlj1IwH4rq67uHDc1sp/Innovation-by-Guts-Masta-Ace",
+          "durationSeconds": 249,
+          "review": "candidate"
+        },
+        {
+          "title": "Escucha Me",
+          "artist": "Guts",
+          "bpm": 87,
+          "id": "6vcN3x0z4jr16epjosq05d",
+          "source": "https://songdata.io/track/6vcN3x0z4jr16epjosq05d/Escucha-Me-by-Guts",
+          "durationSeconds": 105,
+          "review": "candidate"
         }
       ]
     },
@@ -186,6 +204,33 @@
           "source": "https://songdata.io/track/48kUeqKtuKfU4B3WMfkZIP/100-Years-by-Tommy-Guerrero",
           "review": "candidate",
           "durationSeconds": 193
+        },
+        {
+          "title": "Day One",
+          "artist": "Free Whenever",
+          "bpm": 171,
+          "id": "3StFsZComN9x9SS1FbQtK5",
+          "source": "https://songdata.io/track/3StFsZComN9x9SS1FbQtK5/Day-One-by-Free-Whenever",
+          "durationSeconds": 270,
+          "review": "candidate"
+        },
+        {
+          "title": "Mi Amor",
+          "artist": "Hermanos Gutiérrez",
+          "bpm": 86,
+          "id": "0Dn0GLuG27D58KsJqHmjYr",
+          "source": "https://songdata.io/track/0Dn0GLuG27D58KsJqHmjYr/Mi-Amor-by-Hermanos-Gutirrez",
+          "durationSeconds": 266,
+          "review": "candidate"
+        },
+        {
+          "title": "Agua Roja",
+          "artist": "Hermanos Gutiérrez",
+          "bpm": 86,
+          "id": "7zsNVBb2cOwumiGqio6Dm1",
+          "source": "https://songdata.io/track/7zsNVBb2cOwumiGqio6Dm1/Agua-Roja-by-Hermanos-Gutirrez",
+          "durationSeconds": 126,
+          "review": "candidate"
         }
       ]
     },
