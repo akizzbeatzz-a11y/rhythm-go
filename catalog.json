@@ -457,6 +457,312 @@
           "source": "https://songdata.io/track/69IFw3w8XFvzRV1HPCAxzK/Rotary-Motion-Calibre-Remix-by-Technimatic-LSB-Calibre",
           "review": "candidate",
           "durationSeconds": 341
+        },
+        {
+          "title": "All My Life",
+          "artist": "Satl, Steo",
+          "bpm": 87,
+          "id": "3Dp5HWgqlJwsH0A8Y6MlPS",
+          "source": "https://songdata.io/track/3Dp5HWgqlJwsH0A8Y6MlPS/All-My-Life-by-Satl-Steo",
+          "review": "candidate",
+          "durationSeconds": 342
+        },
+        {
+          "title": "Gotta Change",
+          "artist": "Redeyes, Lenzman",
+          "bpm": 174,
+          "id": "1YHDROH81jKRu3Nv1Yaau6",
+          "source": "https://songdata.io/track/1YHDROH81jKRu3Nv1Yaau6/Gotta-Change-by-Redeyes-Lenzman",
+          "review": "candidate",
+          "durationSeconds": 275
+        },
+        {
+          "title": "I Want You",
+          "artist": "Sustance, Catching Cairo",
+          "bpm": 172,
+          "id": "2qOl1gUzPn04xwm9HFMnag",
+          "source": "https://songdata.io/track/2qOl1gUzPn04xwm9HFMnag/I-Want-You-by-Sustance-Catching-Cairo",
+          "review": "candidate",
+          "durationSeconds": 252
+        },
+        {
+          "title": "Never Too Much - Zero T Remix",
+          "artist": "Inner Terrain, Wreckless, Zero T",
+          "bpm": 174,
+          "id": "5rxf5IWS2dVd4ZHlSJeT9g",
+          "source": "https://songdata.io/track/5rxf5IWS2dVd4ZHlSJeT9g/Never-Too-Much-Zero-T-Remix-by-Inner-Terrain-Wreckless-Zero-T",
+          "review": "candidate",
+          "durationSeconds": 290
+        },
+        {
+          "title": "Still Standing - Lenzman Remix",
+          "artist": "Children of Zeus, DRS, Lenzman",
+          "bpm": 174,
+          "id": "33ipLvo1RxbauJfxpXnw74",
+          "source": "https://songdata.io/track/33ipLvo1RxbauJfxpXnw74/Still-Standing-Lenzman-Remix-by-Children-of-Zeus-DRS-Lenzman",
+          "review": "candidate",
+          "durationSeconds": 314
+        },
+        {
+          "title": "Kintsugi - Satl Remix",
+          "artist": "Charli Brix, QZB, Satl",
+          "bpm": 174,
+          "id": "51Inw17fIXqHGVKhblNEyA",
+          "source": "https://songdata.io/track/51Inw17fIXqHGVKhblNEyA/Kintsugi-Satl-Remix-by-Charli-Brix-QZB-Satl",
+          "review": "candidate",
+          "durationSeconds": 274
+        },
+        {
+          "title": "Is It U",
+          "artist": "Calibre",
+          "bpm": 174,
+          "id": "083rhIDt6Qqlpj1g5AXn3P",
+          "source": "https://songdata.io/track/083rhIDt6Qqlpj1g5AXn3P/Is-It-U-by-Calibre",
+          "review": "candidate",
+          "durationSeconds": 333
+        },
+        {
+          "title": "The Hurting",
+          "artist": "LSB",
+          "bpm": 174,
+          "id": "1QszyI7vs4kL6cqNDy4n3c",
+          "source": "https://songdata.io/track/1QszyI7vs4kL6cqNDy4n3c/The-Hurting-by-LSB",
+          "review": "candidate",
+          "durationSeconds": 405
+        },
+        {
+          "title": "Blue",
+          "artist": "Zero T, Kathryn Brenna",
+          "bpm": 174,
+          "id": "3BiMKuRxpUjm2yPqSHIDaB",
+          "source": "https://songdata.io/track/3BiMKuRxpUjm2yPqSHIDaB/Blue-by-Zero-T-Kathryn-Brenna",
+          "review": "candidate",
+          "durationSeconds": 267
+        },
+        {
+          "title": "Bleeding Out - In:Most Remix",
+          "artist": "Visionobi, Zero T, Aaliyah Esprit, In:Most",
+          "bpm": 174,
+          "id": "1SKhQHfNIAA0YSaUqmikV2",
+          "source": "https://songdata.io/track/1SKhQHfNIAA0YSaUqmikV2/Bleeding-Out-InMost-Remix-by-Visionobi-Zero-T-Aaliyah-Esprit-InMost",
+          "review": "candidate",
+          "durationSeconds": 265
+        },
+        {
+          "title": "String City",
+          "artist": "Lenzman",
+          "bpm": 174,
+          "id": "6QMwoOyWQN1fwqEiSh5mO0",
+          "source": "https://songdata.io/track/6QMwoOyWQN1fwqEiSh5mO0/String-City-by-Lenzman",
+          "review": "candidate",
+          "durationSeconds": 358
+        },
+        {
+          "title": "Walk On By",
+          "artist": "Lenzman",
+          "bpm": 174,
+          "id": "1Qll8wwbIpNdbhzL1nHoWp",
+          "source": "https://songdata.io/track/1Qll8wwbIpNdbhzL1nHoWp/Walk-On-By-by-Lenzman",
+          "review": "candidate",
+          "durationSeconds": 319
+        },
+        {
+          "title": "don't feel for me",
+          "artist": "Calibre",
+          "bpm": 174,
+          "id": "6kyKzkWEoL9DuBU9Yxh9H2",
+          "source": "https://songdata.io/track/6kyKzkWEoL9DuBU9Yxh9H2/dont-feel-for-me-by-Calibre",
+          "review": "candidate",
+          "durationSeconds": 311
+        },
+        {
+          "title": "Bear Trap",
+          "artist": "Lenzman, Treez",
+          "bpm": 174,
+          "id": "27Qvbt6c9eQU8bCuS2RxeH",
+          "source": "https://songdata.io/track/27Qvbt6c9eQU8bCuS2RxeH/Bear-Trap-by-Lenzman-Treez",
+          "review": "candidate",
+          "durationSeconds": 359
+        },
+        {
+          "title": "African Dream",
+          "artist": "Lenzman",
+          "bpm": 174,
+          "id": "0uwCjgJuxP9iEH3nHTt61g",
+          "source": "https://songdata.io/track/0uwCjgJuxP9iEH3nHTt61g/African-Dream-by-Lenzman",
+          "review": "candidate",
+          "durationSeconds": 381
+        },
+        {
+          "title": "Penny Drop",
+          "artist": "LSB, Vektah",
+          "bpm": 174,
+          "id": "7nVcWlsmbpqmXk0sOIqOmq",
+          "source": "https://songdata.io/track/7nVcWlsmbpqmXk0sOIqOmq/Penny-Drop-by-LSB-Vektah",
+          "review": "candidate",
+          "durationSeconds": 292
+        },
+        {
+          "title": "Ice Cold Soul",
+          "artist": "Lenzman, Switch",
+          "bpm": 174,
+          "id": "3322cPe7HMAbgKDWXgpMn0",
+          "source": "https://songdata.io/track/3322cPe7HMAbgKDWXgpMn0/Ice-Cold-Soul-by-Lenzman-Switch",
+          "review": "candidate",
+          "durationSeconds": 360
+        },
+        {
+          "title": "High & Low - Zero T Remix",
+          "artist": "Lenzman, Redeyes, Zero T",
+          "bpm": 174,
+          "id": "77Ai4rVwMPKoBbGHyCPVG9",
+          "source": "https://songdata.io/track/77Ai4rVwMPKoBbGHyCPVG9/High-Low-Zero-T-Remix-by-Lenzman-Redeyes-Zero-T",
+          "review": "candidate",
+          "durationSeconds": 266
+        },
+        {
+          "title": "Roseland",
+          "artist": "Lenzman",
+          "bpm": 174,
+          "id": "1kNsn4iBWKVlvIHf4Lehh6",
+          "source": "https://songdata.io/track/1kNsn4iBWKVlvIHf4Lehh6/Roseland-by-Lenzman",
+          "review": "candidate",
+          "durationSeconds": 319
+        },
+        {
+          "title": "Something Else",
+          "artist": "LSB",
+          "bpm": 174,
+          "id": "6EnDsX7q8izWiOiW0KzF2k",
+          "source": "https://songdata.io/track/6EnDsX7q8izWiOiW0KzF2k/Something-Else-by-LSB",
+          "review": "candidate",
+          "durationSeconds": 385
+        },
+        {
+          "title": "Reflections",
+          "artist": "LSB",
+          "bpm": 87,
+          "id": "1SDpPq29kf4jATrFrK2uNU",
+          "source": "https://songdata.io/track/1SDpPq29kf4jATrFrK2uNU/Reflections-by-LSB",
+          "review": "candidate",
+          "durationSeconds": 317
+        },
+        {
+          "title": "The Ice Dance - Lenzman Remix",
+          "artist": "Bachelors of Science",
+          "bpm": 174,
+          "id": "4YS7cziBoUrO0Dqtczy8ls",
+          "source": "https://songdata.io/track/4YS7cziBoUrO0Dqtczy8ls/The-Ice-Dance-Lenzman-Remix-by-Bachelors-of-Science",
+          "review": "candidate",
+          "durationSeconds": 339
+        },
+        {
+          "title": "Gabriel - Calibre Remix",
+          "artist": "Joe Goddard, Valentina",
+          "bpm": 174,
+          "id": "3s6jJkYwFwEWuRa4JwvJ7n",
+          "source": "https://songdata.io/track/3s6jJkYwFwEWuRa4JwvJ7n/Gabriel-Calibre-Remix-by-Joe-Goddard-Valentina",
+          "review": "candidate",
+          "durationSeconds": 364
+        },
+        {
+          "title": "Surfacing - LSB Remix",
+          "artist": "BCee, Lucy Kitchen, LSB",
+          "bpm": 174,
+          "id": "5k5ER1fj6R64zRfjzOF2Y2",
+          "source": "https://songdata.io/track/5k5ER1fj6R64zRfjzOF2Y2/Surfacing-LSB-Remix-by-BCee-Lucy-Kitchen-LSB",
+          "review": "candidate",
+          "durationSeconds": 341
+        },
+        {
+          "title": "The Rain Will Fall",
+          "artist": "Etherwood, LSB",
+          "bpm": 174,
+          "id": "7Di2GznIBecstV2dCz4EU3",
+          "source": "https://songdata.io/track/7Di2GznIBecstV2dCz4EU3/The-Rain-Will-Fall-by-Etherwood-LSB",
+          "review": "candidate",
+          "durationSeconds": 267
+        },
+        {
+          "title": "Wasp",
+          "artist": "Satl",
+          "bpm": 174,
+          "id": "1nr3rsbDUhjcC4pulnT2Ks",
+          "source": "https://songdata.io/track/1nr3rsbDUhjcC4pulnT2Ks/Wasp-by-Satl",
+          "review": "candidate",
+          "durationSeconds": 273
+        },
+        {
+          "title": "Sky Turns Black",
+          "artist": "Satl, Anthony Kasper, Lurch",
+          "bpm": 87,
+          "id": "1uW19A3eG7RFeOG5v4M4mT",
+          "source": "https://songdata.io/track/1uW19A3eG7RFeOG5v4M4mT/Sky-Turns-Black-by-Satl-Anthony-Kasper-Lurch",
+          "review": "candidate",
+          "durationSeconds": 342
+        },
+        {
+          "title": "Moments Fade",
+          "artist": "Zero T, Steo",
+          "bpm": 174,
+          "id": "5EquDA8YBgaPeml3U9OLZX",
+          "source": "https://songdata.io/track/5EquDA8YBgaPeml3U9OLZX/Moments-Fade-by-Zero-T-Steo",
+          "review": "candidate",
+          "durationSeconds": 271
+        },
+        {
+          "title": "Deux - Zero T Remix",
+          "artist": "Primitive Instinct, Zero T",
+          "bpm": 174,
+          "id": "3s3MKEOuhi3gQeph8O5MDZ",
+          "source": "https://songdata.io/track/3s3MKEOuhi3gQeph8O5MDZ/Deux-Zero-T-Remix-by-Primitive-Instinct-Zero-T",
+          "review": "candidate",
+          "durationSeconds": 267
+        },
+        {
+          "title": "Right Stuff",
+          "artist": "Zero T, Unitsouled, Need For Mirrors",
+          "bpm": 174,
+          "id": "1kMHmXDX0k0FIUkXz0UfxV",
+          "source": "https://songdata.io/track/1kMHmXDX0k0FIUkXz0UfxV/Right-Stuff-by-Zero-T-Unitsouled-Need-For-Mirrors",
+          "review": "candidate",
+          "durationSeconds": 300
+        },
+        {
+          "title": "2006",
+          "artist": "Satl, Javeon",
+          "bpm": 174,
+          "id": "2zAdNWAxgvOq2Ko5sxCyUa",
+          "source": "https://songdata.io/track/2zAdNWAxgvOq2Ko5sxCyUa/2006-by-Satl-Javeon",
+          "review": "candidate",
+          "durationSeconds": 230
+        },
+        {
+          "title": "The Golden Section - Zero T Remix",
+          "artist": "Technimatic, Zero T",
+          "bpm": 174,
+          "id": "7iU5xenomxTwaZcBk4uyuG",
+          "source": "https://songdata.io/track/7iU5xenomxTwaZcBk4uyuG/The-Golden-Section-Zero-T-Remix-by-Technimatic-Zero-T",
+          "review": "candidate",
+          "durationSeconds": 251
+        },
+        {
+          "title": "Perseverance",
+          "artist": "Technimatic",
+          "bpm": 174,
+          "id": "7FkwRJXM8GmOVbYfTFdxJO",
+          "source": "https://songdata.io/track/7FkwRJXM8GmOVbYfTFdxJO/Perseverance-by-Technimatic",
+          "review": "candidate",
+          "durationSeconds": 224
+        },
+        {
+          "title": "Amen In Session - Deekline & Ed Solo Remix",
+          "artist": "Jinx In Dub, Deekline, Ed Solo",
+          "bpm": 172,
+          "id": "4WxforkEsLUxUYj2rxSNzE",
+          "source": "https://songdata.io/track/4WxforkEsLUxUYj2rxSNzE/Amen-In-Session-Deekline-Ed-Solo-Remix-by-Jinx-In-Dub-Deekline-Ed-Solo",
+          "review": "candidate",
+          "durationSeconds": 295
         }
       ]
     }
