@@ -119,6 +119,87 @@
           "source": "https://tunebat.com/Info/Track/3enjxX3aOAsFyaKeH1O9jO"
         }
       ]
+    },
+    {
+      "id": "road-never-paved",
+      "name": "The road was never paved",
+      "shelf": "Dust & Grain",
+      "range": "170–175",
+      "description": "A first pressing of desert blues, electric strings and North African dub. Short audition edition.",
+      "tracks": [
+        {
+          "title": "Mesa Redonda",
+          "artist": "Hermanos Gutiérrez",
+          "bpm": 86,
+          "id": "4MyceticLjPfqzkjzgFSgq",
+          "source": "https://tunebat.com/Info/Mesa-Redonda-Hermanos-Guti-rrez/4MyceticLjPfqzkjzgFSgq"
+        },
+        {
+          "title": "Arawan",
+          "artist": "Tinariwen",
+          "bpm": 85,
+          "id": "5xyHKMREElSvYLz37w3fIE",
+          "source": "https://songdata.io/track/5xyHKMREElSvYLz37w3fIE/Arawan-by-Tinariwen"
+        },
+        {
+          "title": "Penda Djiga",
+          "artist": "Afel Bocoum",
+          "bpm": 85,
+          "id": "28BsgNIpDNqGewHtavlNPL",
+          "source": "https://songdata.io/track/28BsgNIpDNqGewHtavlNPL/Penda-Djiga-by-Afel-Bocoum"
+        },
+        {
+          "title": "Cómo Me Quieres",
+          "artist": "Khruangbin",
+          "bpm": 85,
+          "id": "0pwe8j2VhTBRiAb5gystJO",
+          "source": "https://songdata.io/track/0pwe8j2VhTBRiAb5gystJO/Cmo-Me-Quieres-by-Khruangbin"
+        },
+        {
+          "title": "Mana'a - Blundetto Remix",
+          "artist": "Badjaa Bouhrizi, Blundetto",
+          "bpm": 172,
+          "id": "5BNwETJEnKCjvZsVvtZQja",
+          "source": "https://tunebat.com/Info/Mana-a-Blundetto-Remix-Badjaa-Bouhrizi-Blundetto/5BNwETJEnKCjvZsVvtZQja"
+        },
+        {
+          "title": "Soixante Trois",
+          "artist": "Tinariwen",
+          "bpm": 85,
+          "id": "2PY1sEINloyS5qE2c8pZ9M",
+          "source": "https://songdata.io/track/2PY1sEINloyS5qE2c8pZ9M/Soixante-Trois-by-Tinariwen"
+        },
+        {
+          "title": "Tzenni",
+          "artist": "Noura Mint Seymali",
+          "bpm": 173,
+          "id": "3qkme5ETAF9SPxFu54OIJT",
+          "source": "https://songdata.io/track/3qkme5ETAF9SPxFu54OIJT/Tzenni-by-Noura-Mint-Seymali"
+        }
+      ]
+    },
+    {
+      "id": "slow-road",
+      "name": "The long way home",
+      "shelf": "Dust & Grain",
+      "range": "163–168",
+      "description": "Early audition edition: earthy strings and psychedelic rhythms.",
+      "tracks": [
+        {
+          "title": "Djourou",
+          "artist": "Ballaké Sissoko, Sona Jobarteh",
+          "bpm": 167,
+          "id": "3hIX5rtcbrfbK5VOSWcMfh",
+          "source": "https://songdata.io/track/3hIX5rtcbrfbK5VOSWcMfh/Djourou-by-Ballak-Sissoko-Sona-Jobarteh"
+        },
+        {
+          "title": "Nissim",
+          "artist": "The Gaslamp Killer, Amir Yaghmai",
+          "bpm": 166,
+          "id": "6U8yLkjsuvSldB5V7p228i",
+          "source": "https://songdata.io/track/6U8yLkjsuvSldB5V7p228i/Nissim-by-The-Gaslamp-Killer-Amir-Yaghmai"
+        }
+      ]
     }
   ]
 }
