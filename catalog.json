@@ -142,25 +142,11 @@
           "source": "https://songdata.io/track/5xyHKMREElSvYLz37w3fIE/Arawan-by-Tinariwen"
         },
         {
-          "title": "Penda Djiga",
-          "artist": "Afel Bocoum",
-          "bpm": 85,
-          "id": "28BsgNIpDNqGewHtavlNPL",
-          "source": "https://songdata.io/track/28BsgNIpDNqGewHtavlNPL/Penda-Djiga-by-Afel-Bocoum"
-        },
-        {
           "title": "Cómo Me Quieres",
           "artist": "Khruangbin",
           "bpm": 85,
           "id": "0pwe8j2VhTBRiAb5gystJO",
           "source": "https://songdata.io/track/0pwe8j2VhTBRiAb5gystJO/Cmo-Me-Quieres-by-Khruangbin"
-        },
-        {
-          "title": "Mana'a - Blundetto Remix",
-          "artist": "Badjaa Bouhrizi, Blundetto",
-          "bpm": 172,
-          "id": "5BNwETJEnKCjvZsVvtZQja",
-          "source": "https://tunebat.com/Info/Mana-a-Blundetto-Remix-Badjaa-Bouhrizi-Blundetto/5BNwETJEnKCjvZsVvtZQja"
         },
         {
           "title": "Soixante Trois",
@@ -175,6 +161,22 @@
           "bpm": 173,
           "id": "3qkme5ETAF9SPxFu54OIJT",
           "source": "https://songdata.io/track/3qkme5ETAF9SPxFu54OIJT/Tzenni-by-Noura-Mint-Seymali"
+        },
+        {
+          "title": "Last a While",
+          "artist": "Arc De Soleil",
+          "bpm": 85,
+          "id": "2J9WyRYiN97tceXPTXHF1u",
+          "source": "https://tunebat.com/Info/Last-a-While-Arc-De-Soleil/2J9WyRYiN97tceXPTXHF1u",
+          "review": "candidate"
+        },
+        {
+          "title": "Two Fish and an Elephant",
+          "artist": "Khruangbin",
+          "bpm": 85,
+          "id": "2kGMBOPXMtb9gxzVYdplg9",
+          "source": "https://tunebat.com/Info/Two-Fish-and-an-Elephant-Khruangbin/2kGMBOPXMtb9gxzVYdplg9",
+          "review": "candidate"
         }
       ]
     },
@@ -198,6 +200,101 @@
           "bpm": 166,
           "id": "6U8yLkjsuvSldB5V7p228i",
           "source": "https://songdata.io/track/6U8yLkjsuvSldB5V7p228i/Nissim-by-The-Gaslamp-Killer-Amir-Yaghmai"
+        }
+      ]
+    },
+    {
+      "id": "cinema-without-screen",
+      "name": "Cinema without a screen",
+      "shelf": "Side Routes",
+      "range": "170–175",
+      "description": "Algerian film scores and Sudanese jazz from Habibi Funk. Listening-test edition.",
+      "tracks": [
+        {
+          "title": "Maya",
+          "artist": "Ahmed Malek",
+          "bpm": 86,
+          "id": "2HIMlOV55G5S11mWcMyQ23",
+          "source": "https://songdata.io/track/2HIMlOV55G5S11mWcMyQ23/Maya-by-Ahmed-Malek",
+          "bandcamp": "https://habibifunkrecords.bandcamp.com/album/habibi-funk-003-musique-originale-de-films?from=footer-cc-a942825851",
+          "review": "candidate"
+        },
+        {
+          "title": "Shaikan Music",
+          "artist": "The Scorpions, Saif Abu Bakr",
+          "bpm": 173,
+          "id": "2x8AprC1rRM0OtmmhvR0Z2",
+          "source": "https://songdata.io/track/2x8AprC1rRM0OtmmhvR0Z2/Shaikan-Music-by-The-Scorpions-Saif-Abu-Bakr",
+          "bandcamp": "https://habibifunkrecords.bandcamp.com/album/habibi-funk-009-jazz-jazz-jazz",
+          "review": "candidate"
+        },
+        {
+          "title": "Bolero",
+          "artist": "Ahmed Malek",
+          "bpm": 171,
+          "id": "4K6sFWI7Hrau32WPLN5ifc",
+          "source": "https://songdata.io/track/4K6sFWI7Hrau32WPLN5ifc/Bolero-by-Ahmed-Malek",
+          "bandcamp": "https://habibifunkrecords.bandcamp.com/album/habibi-funk-003-musique-originale-de-films?from=footer-cc-a942825851",
+          "review": "candidate"
+        }
+      ]
+    },
+    {
+      "id": "tape",
+      "name": "Everything sounds better on tape",
+      "shelf": "Dust & Grain",
+      "range": "170–175",
+      "description": "Soft-edged independent soul and instrumental grooves. Listening-test edition.",
+      "tracks": [
+        {
+          "title": "Under The Magnolia Tree",
+          "artist": "Pale Jay",
+          "bpm": 85,
+          "id": "3taMsBBraU23lStSSq3QuH",
+          "source": "https://tunebat.com/Info/Under-The-Magnolia-Tree-Pale-Jay/3taMsBBraU23lStSSq3QuH",
+          "bandcamp": "https://palejay.bandcamp.com/track/under-the-magnolia-tree",
+          "review": "candidate"
+        },
+        {
+          "title": "Searching for a New Day",
+          "artist": "Sharon Jones & The Dap-Kings",
+          "bpm": 85,
+          "id": "2CfDMXUcCgwBfawKxqFdjk",
+          "source": "https://tunebat.com/Info/Searching-for-a-New-Day-Sharon-Jones-amp-The-DapKings/2CfDMXUcCgwBfawKxqFdjk",
+          "review": "candidate"
+        },
+        {
+          "title": "Don't Forget That I Love You",
+          "artist": "Pale Jay",
+          "bpm": 85,
+          "id": "5ogM3JhejWbnAbX5G8B0yn",
+          "source": "https://tunebat.com/Info/Don-t-Forget-That-I-Love-You-Pale-Jay/5ogM3JhejWbnAbX5G8B0yn",
+          "review": "candidate"
+        }
+      ]
+    },
+    {
+      "id": "between-buildings",
+      "name": "Between the buildings",
+      "shelf": "Running Order",
+      "range": "170–175",
+      "description": "Deep rolling breaks, late-night bass. Listening-test edition.",
+      "tracks": [
+        {
+          "title": "No Stopping",
+          "artist": "Calibre",
+          "bpm": 86,
+          "id": "2WUO8wOm0BbkCG1DaNUj5x",
+          "source": "https://songdata.io/track/2WUO8wOm0BbkCG1DaNUj5x/No-Stopping-by-Calibre",
+          "review": "candidate"
+        },
+        {
+          "title": "Future - Calibre Remix",
+          "artist": "Breakage, Madi Lane",
+          "bpm": 172,
+          "id": "6weZ2O17q4QfA9aKbGp50x",
+          "source": "https://songdata.io/track/6weZ2O17q4QfA9aKbGp50x/Future-Calibre-Remix-by-Breakage-Madi-Lane",
+          "review": "candidate"
         }
       ]
     }
