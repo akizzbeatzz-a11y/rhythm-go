@@ -1,0 +1,124 @@
+{
+  "version": 1,
+  "shelves": [
+    [
+      "Dust & Grain",
+      "Guitars, dusty grooves, desert blues and hip-hop",
+      "ochre"
+    ],
+    [
+      "Low Pressure",
+      "Organic downtempo and atmospheric breaks",
+      "indigo"
+    ],
+    [
+      "Open Heat",
+      "Global bass and percussive electronics",
+      "rust"
+    ],
+    [
+      "Side Routes",
+      "Anatolian psych, Latin and regional discoveries",
+      "teal"
+    ],
+    [
+      "Night Form",
+      "Left-field electronics and broken beats",
+      "slate"
+    ],
+    [
+      "Running Order",
+      "Jungle, liquid and deep drum & bass",
+      "olive"
+    ]
+  ],
+  "collections": [
+    {
+      "id": "concrete-poetry",
+      "name": "Concrete Poetry",
+      "shelf": "Dust & Grain",
+      "range": "170–175",
+      "description": "Dusty drums, intricate rhymes and late-night New York records.",
+      "legacyKey": "170–175:0",
+      "tracks": [
+        {
+          "title": "Above The Clouds",
+          "artist": "Gang Starr",
+          "bpm": 172,
+          "id": "3ZBSXNYdTZVaBUQI3E2rF6",
+          "source": "https://tunebat.com/Info/Track/3ZBSXNYdTZVaBUQI3E2rF6"
+        },
+        {
+          "title": "Sucka Nigga",
+          "artist": "A Tribe Called Quest",
+          "bpm": 86,
+          "id": "672y7WaQlbW6Xq4wogFwjj",
+          "source": "https://songbpm.com/@a-tribe-called-quest/sucka-nigga-c9d7ef6c-5a1d-4199-bd23-ee0feba085f3"
+        },
+        {
+          "title": "Rather Unique",
+          "artist": "AZ",
+          "bpm": 87,
+          "id": "5vxII6AxXbPsAJE5dAdBo9",
+          "source": "https://tunebat.com/Info/Track/5vxII6AxXbPsAJE5dAdBo9"
+        },
+        {
+          "title": "Cradle to the Grave",
+          "artist": "Mobb Deep",
+          "bpm": 87,
+          "id": "2uCMts8MLE3GktieyAIeXu",
+          "source": "https://tunebat.com/Info/Track/2uCMts8MLE3GktieyAIeXu"
+        },
+        {
+          "title": "The Realest",
+          "artist": "Mobb Deep / Kool G Rap",
+          "bpm": 172,
+          "id": "0GH0acI4Gh0hRwCvNu48zG",
+          "source": "https://tunebat.com/Info/Track/0GH0acI4Gh0hRwCvNu48zG"
+        },
+        {
+          "title": "L.A. L.A. (Original)",
+          "artist": "Tragedy Khadafi / Capone-N-Noreaga / Mobb Deep",
+          "bpm": 87,
+          "id": "2WterWsKDu8ykT3BumA7tj",
+          "source": "https://tunebat.com/Info/Track/2WterWsKDu8ykT3BumA7tj"
+        },
+        {
+          "title": "Danjer",
+          "artist": "O.G.C.",
+          "bpm": 87,
+          "id": "2nGG3PPFjgs5K4bkZvPcY0",
+          "source": "https://tunebat.com/Info/Track/2nGG3PPFjgs5K4bkZvPcY0"
+        },
+        {
+          "title": "Twice Inna Lifetime",
+          "artist": "Black Star",
+          "bpm": 86,
+          "id": "3zlvo38o7gFkrjKi1mtaoV",
+          "source": "https://tunebat.com/Info/Track/3zlvo38o7gFkrjKi1mtaoV"
+        },
+        {
+          "title": "My Downfall (2014 Remaster)",
+          "artist": "The Notorious B.I.G.",
+          "bpm": 86,
+          "id": "30pqIwsiYrnPt6a9lUK9M4",
+          "source": "https://tunebat.com/Info/Track/30pqIwsiYrnPt6a9lUK9M4"
+        },
+        {
+          "title": "Capone Bone",
+          "artist": "Capone-N-Noreaga",
+          "bpm": 172,
+          "id": "0Zg1phEYmRAA98C6MaFV9K",
+          "source": "https://tunebat.com/Info/Track/0Zg1phEYmRAA98C6MaFV9K"
+        },
+        {
+          "title": "Sound Bwoy Bureill",
+          "artist": "Smif-N-Wessun",
+          "bpm": 174,
+          "id": "3enjxX3aOAsFyaKeH1O9jO",
+          "source": "https://tunebat.com/Info/Track/3enjxX3aOAsFyaKeH1O9jO"
+        }
+      ]
+    }
+  ]
+}
