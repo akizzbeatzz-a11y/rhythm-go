@@ -1,0 +1,955 @@
+{
+  "version": 1,
+  "shelves": [
+    [
+      "Dust & Grain",
+      "Guitars, dusty grooves, desert blues and hip-hop",
+      "ochre"
+    ],
+    [
+      "Low Pressure",
+      "Organic downtempo and atmospheric breaks",
+      "indigo"
+    ],
+    [
+      "Open Heat",
+      "Global bass and percussive electronics",
+      "rust"
+    ],
+    [
+      "Side Routes",
+      "Anatolian psych, Latin and regional discoveries",
+      "teal"
+    ],
+    [
+      "Night Form",
+      "Left-field electronics and broken beats",
+      "slate"
+    ],
+    [
+      "Running Order",
+      "Jungle, liquid and deep drum & bass",
+      "olive"
+    ]
+  ],
+  "collections": [
+    {
+      "id": "concrete-poetry",
+      "name": "Concrete Poetry",
+      "shelf": "Dust & Grain",
+      "range": "170–175",
+      "description": "Dusty samples, heavy drums and words with something to say. Underground hip-hop, instrumental beat culture and the unmistakable texture of records made before everything became polished.",
+      "legacyKey": "170–175:0",
+      "tracks": [
+        {
+          "title": "Above The Clouds",
+          "artist": "Gang Starr",
+          "bpm": 172,
+          "id": "3ZBSXNYdTZVaBUQI3E2rF6",
+          "source": "https://tunebat.com/Info/Track/3ZBSXNYdTZVaBUQI3E2rF6"
+        },
+        {
+          "title": "Sucka Nigga",
+          "artist": "A Tribe Called Quest",
+          "bpm": 86,
+          "id": "672y7WaQlbW6Xq4wogFwjj",
+          "source": "https://songbpm.com/@a-tribe-called-quest/sucka-nigga-c9d7ef6c-5a1d-4199-bd23-ee0feba085f3"
+        },
+        {
+          "title": "Rather Unique",
+          "artist": "AZ",
+          "bpm": 87,
+          "id": "5vxII6AxXbPsAJE5dAdBo9",
+          "source": "https://tunebat.com/Info/Track/5vxII6AxXbPsAJE5dAdBo9"
+        },
+        {
+          "title": "Cradle to the Grave",
+          "artist": "Mobb Deep",
+          "bpm": 87,
+          "id": "2uCMts8MLE3GktieyAIeXu",
+          "source": "https://tunebat.com/Info/Track/2uCMts8MLE3GktieyAIeXu"
+        },
+        {
+          "title": "The Realest",
+          "artist": "Mobb Deep / Kool G Rap",
+          "bpm": 172,
+          "id": "0GH0acI4Gh0hRwCvNu48zG",
+          "source": "https://tunebat.com/Info/Track/0GH0acI4Gh0hRwCvNu48zG"
+        },
+        {
+          "title": "L.A. L.A. (Original)",
+          "artist": "Tragedy Khadafi / Capone-N-Noreaga / Mobb Deep",
+          "bpm": 87,
+          "id": "2WterWsKDu8ykT3BumA7tj",
+          "source": "https://tunebat.com/Info/Track/2WterWsKDu8ykT3BumA7tj"
+        },
+        {
+          "title": "Danjer",
+          "artist": "O.G.C.",
+          "bpm": 87,
+          "id": "2nGG3PPFjgs5K4bkZvPcY0",
+          "source": "https://tunebat.com/Info/Track/2nGG3PPFjgs5K4bkZvPcY0"
+        },
+        {
+          "title": "Twice Inna Lifetime",
+          "artist": "Black Star",
+          "bpm": 86,
+          "id": "3zlvo38o7gFkrjKi1mtaoV",
+          "source": "https://tunebat.com/Info/Track/3zlvo38o7gFkrjKi1mtaoV"
+        },
+        {
+          "title": "My Downfall (2014 Remaster)",
+          "artist": "The Notorious B.I.G.",
+          "bpm": 86,
+          "id": "30pqIwsiYrnPt6a9lUK9M4",
+          "source": "https://tunebat.com/Info/Track/30pqIwsiYrnPt6a9lUK9M4"
+        },
+        {
+          "title": "Capone Bone",
+          "artist": "Capone-N-Noreaga",
+          "bpm": 172,
+          "id": "0Zg1phEYmRAA98C6MaFV9K",
+          "source": "https://tunebat.com/Info/Track/0Zg1phEYmRAA98C6MaFV9K"
+        },
+        {
+          "title": "Sound Bwoy Bureill",
+          "artist": "Smif-N-Wessun",
+          "bpm": 174,
+          "id": "3enjxX3aOAsFyaKeH1O9jO",
+          "source": "https://tunebat.com/Info/Track/3enjxX3aOAsFyaKeH1O9jO"
+        },
+        {
+          "title": "Innovation",
+          "artist": "Guts, Masta Ace",
+          "bpm": 87,
+          "id": "59DJlj1IwH4rq67uHDc1sp",
+          "source": "https://songdata.io/track/59DJlj1IwH4rq67uHDc1sp/Innovation-by-Guts-Masta-Ace",
+          "durationSeconds": 249,
+          "review": "candidate"
+        },
+        {
+          "title": "Escucha Me",
+          "artist": "Guts",
+          "bpm": 87,
+          "id": "6vcN3x0z4jr16epjosq05d",
+          "source": "https://songdata.io/track/6vcN3x0z4jr16epjosq05d/Escucha-Me-by-Guts",
+          "durationSeconds": 105,
+          "review": "candidate"
+        },
+        {
+          "title": "And The Story Goes...",
+          "artist": "Baron Von Alias, Skyzoo, Masta Ace, Smif-N-Wessun, Darien Brockington",
+          "bpm": 85,
+          "id": "29EbZ9HeNHdHRyNI0EwyRm",
+          "source": "https://songdata.io/track/29EbZ9HeNHdHRyNI0EwyRm/And-The-Story-Goes-by-Baron-Von-Alias-Skyzoo-Masta-Ace-Smif-N-Wessun-D",
+          "review": "candidate",
+          "durationSeconds": 369
+        },
+        {
+          "title": "Hero",
+          "artist": "Masta Ace, Marco Polo, Inspectah Deck",
+          "bpm": 87,
+          "id": "2GADoqcW6DUCqKOw0hFIJM",
+          "source": "https://songdata.io/track/2GADoqcW6DUCqKOw0hFIJM/Hero-by-Masta-Ace-Marco-Polo-Masta-Ace-Marco-Polo-Inspectah-Deck",
+          "review": "candidate",
+          "durationSeconds": 168
+        },
+        {
+          "title": "THE DEAL",
+          "artist": "Lil Supa, Dann Niggaz, Cookin Soul",
+          "bpm": 87,
+          "id": "7256NQZ3pagRvq6vHFrE0w",
+          "source": "https://songdata.io/track/7256NQZ3pagRvq6vHFrE0w/THE-DEAL-by-Lil-Supa-Dann-Niggaz-Cookin-Soul",
+          "review": "candidate",
+          "durationSeconds": 165
+        },
+        {
+          "title": "Real Hip-Hop",
+          "artist": "Monostereo",
+          "bpm": 85,
+          "id": "31jINYb4U8oFxFEx1Iv8TD",
+          "source": "https://songdata.io/track/31jINYb4U8oFxFEx1Iv8TD/Real-Hip-Hop-by-Monostereo",
+          "review": "candidate",
+          "durationSeconds": 208
+        },
+        {
+          "title": "ST HIP HOP (feat. SE-JI)",
+          "artist": "IMUHABLACK, SE-JI",
+          "bpm": 86,
+          "id": "1eL4VJdP1H8DMfUrdFvzSO",
+          "source": "https://songdata.io/track/1eL4VJdP1H8DMfUrdFvzSO/ST-HIP-HOP-feat-SE-JI-by-IMUHABLACK-SE-JI",
+          "review": "candidate",
+          "durationSeconds": 192
+        },
+        {
+          "title": "Detrás del Miedo",
+          "artist": "Juli Giuliani, Ser G Soul",
+          "bpm": 87,
+          "id": "0vfP9TT69RNek46TLkOYdH",
+          "source": "https://songdata.io/track/0vfP9TT69RNek46TLkOYdH/Detrs-del-Miedo-by-Juli-Giuliani-Ser-G-Soul",
+          "review": "candidate",
+          "durationSeconds": 272
+        },
+        {
+          "title": "Cognac",
+          "artist": "Monster Rally, Jay Stone, Brandon Rayson",
+          "bpm": 85,
+          "id": "4jTD1tbuvrR7E7gG3ZbIte",
+          "source": "https://songdata.io/track/4jTD1tbuvrR7E7gG3ZbIte/Cognac-by-Monster-Rally-Jay-Stone-Brandon-Rayson",
+          "durationSeconds": 158,
+          "review": "candidate"
+        }
+      ]
+    },
+    {
+      "id": "road-never-paved",
+      "name": "The Road Was Never Paved",
+      "shelf": "Dust & Grain",
+      "range": "170–175",
+      "description": "Electric guitars, dry percussion and hypnotic melodies from places far apart. Saharan blues meets Latin psychedelia, instrumental grooves and the warmth of analog recordings.",
+      "tracks": [
+        {
+          "title": "Mesa Redonda",
+          "artist": "Hermanos Gutiérrez",
+          "bpm": 86,
+          "id": "4MyceticLjPfqzkjzgFSgq",
+          "source": "https://tunebat.com/Info/Mesa-Redonda-Hermanos-Guti-rrez/4MyceticLjPfqzkjzgFSgq"
+        },
+        {
+          "title": "Arawan",
+          "artist": "Tinariwen",
+          "bpm": 85,
+          "id": "5xyHKMREElSvYLz37w3fIE",
+          "source": "https://songdata.io/track/5xyHKMREElSvYLz37w3fIE/Arawan-by-Tinariwen"
+        },
+        {
+          "title": "Cómo Me Quieres",
+          "artist": "Khruangbin",
+          "bpm": 85,
+          "id": "0pwe8j2VhTBRiAb5gystJO",
+          "source": "https://songdata.io/track/0pwe8j2VhTBRiAb5gystJO/Cmo-Me-Quieres-by-Khruangbin"
+        },
+        {
+          "title": "Soixante Trois",
+          "artist": "Tinariwen",
+          "bpm": 85,
+          "id": "2PY1sEINloyS5qE2c8pZ9M",
+          "source": "https://songdata.io/track/2PY1sEINloyS5qE2c8pZ9M/Soixante-Trois-by-Tinariwen"
+        },
+        {
+          "title": "Tzenni",
+          "artist": "Noura Mint Seymali",
+          "bpm": 173,
+          "id": "3qkme5ETAF9SPxFu54OIJT",
+          "source": "https://songdata.io/track/3qkme5ETAF9SPxFu54OIJT/Tzenni-by-Noura-Mint-Seymali"
+        },
+        {
+          "title": "Last a While",
+          "artist": "Arc De Soleil",
+          "bpm": 85,
+          "id": "2J9WyRYiN97tceXPTXHF1u",
+          "source": "https://tunebat.com/Info/Last-a-While-Arc-De-Soleil/2J9WyRYiN97tceXPTXHF1u",
+          "review": "candidate"
+        },
+        {
+          "title": "Two Fish and an Elephant",
+          "artist": "Khruangbin",
+          "bpm": 85,
+          "id": "2kGMBOPXMtb9gxzVYdplg9",
+          "source": "https://tunebat.com/Info/Two-Fish-and-an-Elephant-Khruangbin/2kGMBOPXMtb9gxzVYdplg9",
+          "review": "candidate"
+        },
+        {
+          "title": "100 Years",
+          "artist": "Tommy Guerrero",
+          "bpm": 85,
+          "id": "48kUeqKtuKfU4B3WMfkZIP",
+          "source": "https://songdata.io/track/48kUeqKtuKfU4B3WMfkZIP/100-Years-by-Tommy-Guerrero",
+          "review": "candidate",
+          "durationSeconds": 193
+        },
+        {
+          "title": "Day One",
+          "artist": "Free Whenever",
+          "bpm": 171,
+          "id": "3StFsZComN9x9SS1FbQtK5",
+          "source": "https://songdata.io/track/3StFsZComN9x9SS1FbQtK5/Day-One-by-Free-Whenever",
+          "durationSeconds": 270,
+          "review": "candidate"
+        },
+        {
+          "title": "Mi Amor",
+          "artist": "Hermanos Gutiérrez",
+          "bpm": 86,
+          "id": "0Dn0GLuG27D58KsJqHmjYr",
+          "source": "https://songdata.io/track/0Dn0GLuG27D58KsJqHmjYr/Mi-Amor-by-Hermanos-Gutirrez",
+          "durationSeconds": 266,
+          "review": "candidate"
+        },
+        {
+          "title": "Agua Roja",
+          "artist": "Hermanos Gutiérrez",
+          "bpm": 86,
+          "id": "7zsNVBb2cOwumiGqio6Dm1",
+          "source": "https://songdata.io/track/7zsNVBb2cOwumiGqio6Dm1/Agua-Roja-by-Hermanos-Gutirrez",
+          "durationSeconds": 126,
+          "review": "candidate"
+        }
+      ]
+    },
+    {
+      "id": "slow-road",
+      "name": "The Long Way Home",
+      "shelf": "Dust & Grain",
+      "range": "163–168",
+      "description": "Unhurried grooves, organic instruments and spacious arrangements. Music for easy miles, quiet mornings and runs where getting somewhere isn't particularly important.",
+      "tracks": [
+        {
+          "title": "Djourou",
+          "artist": "Ballaké Sissoko, Sona Jobarteh",
+          "bpm": 167,
+          "id": "3hIX5rtcbrfbK5VOSWcMfh",
+          "source": "https://songdata.io/track/3hIX5rtcbrfbK5VOSWcMfh/Djourou-by-Ballak-Sissoko-Sona-Jobarteh"
+        },
+        {
+          "title": "Nissim",
+          "artist": "The Gaslamp Killer, Amir Yaghmai",
+          "bpm": 166,
+          "id": "6U8yLkjsuvSldB5V7p228i",
+          "source": "https://songdata.io/track/6U8yLkjsuvSldB5V7p228i/Nissim-by-The-Gaslamp-Killer-Amir-Yaghmai"
+        },
+        {
+          "title": "First Class",
+          "artist": "Khruangbin",
+          "bpm": 83,
+          "id": "7JbBwnIVC92yt9eXjQi1lZ",
+          "source": "https://songdata.io/track/7JbBwnIVC92yt9eXjQi1lZ/First-Class-by-Khruangbin",
+          "review": "candidate",
+          "durationSeconds": 286
+        },
+        {
+          "title": "Typical",
+          "artist": "Nightmares On Wax, Jordan Rakei",
+          "bpm": 82,
+          "id": "7pxGYI6grdtrh3M2IGuvvE",
+          "source": "https://songdata.io/track/7pxGYI6grdtrh3M2IGuvvE/Typical-by-Nightmares-On-Wax-Jordan-Rakei",
+          "review": "candidate",
+          "durationSeconds": 280
+        },
+        {
+          "title": "Foto Viva - Brazilian Dub",
+          "artist": "Mo' Horizons",
+          "bpm": 82,
+          "id": "5dCbRr9FnnToqDgs86WJSC",
+          "source": "https://songdata.io/track/5dCbRr9FnnToqDgs86WJSC/Foto-Viva-Brazilian-Dub-by-Mo-Horizons",
+          "review": "candidate",
+          "durationSeconds": 315
+        },
+        {
+          "title": "Speed Dial No. 2",
+          "artist": "Zero 7, Sia",
+          "bpm": 83,
+          "id": "2mDc143FTC5LOxCm2OBOSB",
+          "source": "https://songdata.io/track/2mDc143FTC5LOxCm2OBOSB/Speed-Dial-No-2-by-Zero-7-Sia",
+          "review": "candidate",
+          "durationSeconds": 229
+        },
+        {
+          "title": "Everything",
+          "artist": "Gotts Street Park, Rosie Lowe",
+          "bpm": 82,
+          "id": "2ncwkPlvdbLpgd3d1Kvlo6",
+          "source": "https://songdata.io/track/2ncwkPlvdbLpgd3d1Kvlo6/Everything-by-Gotts-Street-Park-Rosie-Lowe",
+          "review": "candidate",
+          "durationSeconds": 215
+        },
+        {
+          "title": "Nafs Al Sheghlat",
+          "artist": "Ziad Rahbani",
+          "bpm": 83,
+          "id": "6G8l1kI8QlTD0UDIak5F8H",
+          "source": "https://songdata.io/track/6G8l1kI8QlTD0UDIak5F8H/Nafs-Al-Sheghlat-by-Ziad-Rahbani",
+          "review": "candidate"
+        }
+      ]
+    },
+    {
+      "id": "cinema-without-screen",
+      "name": "Cinema Without a Screen",
+      "shelf": "Side Routes",
+      "range": "170–175",
+      "description": "Forgotten soundtracks, regional jazz and records that feel like scenes from a film you've never seen. Rich in character, rhythm and unexpected turns.",
+      "tracks": [
+        {
+          "title": "Maya",
+          "artist": "Ahmed Malek",
+          "bpm": 86,
+          "id": "2HIMlOV55G5S11mWcMyQ23",
+          "source": "https://songdata.io/track/2HIMlOV55G5S11mWcMyQ23/Maya-by-Ahmed-Malek",
+          "bandcamp": "https://habibifunkrecords.bandcamp.com/album/habibi-funk-003-musique-originale-de-films?from=footer-cc-a942825851",
+          "review": "candidate"
+        },
+        {
+          "title": "Shaikan Music",
+          "artist": "The Scorpions, Saif Abu Bakr",
+          "bpm": 173,
+          "id": "2x8AprC1rRM0OtmmhvR0Z2",
+          "source": "https://songdata.io/track/2x8AprC1rRM0OtmmhvR0Z2/Shaikan-Music-by-The-Scorpions-Saif-Abu-Bakr",
+          "bandcamp": "https://habibifunkrecords.bandcamp.com/album/habibi-funk-009-jazz-jazz-jazz",
+          "review": "candidate"
+        },
+        {
+          "title": "Bolero",
+          "artist": "Ahmed Malek",
+          "bpm": 171,
+          "id": "4K6sFWI7Hrau32WPLN5ifc",
+          "source": "https://songdata.io/track/4K6sFWI7Hrau32WPLN5ifc/Bolero-by-Ahmed-Malek",
+          "bandcamp": "https://habibifunkrecords.bandcamp.com/album/habibi-funk-003-musique-originale-de-films?from=footer-cc-a942825851",
+          "review": "candidate"
+        },
+        {
+          "title": "Black Iris",
+          "artist": "Sven Wunder",
+          "bpm": 170,
+          "id": "4Asjh3eFjarqyIdJjbgS2s",
+          "source": "https://songdata.io/track/4Asjh3eFjarqyIdJjbgS2s/Black-Iris-by-Sven-Wunder",
+          "review": "candidate",
+          "durationSeconds": 172
+        },
+        {
+          "title": "Ripped Open By Metal Explosions",
+          "artist": "Galt MacDermot",
+          "bpm": 85,
+          "id": "3jHwtcQkaQoVla5SLp8EUL",
+          "source": "https://songdata.io/track/3jHwtcQkaQoVla5SLp8EUL/Ripped-Open-By-Metal-Explosions-by-Galt-MacDermot",
+          "review": "candidate"
+        },
+        {
+          "title": "Woe Is Me",
+          "artist": "Galt MacDermot",
+          "bpm": 173,
+          "id": "0Esp1hI4MNyD8RfOdujBcz",
+          "source": "https://songdata.io/track/0Esp1hI4MNyD8RfOdujBcz/Woe-Is-Me-by-Galt-MacDermot",
+          "review": "candidate"
+        },
+        {
+          "title": "Opening Titles",
+          "artist": "The Sorcerers",
+          "bpm": 171,
+          "id": "6Ly0sqkCDbtPOKV7YIuRYb",
+          "source": "https://songdata.io/track/6Ly0sqkCDbtPOKV7YIuRYb/Opening-Titles-by-The-Sorcerers",
+          "review": "candidate"
+        }
+      ]
+    },
+    {
+      "id": "tape",
+      "name": "Everything Sounds Better on Tape",
+      "shelf": "Dust & Grain",
+      "range": "170–175",
+      "description": "Warm basslines, imperfect drums and deep pockets of soul. Vintage funk, independent soul and contemporary records with an old spirit. Relaxed but never sleepy.",
+      "tracks": [
+        {
+          "title": "Under The Magnolia Tree",
+          "artist": "Pale Jay",
+          "bpm": 85,
+          "id": "3taMsBBraU23lStSSq3QuH",
+          "source": "https://tunebat.com/Info/Under-The-Magnolia-Tree-Pale-Jay/3taMsBBraU23lStSSq3QuH",
+          "bandcamp": "https://palejay.bandcamp.com/track/under-the-magnolia-tree",
+          "review": "candidate"
+        },
+        {
+          "title": "Searching for a New Day",
+          "artist": "Sharon Jones & The Dap-Kings",
+          "bpm": 85,
+          "id": "2CfDMXUcCgwBfawKxqFdjk",
+          "source": "https://tunebat.com/Info/Searching-for-a-New-Day-Sharon-Jones-amp-The-DapKings/2CfDMXUcCgwBfawKxqFdjk",
+          "review": "candidate"
+        },
+        {
+          "title": "Don't Forget That I Love You",
+          "artist": "Pale Jay",
+          "bpm": 85,
+          "id": "5ogM3JhejWbnAbX5G8B0yn",
+          "source": "https://tunebat.com/Info/Don-t-Forget-That-I-Love-You-Pale-Jay/5ogM3JhejWbnAbX5G8B0yn",
+          "review": "candidate"
+        },
+        {
+          "title": "Free",
+          "artist": "Seba Kaapstad, Georgia Anne Muldrow",
+          "bpm": 87,
+          "id": "43aBKo6wL7rOKajMuzLwUN",
+          "source": "https://songdata.io/track/43aBKo6wL7rOKajMuzLwUN/Free-by-Seba-Kaapstad-Georgia-Anne-Muldrow",
+          "review": "candidate",
+          "durationSeconds": 122
+        },
+        {
+          "title": "Pretty Girl",
+          "artist": "Arkose, Joy Léone",
+          "bpm": 87,
+          "id": "0LNisuGqrNoTMJiqQFxYbI",
+          "source": "https://songdata.io/track/0LNisuGqrNoTMJiqQFxYbI/Pretty-Girl-by-Arkose-Joy-Lone",
+          "review": "candidate",
+          "durationSeconds": 170
+        },
+        {
+          "title": "Donny In Valdez",
+          "artist": "Pale Jay",
+          "bpm": 174,
+          "id": "2DDotwiQOexZwpf2uH83gC",
+          "source": "https://songdata.io/track/2DDotwiQOexZwpf2uH83gC/Donny-In-Valdez-by-Pale-Jay",
+          "review": "candidate",
+          "durationSeconds": 174
+        }
+      ]
+    },
+    {
+      "id": "between-buildings",
+      "name": "Between the Buildings",
+      "shelf": "Running Order",
+      "range": "170–175",
+      "description": "Deep bass, rolling breaks and the sound of a city after dark. From atmospheric jungle to the deeper corners of UK soundsystem culture. Forward motion without aggression.",
+      "tracks": [
+        {
+          "title": "No Stopping",
+          "artist": "Calibre",
+          "bpm": 86,
+          "id": "2WUO8wOm0BbkCG1DaNUj5x",
+          "source": "https://songdata.io/track/2WUO8wOm0BbkCG1DaNUj5x/No-Stopping-by-Calibre",
+          "review": "candidate"
+        },
+        {
+          "title": "Future - Calibre Remix",
+          "artist": "Breakage, Madi Lane",
+          "bpm": 172,
+          "id": "6weZ2O17q4QfA9aKbGp50x",
+          "source": "https://songdata.io/track/6weZ2O17q4QfA9aKbGp50x/Future-Calibre-Remix-by-Breakage-Madi-Lane",
+          "review": "candidate"
+        },
+        {
+          "title": "Paper Faces",
+          "artist": "Lenzman, Martyna Baker",
+          "bpm": 172,
+          "id": "4WqFbczXVRnI29W5A01Dss",
+          "source": "https://songdata.io/track/4WqFbczXVRnI29W5A01Dss/Paper-Faces-by-Lenzman-Martyna-Baker",
+          "review": "candidate",
+          "durationSeconds": 322
+        },
+        {
+          "title": "Petaluma",
+          "artist": "Submorphics",
+          "bpm": 174,
+          "id": "2Sjp208ReCgFlU5T2JcAfP",
+          "source": "https://songdata.io/track/2Sjp208ReCgFlU5T2JcAfP/Petaluma-by-Submorphics",
+          "review": "candidate",
+          "durationSeconds": 250
+        },
+        {
+          "title": "No One Else",
+          "artist": "Alix Perez, Ivy Lab, Halogenix",
+          "bpm": 172,
+          "id": "2RncR2d8F2WC5PlUTIodUa",
+          "source": "https://songdata.io/track/2RncR2d8F2WC5PlUTIodUa/No-One-Else-by-Alix-Perez-Ivy-Lab-Halogenix",
+          "review": "candidate",
+          "durationSeconds": 254
+        },
+        {
+          "title": "New Day",
+          "artist": "LSB, DRS",
+          "bpm": 174,
+          "id": "5d7X2AUg7BvubtXlJ1tB9f",
+          "source": "https://songdata.io/track/5d7X2AUg7BvubtXlJ1tB9f/New-Day-by-LSB-DRS",
+          "review": "candidate",
+          "durationSeconds": 319
+        },
+        {
+          "title": "Change",
+          "artist": "Seba, T.R.A.C., Sapele",
+          "bpm": 174,
+          "id": "3whpdLzSaLM2bxkDlgW0v5",
+          "source": "https://songdata.io/track/3whpdLzSaLM2bxkDlgW0v5/Change-by-Seba-TRAC-Sapele",
+          "review": "candidate",
+          "durationSeconds": 310
+        },
+        {
+          "title": "Echoes of November",
+          "artist": "Submorphics, Lenzman",
+          "bpm": 174,
+          "id": "2lGx3jfOqHhRfYSVuevpww",
+          "source": "https://songdata.io/track/2lGx3jfOqHhRfYSVuevpww/Echoes-of-November-by-Submorphics-Lenzman",
+          "review": "candidate",
+          "durationSeconds": 256
+        },
+        {
+          "title": "When You're Alone - LSB Remix",
+          "artist": "Foreign Concept, LSB",
+          "bpm": 87,
+          "id": "2bCvuZP8CzP9RKouPlCD4K",
+          "source": "https://songdata.io/track/2bCvuZP8CzP9RKouPlCD4K/When-Youre-Alone-LSB-Remix-by-Foreign-Concept-LSB",
+          "review": "candidate",
+          "durationSeconds": 375
+        },
+        {
+          "title": "Shadow Boxing - Om Unit Remix",
+          "artist": "Nasty Habits",
+          "bpm": 170,
+          "id": "5KLzv3HJKUFxw26N9EgBXG",
+          "source": "https://songdata.io/track/5KLzv3HJKUFxw26N9EgBXG/Shadow-Boxing-Om-Unit-Remix-by-Nasty-Habits",
+          "review": "candidate",
+          "durationSeconds": 395
+        },
+        {
+          "title": "Amé",
+          "artist": "Halogenix, Alix Perez",
+          "bpm": 172,
+          "id": "6kG0WcUpLvw08CWb7FNedu",
+          "source": "https://songdata.io/track/6kG0WcUpLvw08CWb7FNedu/Am-by-Halogenix-Alix-Perez",
+          "review": "candidate",
+          "durationSeconds": 362
+        },
+        {
+          "title": "More Than Words - Seba Remix",
+          "artist": "BCee, Charlotte Haining, Seba",
+          "bpm": 174,
+          "id": "1pr7EHAIa0iNXgH8Yltvwk",
+          "source": "https://songdata.io/track/1pr7EHAIa0iNXgH8Yltvwk/More-Than-Words-Seba-Remix-by-BCee-Charlotte-Haining-Seba",
+          "review": "candidate",
+          "durationSeconds": 403
+        },
+        {
+          "title": "Sema",
+          "artist": "Jolliffe, Submorphics, Nah Eeto",
+          "bpm": 174,
+          "id": "6wSl4w4SgPl4wcst2VcqUZ",
+          "source": "https://songdata.io/track/6wSl4w4SgPl4wcst2VcqUZ/Sema-by-Jolliffe-Submorphics-Nah-Eeto",
+          "review": "candidate",
+          "durationSeconds": 247
+        },
+        {
+          "title": "Rotary Motion - Calibre Remix",
+          "artist": "Technimatic, LSB, Calibre",
+          "bpm": 174,
+          "id": "69IFw3w8XFvzRV1HPCAxzK",
+          "source": "https://songdata.io/track/69IFw3w8XFvzRV1HPCAxzK/Rotary-Motion-Calibre-Remix-by-Technimatic-LSB-Calibre",
+          "review": "candidate",
+          "durationSeconds": 341
+        },
+        {
+          "title": "All My Life",
+          "artist": "Satl, Steo",
+          "bpm": 87,
+          "id": "3Dp5HWgqlJwsH0A8Y6MlPS",
+          "source": "https://songdata.io/track/3Dp5HWgqlJwsH0A8Y6MlPS/All-My-Life-by-Satl-Steo",
+          "review": "candidate",
+          "durationSeconds": 342
+        },
+        {
+          "title": "Gotta Change",
+          "artist": "Redeyes, Lenzman",
+          "bpm": 174,
+          "id": "1YHDROH81jKRu3Nv1Yaau6",
+          "source": "https://songdata.io/track/1YHDROH81jKRu3Nv1Yaau6/Gotta-Change-by-Redeyes-Lenzman",
+          "review": "candidate",
+          "durationSeconds": 275
+        },
+        {
+          "title": "I Want You",
+          "artist": "Sustance, Catching Cairo",
+          "bpm": 172,
+          "id": "2qOl1gUzPn04xwm9HFMnag",
+          "source": "https://songdata.io/track/2qOl1gUzPn04xwm9HFMnag/I-Want-You-by-Sustance-Catching-Cairo",
+          "review": "candidate",
+          "durationSeconds": 252
+        },
+        {
+          "title": "Never Too Much - Zero T Remix",
+          "artist": "Inner Terrain, Wreckless, Zero T",
+          "bpm": 174,
+          "id": "5rxf5IWS2dVd4ZHlSJeT9g",
+          "source": "https://songdata.io/track/5rxf5IWS2dVd4ZHlSJeT9g/Never-Too-Much-Zero-T-Remix-by-Inner-Terrain-Wreckless-Zero-T",
+          "review": "candidate",
+          "durationSeconds": 290
+        },
+        {
+          "title": "Still Standing - Lenzman Remix",
+          "artist": "Children of Zeus, DRS, Lenzman",
+          "bpm": 174,
+          "id": "33ipLvo1RxbauJfxpXnw74",
+          "source": "https://songdata.io/track/33ipLvo1RxbauJfxpXnw74/Still-Standing-Lenzman-Remix-by-Children-of-Zeus-DRS-Lenzman",
+          "review": "candidate",
+          "durationSeconds": 314
+        },
+        {
+          "title": "Kintsugi - Satl Remix",
+          "artist": "Charli Brix, QZB, Satl",
+          "bpm": 174,
+          "id": "51Inw17fIXqHGVKhblNEyA",
+          "source": "https://songdata.io/track/51Inw17fIXqHGVKhblNEyA/Kintsugi-Satl-Remix-by-Charli-Brix-QZB-Satl",
+          "review": "candidate",
+          "durationSeconds": 274
+        },
+        {
+          "title": "Is It U",
+          "artist": "Calibre",
+          "bpm": 174,
+          "id": "083rhIDt6Qqlpj1g5AXn3P",
+          "source": "https://songdata.io/track/083rhIDt6Qqlpj1g5AXn3P/Is-It-U-by-Calibre",
+          "review": "candidate",
+          "durationSeconds": 333
+        },
+        {
+          "title": "The Hurting",
+          "artist": "LSB",
+          "bpm": 174,
+          "id": "1QszyI7vs4kL6cqNDy4n3c",
+          "source": "https://songdata.io/track/1QszyI7vs4kL6cqNDy4n3c/The-Hurting-by-LSB",
+          "review": "candidate",
+          "durationSeconds": 405
+        },
+        {
+          "title": "Blue",
+          "artist": "Zero T, Kathryn Brenna",
+          "bpm": 174,
+          "id": "3BiMKuRxpUjm2yPqSHIDaB",
+          "source": "https://songdata.io/track/3BiMKuRxpUjm2yPqSHIDaB/Blue-by-Zero-T-Kathryn-Brenna",
+          "review": "candidate",
+          "durationSeconds": 267
+        },
+        {
+          "title": "Bleeding Out - In:Most Remix",
+          "artist": "Visionobi, Zero T, Aaliyah Esprit, In:Most",
+          "bpm": 174,
+          "id": "1SKhQHfNIAA0YSaUqmikV2",
+          "source": "https://songdata.io/track/1SKhQHfNIAA0YSaUqmikV2/Bleeding-Out-InMost-Remix-by-Visionobi-Zero-T-Aaliyah-Esprit-InMost",
+          "review": "candidate",
+          "durationSeconds": 265
+        },
+        {
+          "title": "String City",
+          "artist": "Lenzman",
+          "bpm": 174,
+          "id": "6QMwoOyWQN1fwqEiSh5mO0",
+          "source": "https://songdata.io/track/6QMwoOyWQN1fwqEiSh5mO0/String-City-by-Lenzman",
+          "review": "candidate",
+          "durationSeconds": 358
+        },
+        {
+          "title": "Walk On By",
+          "artist": "Lenzman",
+          "bpm": 174,
+          "id": "1Qll8wwbIpNdbhzL1nHoWp",
+          "source": "https://songdata.io/track/1Qll8wwbIpNdbhzL1nHoWp/Walk-On-By-by-Lenzman",
+          "review": "candidate",
+          "durationSeconds": 319
+        },
+        {
+          "title": "don't feel for me",
+          "artist": "Calibre",
+          "bpm": 174,
+          "id": "6kyKzkWEoL9DuBU9Yxh9H2",
+          "source": "https://songdata.io/track/6kyKzkWEoL9DuBU9Yxh9H2/dont-feel-for-me-by-Calibre",
+          "review": "candidate",
+          "durationSeconds": 311
+        },
+        {
+          "title": "Bear Trap",
+          "artist": "Lenzman, Treez",
+          "bpm": 174,
+          "id": "27Qvbt6c9eQU8bCuS2RxeH",
+          "source": "https://songdata.io/track/27Qvbt6c9eQU8bCuS2RxeH/Bear-Trap-by-Lenzman-Treez",
+          "review": "candidate",
+          "durationSeconds": 359
+        },
+        {
+          "title": "African Dream",
+          "artist": "Lenzman",
+          "bpm": 174,
+          "id": "0uwCjgJuxP9iEH3nHTt61g",
+          "source": "https://songdata.io/track/0uwCjgJuxP9iEH3nHTt61g/African-Dream-by-Lenzman",
+          "review": "candidate",
+          "durationSeconds": 381
+        },
+        {
+          "title": "Penny Drop",
+          "artist": "LSB, Vektah",
+          "bpm": 174,
+          "id": "7nVcWlsmbpqmXk0sOIqOmq",
+          "source": "https://songdata.io/track/7nVcWlsmbpqmXk0sOIqOmq/Penny-Drop-by-LSB-Vektah",
+          "review": "candidate",
+          "durationSeconds": 292
+        },
+        {
+          "title": "Ice Cold Soul",
+          "artist": "Lenzman, Switch",
+          "bpm": 174,
+          "id": "3322cPe7HMAbgKDWXgpMn0",
+          "source": "https://songdata.io/track/3322cPe7HMAbgKDWXgpMn0/Ice-Cold-Soul-by-Lenzman-Switch",
+          "review": "candidate",
+          "durationSeconds": 360
+        },
+        {
+          "title": "High & Low - Zero T Remix",
+          "artist": "Lenzman, Redeyes, Zero T",
+          "bpm": 174,
+          "id": "77Ai4rVwMPKoBbGHyCPVG9",
+          "source": "https://songdata.io/track/77Ai4rVwMPKoBbGHyCPVG9/High-Low-Zero-T-Remix-by-Lenzman-Redeyes-Zero-T",
+          "review": "candidate",
+          "durationSeconds": 266
+        },
+        {
+          "title": "Roseland",
+          "artist": "Lenzman",
+          "bpm": 174,
+          "id": "1kNsn4iBWKVlvIHf4Lehh6",
+          "source": "https://songdata.io/track/1kNsn4iBWKVlvIHf4Lehh6/Roseland-by-Lenzman",
+          "review": "candidate",
+          "durationSeconds": 319
+        },
+        {
+          "title": "Something Else",
+          "artist": "LSB",
+          "bpm": 174,
+          "id": "6EnDsX7q8izWiOiW0KzF2k",
+          "source": "https://songdata.io/track/6EnDsX7q8izWiOiW0KzF2k/Something-Else-by-LSB",
+          "review": "candidate",
+          "durationSeconds": 385
+        },
+        {
+          "title": "Reflections",
+          "artist": "LSB",
+          "bpm": 87,
+          "id": "1SDpPq29kf4jATrFrK2uNU",
+          "source": "https://songdata.io/track/1SDpPq29kf4jATrFrK2uNU/Reflections-by-LSB",
+          "review": "candidate",
+          "durationSeconds": 317
+        },
+        {
+          "title": "The Ice Dance - Lenzman Remix",
+          "artist": "Bachelors of Science",
+          "bpm": 174,
+          "id": "4YS7cziBoUrO0Dqtczy8ls",
+          "source": "https://songdata.io/track/4YS7cziBoUrO0Dqtczy8ls/The-Ice-Dance-Lenzman-Remix-by-Bachelors-of-Science",
+          "review": "candidate",
+          "durationSeconds": 339
+        },
+        {
+          "title": "Gabriel - Calibre Remix",
+          "artist": "Joe Goddard, Valentina",
+          "bpm": 174,
+          "id": "3s6jJkYwFwEWuRa4JwvJ7n",
+          "source": "https://songdata.io/track/3s6jJkYwFwEWuRa4JwvJ7n/Gabriel-Calibre-Remix-by-Joe-Goddard-Valentina",
+          "review": "candidate",
+          "durationSeconds": 364
+        },
+        {
+          "title": "Surfacing - LSB Remix",
+          "artist": "BCee, Lucy Kitchen, LSB",
+          "bpm": 174,
+          "id": "5k5ER1fj6R64zRfjzOF2Y2",
+          "source": "https://songdata.io/track/5k5ER1fj6R64zRfjzOF2Y2/Surfacing-LSB-Remix-by-BCee-Lucy-Kitchen-LSB",
+          "review": "candidate",
+          "durationSeconds": 341
+        },
+        {
+          "title": "The Rain Will Fall",
+          "artist": "Etherwood, LSB",
+          "bpm": 174,
+          "id": "7Di2GznIBecstV2dCz4EU3",
+          "source": "https://songdata.io/track/7Di2GznIBecstV2dCz4EU3/The-Rain-Will-Fall-by-Etherwood-LSB",
+          "review": "candidate",
+          "durationSeconds": 267
+        },
+        {
+          "title": "Wasp",
+          "artist": "Satl",
+          "bpm": 174,
+          "id": "1nr3rsbDUhjcC4pulnT2Ks",
+          "source": "https://songdata.io/track/1nr3rsbDUhjcC4pulnT2Ks/Wasp-by-Satl",
+          "review": "candidate",
+          "durationSeconds": 273
+        },
+        {
+          "title": "Sky Turns Black",
+          "artist": "Satl, Anthony Kasper, Lurch",
+          "bpm": 87,
+          "id": "1uW19A3eG7RFeOG5v4M4mT",
+          "source": "https://songdata.io/track/1uW19A3eG7RFeOG5v4M4mT/Sky-Turns-Black-by-Satl-Anthony-Kasper-Lurch",
+          "review": "candidate",
+          "durationSeconds": 342
+        },
+        {
+          "title": "Moments Fade",
+          "artist": "Zero T, Steo",
+          "bpm": 174,
+          "id": "5EquDA8YBgaPeml3U9OLZX",
+          "source": "https://songdata.io/track/5EquDA8YBgaPeml3U9OLZX/Moments-Fade-by-Zero-T-Steo",
+          "review": "candidate",
+          "durationSeconds": 271
+        },
+        {
+          "title": "Deux - Zero T Remix",
+          "artist": "Primitive Instinct, Zero T",
+          "bpm": 174,
+          "id": "3s3MKEOuhi3gQeph8O5MDZ",
+          "source": "https://songdata.io/track/3s3MKEOuhi3gQeph8O5MDZ/Deux-Zero-T-Remix-by-Primitive-Instinct-Zero-T",
+          "review": "candidate",
+          "durationSeconds": 267
+        },
+        {
+          "title": "Right Stuff",
+          "artist": "Zero T, Unitsouled, Need For Mirrors",
+          "bpm": 174,
+          "id": "1kMHmXDX0k0FIUkXz0UfxV",
+          "source": "https://songdata.io/track/1kMHmXDX0k0FIUkXz0UfxV/Right-Stuff-by-Zero-T-Unitsouled-Need-For-Mirrors",
+          "review": "candidate",
+          "durationSeconds": 300
+        },
+        {
+          "title": "2006",
+          "artist": "Satl, Javeon",
+          "bpm": 174,
+          "id": "2zAdNWAxgvOq2Ko5sxCyUa",
+          "source": "https://songdata.io/track/2zAdNWAxgvOq2Ko5sxCyUa/2006-by-Satl-Javeon",
+          "review": "candidate",
+          "durationSeconds": 230
+        },
+        {
+          "title": "The Golden Section - Zero T Remix",
+          "artist": "Technimatic, Zero T",
+          "bpm": 174,
+          "id": "7iU5xenomxTwaZcBk4uyuG",
+          "source": "https://songdata.io/track/7iU5xenomxTwaZcBk4uyuG/The-Golden-Section-Zero-T-Remix-by-Technimatic-Zero-T",
+          "review": "candidate",
+          "durationSeconds": 251
+        },
+        {
+          "title": "Perseverance",
+          "artist": "Technimatic",
+          "bpm": 174,
+          "id": "7FkwRJXM8GmOVbYfTFdxJO",
+          "source": "https://songdata.io/track/7FkwRJXM8GmOVbYfTFdxJO/Perseverance-by-Technimatic",
+          "review": "candidate",
+          "durationSeconds": 224
+        },
+        {
+          "title": "Amen In Session - Deekline & Ed Solo Remix",
+          "artist": "Jinx In Dub, Deekline, Ed Solo",
+          "bpm": 172,
+          "id": "4WxforkEsLUxUYj2rxSNzE",
+          "source": "https://songdata.io/track/4WxforkEsLUxUYj2rxSNzE/Amen-In-Session-Deekline-Ed-Solo-Remix-by-Jinx-In-Dub-Deekline-Ed-Solo",
+          "review": "candidate",
+          "durationSeconds": 295
+        },
+        {
+          "title": "Soul Story",
+          "artist": "Maykors, Alpha Rhythm",
+          "bpm": 87,
+          "id": "7BegycDsKmJ5wzwFPdOys4",
+          "source": "https://songdata.io/track/7BegycDsKmJ5wzwFPdOys4/Soul-Story-by-Maykors-Alpha-Rhythm",
+          "review": "candidate",
+          "durationSeconds": 289
+        }
+      ]
+    }
+  ]
+}
