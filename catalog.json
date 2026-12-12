@@ -177,6 +177,15 @@
           "id": "2kGMBOPXMtb9gxzVYdplg9",
           "source": "https://tunebat.com/Info/Two-Fish-and-an-Elephant-Khruangbin/2kGMBOPXMtb9gxzVYdplg9",
           "review": "candidate"
+        },
+        {
+          "title": "100 Years",
+          "artist": "Tommy Guerrero",
+          "bpm": 85,
+          "id": "48kUeqKtuKfU4B3WMfkZIP",
+          "source": "https://songdata.io/track/48kUeqKtuKfU4B3WMfkZIP/100-Years-by-Tommy-Guerrero",
+          "review": "candidate",
+          "durationSeconds": 193
         }
       ]
     },
@@ -200,6 +209,42 @@
           "bpm": 166,
           "id": "6U8yLkjsuvSldB5V7p228i",
           "source": "https://songdata.io/track/6U8yLkjsuvSldB5V7p228i/Nissim-by-The-Gaslamp-Killer-Amir-Yaghmai"
+        },
+        {
+          "title": "First Class",
+          "artist": "Khruangbin",
+          "bpm": 83,
+          "id": "7JbBwnIVC92yt9eXjQi1lZ",
+          "source": "https://songdata.io/track/7JbBwnIVC92yt9eXjQi1lZ/First-Class-by-Khruangbin",
+          "review": "candidate",
+          "durationSeconds": 286
+        },
+        {
+          "title": "Typical",
+          "artist": "Nightmares On Wax, Jordan Rakei",
+          "bpm": 82,
+          "id": "7pxGYI6grdtrh3M2IGuvvE",
+          "source": "https://songdata.io/track/7pxGYI6grdtrh3M2IGuvvE/Typical-by-Nightmares-On-Wax-Jordan-Rakei",
+          "review": "candidate",
+          "durationSeconds": 280
+        },
+        {
+          "title": "Foto Viva - Brazilian Dub",
+          "artist": "Mo' Horizons",
+          "bpm": 82,
+          "id": "5dCbRr9FnnToqDgs86WJSC",
+          "source": "https://songdata.io/track/5dCbRr9FnnToqDgs86WJSC/Foto-Viva-Brazilian-Dub-by-Mo-Horizons",
+          "review": "candidate",
+          "durationSeconds": 315
+        },
+        {
+          "title": "Speed Dial No. 2",
+          "artist": "Zero 7, Sia",
+          "bpm": 83,
+          "id": "2mDc143FTC5LOxCm2OBOSB",
+          "source": "https://songdata.io/track/2mDc143FTC5LOxCm2OBOSB/Speed-Dial-No-2-by-Zero-7-Sia",
+          "review": "candidate",
+          "durationSeconds": 229
         }
       ]
     },
@@ -270,6 +315,15 @@
           "id": "5ogM3JhejWbnAbX5G8B0yn",
           "source": "https://tunebat.com/Info/Don-t-Forget-That-I-Love-You-Pale-Jay/5ogM3JhejWbnAbX5G8B0yn",
           "review": "candidate"
+        },
+        {
+          "title": "Free",
+          "artist": "Seba Kaapstad, Georgia Anne Muldrow",
+          "bpm": 87,
+          "id": "43aBKo6wL7rOKajMuzLwUN",
+          "source": "https://songdata.io/track/43aBKo6wL7rOKajMuzLwUN/Free-by-Seba-Kaapstad-Georgia-Anne-Muldrow",
+          "review": "candidate",
+          "durationSeconds": 122
         }
       ]
     },
@@ -295,6 +349,114 @@
           "id": "6weZ2O17q4QfA9aKbGp50x",
           "source": "https://songdata.io/track/6weZ2O17q4QfA9aKbGp50x/Future-Calibre-Remix-by-Breakage-Madi-Lane",
           "review": "candidate"
+        },
+        {
+          "title": "Paper Faces",
+          "artist": "Lenzman, Martyna Baker",
+          "bpm": 172,
+          "id": "4WqFbczXVRnI29W5A01Dss",
+          "source": "https://songdata.io/track/4WqFbczXVRnI29W5A01Dss/Paper-Faces-by-Lenzman-Martyna-Baker",
+          "review": "candidate",
+          "durationSeconds": 322
+        },
+        {
+          "title": "Petaluma",
+          "artist": "Submorphics",
+          "bpm": 174,
+          "id": "2Sjp208ReCgFlU5T2JcAfP",
+          "source": "https://songdata.io/track/2Sjp208ReCgFlU5T2JcAfP/Petaluma-by-Submorphics",
+          "review": "candidate",
+          "durationSeconds": 250
+        },
+        {
+          "title": "No One Else",
+          "artist": "Alix Perez, Ivy Lab, Halogenix",
+          "bpm": 172,
+          "id": "2RncR2d8F2WC5PlUTIodUa",
+          "source": "https://songdata.io/track/2RncR2d8F2WC5PlUTIodUa/No-One-Else-by-Alix-Perez-Ivy-Lab-Halogenix",
+          "review": "candidate",
+          "durationSeconds": 254
+        },
+        {
+          "title": "New Day",
+          "artist": "LSB, DRS",
+          "bpm": 174,
+          "id": "5d7X2AUg7BvubtXlJ1tB9f",
+          "source": "https://songdata.io/track/5d7X2AUg7BvubtXlJ1tB9f/New-Day-by-LSB-DRS",
+          "review": "candidate",
+          "durationSeconds": 319
+        },
+        {
+          "title": "Change",
+          "artist": "Seba, T.R.A.C., Sapele",
+          "bpm": 174,
+          "id": "3whpdLzSaLM2bxkDlgW0v5",
+          "source": "https://songdata.io/track/3whpdLzSaLM2bxkDlgW0v5/Change-by-Seba-TRAC-Sapele",
+          "review": "candidate",
+          "durationSeconds": 310
+        },
+        {
+          "title": "Echoes of November",
+          "artist": "Submorphics, Lenzman",
+          "bpm": 174,
+          "id": "2lGx3jfOqHhRfYSVuevpww",
+          "source": "https://songdata.io/track/2lGx3jfOqHhRfYSVuevpww/Echoes-of-November-by-Submorphics-Lenzman",
+          "review": "candidate",
+          "durationSeconds": 256
+        },
+        {
+          "title": "When You're Alone - LSB Remix",
+          "artist": "Foreign Concept, LSB",
+          "bpm": 87,
+          "id": "2bCvuZP8CzP9RKouPlCD4K",
+          "source": "https://songdata.io/track/2bCvuZP8CzP9RKouPlCD4K/When-Youre-Alone-LSB-Remix-by-Foreign-Concept-LSB",
+          "review": "candidate",
+          "durationSeconds": 375
+        },
+        {
+          "title": "Shadow Boxing - Om Unit Remix",
+          "artist": "Nasty Habits",
+          "bpm": 170,
+          "id": "5KLzv3HJKUFxw26N9EgBXG",
+          "source": "https://songdata.io/track/5KLzv3HJKUFxw26N9EgBXG/Shadow-Boxing-Om-Unit-Remix-by-Nasty-Habits",
+          "review": "candidate",
+          "durationSeconds": 395
+        },
+        {
+          "title": "Amé",
+          "artist": "Halogenix, Alix Perez",
+          "bpm": 172,
+          "id": "6kG0WcUpLvw08CWb7FNedu",
+          "source": "https://songdata.io/track/6kG0WcUpLvw08CWb7FNedu/Am-by-Halogenix-Alix-Perez",
+          "review": "candidate",
+          "durationSeconds": 362
+        },
+        {
+          "title": "More Than Words - Seba Remix",
+          "artist": "BCee, Charlotte Haining, Seba",
+          "bpm": 174,
+          "id": "1pr7EHAIa0iNXgH8Yltvwk",
+          "source": "https://songdata.io/track/1pr7EHAIa0iNXgH8Yltvwk/More-Than-Words-Seba-Remix-by-BCee-Charlotte-Haining-Seba",
+          "review": "candidate",
+          "durationSeconds": 403
+        },
+        {
+          "title": "Sema",
+          "artist": "Jolliffe, Submorphics, Nah Eeto",
+          "bpm": 174,
+          "id": "6wSl4w4SgPl4wcst2VcqUZ",
+          "source": "https://songdata.io/track/6wSl4w4SgPl4wcst2VcqUZ/Sema-by-Jolliffe-Submorphics-Nah-Eeto",
+          "review": "candidate",
+          "durationSeconds": 247
+        },
+        {
+          "title": "Rotary Motion - Calibre Remix",
+          "artist": "Technimatic, LSB, Calibre",
+          "bpm": 174,
+          "id": "69IFw3w8XFvzRV1HPCAxzK",
+          "source": "https://songdata.io/track/69IFw3w8XFvzRV1HPCAxzK/Rotary-Motion-Calibre-Remix-by-Technimatic-LSB-Calibre",
+          "review": "candidate",
+          "durationSeconds": 341
         }
       ]
     }
