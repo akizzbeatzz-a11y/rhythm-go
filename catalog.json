@@ -38,7 +38,7 @@
       "name": "Concrete Poetry",
       "shelf": "Dust & Grain",
       "range": "170–175",
-      "description": "Dusty drums, intricate rhymes and late-night New York records.",
+      "description": "Dusty samples, heavy drums and words with something to say. Underground hip-hop, instrumental beat culture and the unmistakable texture of records made before everything became polished.",
       "legacyKey": "170–175:0",
       "tracks": [
         {
@@ -122,10 +122,10 @@
     },
     {
       "id": "road-never-paved",
-      "name": "The road was never paved",
+      "name": "The Road Was Never Paved",
       "shelf": "Dust & Grain",
       "range": "170–175",
-      "description": "A first pressing of desert blues, electric strings and North African dub. Short audition edition.",
+      "description": "Electric guitars, dry percussion and hypnotic melodies from places far apart. Saharan blues meets Latin psychedelia, instrumental grooves and the warmth of analog recordings.",
       "tracks": [
         {
           "title": "Mesa Redonda",
@@ -182,10 +182,10 @@
     },
     {
       "id": "slow-road",
-      "name": "The long way home",
+      "name": "The Long Way Home",
       "shelf": "Dust & Grain",
       "range": "163–168",
-      "description": "Early audition edition: earthy strings and psychedelic rhythms.",
+      "description": "Unhurried grooves, organic instruments and spacious arrangements. Music for easy miles, quiet mornings and runs where getting somewhere isn't particularly important.",
       "tracks": [
         {
           "title": "Djourou",
@@ -205,10 +205,10 @@
     },
     {
       "id": "cinema-without-screen",
-      "name": "Cinema without a screen",
+      "name": "Cinema Without a Screen",
       "shelf": "Side Routes",
       "range": "170–175",
-      "description": "Algerian film scores and Sudanese jazz from Habibi Funk. Listening-test edition.",
+      "description": "Forgotten soundtracks, regional jazz and records that feel like scenes from a film you've never seen. Rich in character, rhythm and unexpected turns.",
       "tracks": [
         {
           "title": "Maya",
@@ -241,10 +241,10 @@
     },
     {
       "id": "tape",
-      "name": "Everything sounds better on tape",
+      "name": "Everything Sounds Better on Tape",
       "shelf": "Dust & Grain",
       "range": "170–175",
-      "description": "Soft-edged independent soul and instrumental grooves. Listening-test edition.",
+      "description": "Warm basslines, imperfect drums and deep pockets of soul. Vintage funk, independent soul and contemporary records with an old spirit. Relaxed but never sleepy.",
       "tracks": [
         {
           "title": "Under The Magnolia Tree",
@@ -275,10 +275,10 @@
     },
     {
       "id": "between-buildings",
-      "name": "Between the buildings",
+      "name": "Between the Buildings",
       "shelf": "Running Order",
       "range": "170–175",
-      "description": "Deep rolling breaks, late-night bass. Listening-test edition.",
+      "description": "Deep bass, rolling breaks and the sound of a city after dark. From atmospheric jungle to the deeper corners of UK soundsystem culture. Forward motion without aggression.",
       "tracks": [
         {
           "title": "No Stopping",
