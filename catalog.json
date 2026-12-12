@@ -135,6 +135,60 @@
           "source": "https://songdata.io/track/6vcN3x0z4jr16epjosq05d/Escucha-Me-by-Guts",
           "durationSeconds": 105,
           "review": "candidate"
+        },
+        {
+          "title": "And The Story Goes...",
+          "artist": "Baron Von Alias, Skyzoo, Masta Ace, Smif-N-Wessun, Darien Brockington",
+          "bpm": 85,
+          "id": "29EbZ9HeNHdHRyNI0EwyRm",
+          "source": "https://songdata.io/track/29EbZ9HeNHdHRyNI0EwyRm/And-The-Story-Goes-by-Baron-Von-Alias-Skyzoo-Masta-Ace-Smif-N-Wessun-D",
+          "review": "candidate",
+          "durationSeconds": 369
+        },
+        {
+          "title": "Hero",
+          "artist": "Masta Ace, Marco Polo, Inspectah Deck",
+          "bpm": 87,
+          "id": "2GADoqcW6DUCqKOw0hFIJM",
+          "source": "https://songdata.io/track/2GADoqcW6DUCqKOw0hFIJM/Hero-by-Masta-Ace-Marco-Polo-Masta-Ace-Marco-Polo-Inspectah-Deck",
+          "review": "candidate",
+          "durationSeconds": 168
+        },
+        {
+          "title": "THE DEAL",
+          "artist": "Lil Supa, Dann Niggaz, Cookin Soul",
+          "bpm": 87,
+          "id": "7256NQZ3pagRvq6vHFrE0w",
+          "source": "https://songdata.io/track/7256NQZ3pagRvq6vHFrE0w/THE-DEAL-by-Lil-Supa-Dann-Niggaz-Cookin-Soul",
+          "review": "candidate",
+          "durationSeconds": 165
+        },
+        {
+          "title": "Real Hip-Hop",
+          "artist": "Monostereo",
+          "bpm": 85,
+          "id": "31jINYb4U8oFxFEx1Iv8TD",
+          "source": "https://songdata.io/track/31jINYb4U8oFxFEx1Iv8TD/Real-Hip-Hop-by-Monostereo",
+          "review": "candidate",
+          "durationSeconds": 208
+        },
+        {
+          "title": "ST HIP HOP (feat. SE-JI)",
+          "artist": "IMUHABLACK, SE-JI",
+          "bpm": 86,
+          "id": "1eL4VJdP1H8DMfUrdFvzSO",
+          "source": "https://songdata.io/track/1eL4VJdP1H8DMfUrdFvzSO/ST-HIP-HOP-feat-SE-JI-by-IMUHABLACK-SE-JI",
+          "review": "candidate",
+          "durationSeconds": 192
+        },
+        {
+          "title": "Detrás del Miedo",
+          "artist": "Juli Giuliani, Ser G Soul",
+          "bpm": 87,
+          "id": "0vfP9TT69RNek46TLkOYdH",
+          "source": "https://songdata.io/track/0vfP9TT69RNek46TLkOYdH/Detrs-del-Miedo-by-Juli-Giuliani-Ser-G-Soul",
+          "review": "candidate",
+          "durationSeconds": 272
         }
       ]
     },
@@ -290,6 +344,23 @@
           "source": "https://songdata.io/track/2mDc143FTC5LOxCm2OBOSB/Speed-Dial-No-2-by-Zero-7-Sia",
           "review": "candidate",
           "durationSeconds": 229
+        },
+        {
+          "title": "Everything",
+          "artist": "Gotts Street Park, Rosie Lowe",
+          "bpm": 82,
+          "id": "2ncwkPlvdbLpgd3d1Kvlo6",
+          "source": "https://songdata.io/track/2ncwkPlvdbLpgd3d1Kvlo6/Everything-by-Gotts-Street-Park-Rosie-Lowe",
+          "review": "candidate",
+          "durationSeconds": 215
+        },
+        {
+          "title": "Nafs Al Sheghlat",
+          "artist": "Ziad Rahbani",
+          "bpm": 83,
+          "id": "6G8l1kI8QlTD0UDIak5F8H",
+          "source": "https://songdata.io/track/6G8l1kI8QlTD0UDIak5F8H/Nafs-Al-Sheghlat-by-Ziad-Rahbani",
+          "review": "candidate"
         }
       ]
     },
@@ -325,6 +396,39 @@
           "id": "4K6sFWI7Hrau32WPLN5ifc",
           "source": "https://songdata.io/track/4K6sFWI7Hrau32WPLN5ifc/Bolero-by-Ahmed-Malek",
           "bandcamp": "https://habibifunkrecords.bandcamp.com/album/habibi-funk-003-musique-originale-de-films?from=footer-cc-a942825851",
+          "review": "candidate"
+        },
+        {
+          "title": "Black Iris",
+          "artist": "Sven Wunder",
+          "bpm": 170,
+          "id": "4Asjh3eFjarqyIdJjbgS2s",
+          "source": "https://songdata.io/track/4Asjh3eFjarqyIdJjbgS2s/Black-Iris-by-Sven-Wunder",
+          "review": "candidate",
+          "durationSeconds": 172
+        },
+        {
+          "title": "Ripped Open By Metal Explosions",
+          "artist": "Galt MacDermot",
+          "bpm": 85,
+          "id": "3jHwtcQkaQoVla5SLp8EUL",
+          "source": "https://songdata.io/track/3jHwtcQkaQoVla5SLp8EUL/Ripped-Open-By-Metal-Explosions-by-Galt-MacDermot",
+          "review": "candidate"
+        },
+        {
+          "title": "Woe Is Me",
+          "artist": "Galt MacDermot",
+          "bpm": 173,
+          "id": "0Esp1hI4MNyD8RfOdujBcz",
+          "source": "https://songdata.io/track/0Esp1hI4MNyD8RfOdujBcz/Woe-Is-Me-by-Galt-MacDermot",
+          "review": "candidate"
+        },
+        {
+          "title": "Opening Titles",
+          "artist": "The Sorcerers",
+          "bpm": 171,
+          "id": "6Ly0sqkCDbtPOKV7YIuRYb",
+          "source": "https://songdata.io/track/6Ly0sqkCDbtPOKV7YIuRYb/Opening-Titles-by-The-Sorcerers",
           "review": "candidate"
         }
       ]
@@ -369,6 +473,24 @@
           "source": "https://songdata.io/track/43aBKo6wL7rOKajMuzLwUN/Free-by-Seba-Kaapstad-Georgia-Anne-Muldrow",
           "review": "candidate",
           "durationSeconds": 122
+        },
+        {
+          "title": "Pretty Girl",
+          "artist": "Arkose, Joy Léone",
+          "bpm": 87,
+          "id": "0LNisuGqrNoTMJiqQFxYbI",
+          "source": "https://songdata.io/track/0LNisuGqrNoTMJiqQFxYbI/Pretty-Girl-by-Arkose-Joy-Lone",
+          "review": "candidate",
+          "durationSeconds": 170
+        },
+        {
+          "title": "Donny In Valdez",
+          "artist": "Pale Jay",
+          "bpm": 174,
+          "id": "2DDotwiQOexZwpf2uH83gC",
+          "source": "https://songdata.io/track/2DDotwiQOexZwpf2uH83gC/Donny-In-Valdez-by-Pale-Jay",
+          "review": "candidate",
+          "durationSeconds": 174
         }
       ]
     },
@@ -808,6 +930,15 @@
           "source": "https://songdata.io/track/4WxforkEsLUxUYj2rxSNzE/Amen-In-Session-Deekline-Ed-Solo-Remix-by-Jinx-In-Dub-Deekline-Ed-Solo",
           "review": "candidate",
           "durationSeconds": 295
+        },
+        {
+          "title": "Soul Story",
+          "artist": "Maykors, Alpha Rhythm",
+          "bpm": 87,
+          "id": "7BegycDsKmJ5wzwFPdOys4",
+          "source": "https://songdata.io/track/7BegycDsKmJ5wzwFPdOys4/Soul-Story-by-Maykors-Alpha-Rhythm",
+          "review": "candidate",
+          "durationSeconds": 289
         }
       ]
     }
