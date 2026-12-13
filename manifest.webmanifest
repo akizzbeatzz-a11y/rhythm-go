@@ -1,0 +1,25 @@
+{
+  "id": "/",
+  "name": "dig&run.",
+  "short_name": "dig&run.",
+  "description": "Independent music for your running cadence.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#eae4d5",
+  "theme_color": "#eae4d5",
+  "icons": [
+    {
+      "src": "/assets/app-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/assets/app-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
