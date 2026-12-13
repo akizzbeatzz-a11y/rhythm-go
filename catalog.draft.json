@@ -1259,6 +1259,315 @@
           "durationSource": "https://open.spotify.com/embed/track/6opwC6PK5zmG5Wqu30EsL7"
         }
       ]
+    },
+    {
+      "id": "roots-in-motion",
+      "name": "Roots in Motion",
+      "shelf": "Low Pressure",
+      "range": "170–175",
+      "description": "Deep folktronica and organic downtempo. Folk melodies, hand percussion and spacious electronic grooves, through Cosmic Awakenings, Lump, Shango and neighbouring scenes.",
+      "tracks": [
+        {
+          "title": "N.mor",
+          "artist": "Dvniel Mx",
+          "id": "48T8FrZUoPZoYujl7kIXbA",
+          "bpm": 86,
+          "source": "https://www.beatport.com/artist/dvniel-mx/1163385/tracks?page=1&per_page=100",
+          "review": "candidate",
+          "durationSeconds": 409,
+          "durationSource": "https://open.spotify.com/embed/track/48T8FrZUoPZoYujl7kIXbA"
+        },
+        {
+          "title": "Dune",
+          "artist": "Zedjue, Archikilla",
+          "bpm": 85,
+          "id": "5Kq1aeoKzGbBX0v6e1Zrcp",
+          "source": "https://www.beatport.com/artist/zedjue/1062924/tracks?page=1&per_page=25&preorders=false",
+          "durationSeconds": 348,
+          "review": "candidate",
+          "durationSource": "https://open.spotify.com/embed/track/5Kq1aeoKzGbBX0v6e1Zrcp"
+        },
+        {
+          "title": "Habibi - Jose Solano Remix",
+          "artist": "Jota Karloza, Jose Solano",
+          "bpm": 85,
+          "id": "31kXHR08A4JG6cNYixcvai",
+          "source": "https://www.beatport.com/artist/jota-karloza/523230/tracks",
+          "durationSeconds": 418,
+          "review": "candidate",
+          "durationSource": "https://open.spotify.com/embed/track/31kXHR08A4JG6cNYixcvai"
+        },
+        {
+          "title": "La Desilusion",
+          "artist": "Dvniel Mx, Manu Ela",
+          "id": "4GO6syg3275SHr8VmHUurj",
+          "bpm": 85,
+          "source": "https://www.beatport.com/label/cosmic-awakenings/66824/tracks?page=3&per_page=150&preorders=false",
+          "review": "candidate",
+          "durationSeconds": 393,
+          "durationSource": "https://open.spotify.com/embed/track/4GO6syg3275SHr8VmHUurj"
+        },
+        {
+          "title": "ChillNopedie",
+          "artist": "Jose Solano",
+          "bpm": 85,
+          "id": "29UuJ24Ji2KUdQf0DwLhjg",
+          "source": "https://www.beatport.com/pt/artist/jose-solano/224153/releases?page=1&per_page=100",
+          "durationSeconds": 253,
+          "review": "candidate",
+          "durationSource": "https://open.spotify.com/embed/track/29UuJ24Ji2KUdQf0DwLhjg"
+        },
+        {
+          "title": "Canis Lupus Familiaris",
+          "artist": "Cristian Monak",
+          "id": "1UKyrRpgJxXDwbGkbNHsnu",
+          "bpm": 85,
+          "source": "https://www.beatport.com/release/oko-ep/2469771",
+          "review": "candidate",
+          "durationSeconds": 444,
+          "durationSource": "https://open.spotify.com/embed/track/1UKyrRpgJxXDwbGkbNHsnu"
+        },
+        {
+          "title": "Komorebi",
+          "artist": "Joaquín Cornejo, Wabi Sabi",
+          "bpm": 86,
+          "id": "6Oq4ZZzD2zIKWRX3FMIhNR",
+          "source": "https://www.beatport.com/track/komorebi/13475527",
+          "durationSeconds": 339,
+          "review": "candidate",
+          "durationSource": "https://open.spotify.com/embed/track/6Oq4ZZzD2zIKWRX3FMIhNR"
+        },
+        {
+          "title": "Medusa",
+          "artist": "El Búho, Klik & Frik",
+          "bpm": 85,
+          "id": "63y0uv7hGZd5DU0ESLhPrQ",
+          "source": "https://www.beatport.com/track/medusa/13257190",
+          "durationSeconds": 243,
+          "review": "candidate",
+          "durationSource": "https://open.spotify.com/embed/track/63y0uv7hGZd5DU0ESLhPrQ"
+        },
+        {
+          "title": "6hz",
+          "artist": "Seventh Soul",
+          "id": "0CxD5OCAqNXb0q0NyOnDJg",
+          "bpm": 85,
+          "source": "https://www.beatport.com/track/6hz/15634722",
+          "review": "candidate",
+          "durationSeconds": 463,
+          "durationSource": "https://open.spotify.com/embed/track/0CxD5OCAqNXb0q0NyOnDJg"
+        },
+        {
+          "title": "The Lost City - DVNIEL Remix",
+          "artist": "Juliano Gomez, Dvniel Mx",
+          "id": "7pYioRTkxieEqiRPS6cfae",
+          "bpm": 85,
+          "source": "https://www.beatport.com/artist/juliano-gomez/724225/tracks?page=2&per_page=50&preorders=false",
+          "review": "candidate",
+          "durationSeconds": 460,
+          "durationSource": "https://open.spotify.com/embed/track/7pYioRTkxieEqiRPS6cfae"
+        },
+        {
+          "title": "Surf na Mata",
+          "artist": "Kurup",
+          "bpm": 85,
+          "id": "6dHlP3sKYSsMxeUbe93Q8u",
+          "source": "https://www.beatport.com/artist/kurup/64741/tracks?page=1&per_page=50",
+          "durationSeconds": 326,
+          "review": "candidate",
+          "durationSource": "https://open.spotify.com/embed/track/6dHlP3sKYSsMxeUbe93Q8u"
+        },
+        {
+          "title": "Cumbia del Olvido",
+          "artist": "Nicola Cruz",
+          "bpm": 85,
+          "id": "1oCHMNWzKJdwdwjsPMjXf3",
+          "source": "https://www.beatport.com/track/t/6988792",
+          "durationSeconds": 216,
+          "review": "candidate",
+          "durationSource": "https://open.spotify.com/embed/track/1oCHMNWzKJdwdwjsPMjXf3"
+        },
+        {
+          "title": "Olvídame",
+          "artist": "Baiuca, Aliboria",
+          "bpm": 85,
+          "id": "0S7YJBN4QRwXLLRTAhlhew",
+          "source": "https://www.beatport.com/track/olvidame/16648308",
+          "durationSeconds": 229,
+          "review": "candidate",
+          "durationSource": "https://open.spotify.com/embed/track/0S7YJBN4QRwXLLRTAhlhew"
+        },
+        {
+          "title": "Coro del Amanecer",
+          "artist": "El Búho, Verónica Valerio",
+          "bpm": 172,
+          "id": "3RrVuhXwNAdppIIwNxN0j2",
+          "source": "https://songbpm.com/@el-buho/coro-del-amanecer-9qKJUXUFyx",
+          "durationSeconds": 249,
+          "review": "candidate",
+          "durationSource": "https://open.spotify.com/embed/track/3RrVuhXwNAdppIIwNxN0j2"
+        },
+        {
+          "title": "Isla Del Sol",
+          "artist": "Lagartijeando",
+          "bpm": 86,
+          "id": "7zuuIQYXEYHDhIU8eNjbzJ",
+          "source": "https://www.beatport.com/artist/lagartijeando/128414/tracks?page=2&per_page=50",
+          "durationSeconds": 245,
+          "review": "candidate",
+          "durationSource": "https://open.spotify.com/embed/track/7zuuIQYXEYHDhIU8eNjbzJ"
+        },
+        {
+          "title": "Vapor",
+          "artist": "Rodrigo Gallardo",
+          "bpm": 86,
+          "id": "0U7oQanE9iJZnsVviufBea",
+          "source": "https://songbpm.com/@rodrigo-gallardo/vapor-vnSQjjLJO7",
+          "durationSeconds": 249,
+          "review": "candidate",
+          "durationSource": "https://open.spotify.com/embed/track/0U7oQanE9iJZnsVviufBea"
+        },
+        {
+          "title": "Curame Con Teu Amor",
+          "artist": "Intiche",
+          "bpm": 85,
+          "id": "00Cvohs30kTEfKmyBOn2AD",
+          "source": "https://songbpm.com/@intiche/curame-con-teu-amor-rgyhSAO_wp",
+          "durationSeconds": 446,
+          "review": "candidate",
+          "durationSource": "https://open.spotify.com/embed/track/00Cvohs30kTEfKmyBOn2AD"
+        },
+        {
+          "title": "Floating Islands",
+          "artist": "El Búho",
+          "bpm": 172,
+          "id": "4m1blwQNpAWvsLyTVV7xhQ",
+          "source": "https://songbpm.com/@el-buho/floating-islands-AYQiFBPzKD",
+          "durationSeconds": 294,
+          "review": "candidate",
+          "durationSource": "https://open.spotify.com/embed/track/4m1blwQNpAWvsLyTVV7xhQ"
+        },
+        {
+          "title": "Madre Tierra - Lagartijeando Remix",
+          "artist": "Namirí, Lagartijeando",
+          "bpm": 87,
+          "id": "1y776XDmYAOP5Zi69LdDzO",
+          "source": "https://www.beatport.com/track/madre-tierra/17461489",
+          "durationSeconds": 298,
+          "review": "candidate",
+          "durationSource": "https://open.spotify.com/embed/track/1y776XDmYAOP5Zi69LdDzO"
+        },
+        {
+          "title": "Alignement - DVNIEL Remix",
+          "artist": "Hajna, Mina Shankha, Dvniel Mx",
+          "id": "7v3AlhNUQpRdPPW2NenuGw",
+          "bpm": 87,
+          "source": "https://www.beatport.com/label/cosmovision-records/81394/tracks?page=3&per_page=150",
+          "review": "candidate",
+          "durationSeconds": 404,
+          "durationSource": "https://open.spotify.com/embed/track/7v3AlhNUQpRdPPW2NenuGw"
+        },
+        {
+          "title": "That Geranium Red Dress - Tagahma remix",
+          "artist": "UAK, Tagahma",
+          "id": "0L9FjkcoZW6FD9DD5aO0FM",
+          "bpm": 87,
+          "source": "https://volumo.com/track/6011469-that-geranium-red-dress-tagahma-remix",
+          "review": "candidate",
+          "durationSeconds": 434,
+          "durationSource": "https://open.spotify.com/embed/track/0L9FjkcoZW6FD9DD5aO0FM"
+        },
+        {
+          "title": "Mundo Do Coco",
+          "artist": "Estray",
+          "bpm": 87,
+          "id": "0UgAfrAlyfH7ZIGIbrwGxz",
+          "source": "https://www.beatport.com/release/alba/2379455",
+          "durationSeconds": 383,
+          "review": "candidate",
+          "durationSource": "https://open.spotify.com/embed/track/0UgAfrAlyfH7ZIGIbrwGxz"
+        },
+        {
+          "title": "Ethereal Trip Round the Moon",
+          "artist": "SAAND",
+          "bpm": 85,
+          "id": "0j7mRQN5fNOoPGuEY0n7a6",
+          "source": "https://www.beatport.com/label/tierra-sounds/66773/tracks?page=3&per_page=50",
+          "durationSeconds": 257,
+          "review": "candidate",
+          "durationSource": "https://open.spotify.com/embed/track/0j7mRQN5fNOoPGuEY0n7a6"
+        },
+        {
+          "title": "Salda",
+          "artist": "Stephane Salerno, Eretna",
+          "bpm": 86,
+          "id": "7HkiYHrEdGZrZ5k8zkkBAq",
+          "source": "https://www.beatport.com/artist/stephane-salerno/722347/tracks?page=1&per_page=150",
+          "durationSeconds": 369,
+          "review": "candidate",
+          "durationSource": "https://open.spotify.com/embed/track/7HkiYHrEdGZrZ5k8zkkBAq"
+        },
+        {
+          "title": "Natural Thoughts - DVNIEL Remix",
+          "artist": "YannaY, Dvniel Mx",
+          "id": "1pHY39TUCc4EfxMFXz1Ld2",
+          "bpm": 86,
+          "source": "https://www.beatport.com/artist/yannay/838769/tracks",
+          "review": "candidate",
+          "durationSeconds": 502,
+          "durationSource": "https://open.spotify.com/embed/track/1pHY39TUCc4EfxMFXz1Ld2"
+        },
+        {
+          "title": "Bèldere",
+          "artist": "Dvniel Mx",
+          "id": "4pe83bT1ALFi12FEOkdgRP",
+          "bpm": 86,
+          "source": "https://www.beatport.com/artist/dvniel-mx/1163385/tracks?page=1&per_page=100",
+          "review": "candidate",
+          "durationSeconds": 502,
+          "durationSource": "https://open.spotify.com/embed/track/4pe83bT1ALFi12FEOkdgRP"
+        },
+        {
+          "title": "Apano Stin Triantafylia - Olendo remix",
+          "artist": "Pausis, Olendo",
+          "id": "24xkY79ESKj6ItRGIAb974",
+          "bpm": 86,
+          "source": "https://volumo.com/track/6076766-apano-stin-triantafylia-olendo-remix",
+          "review": "candidate",
+          "durationSeconds": 509,
+          "durationSource": "https://open.spotify.com/embed/track/24xkY79ESKj6ItRGIAb974"
+        },
+        {
+          "title": "Totem - Steffen Kirchhoff Revision",
+          "artist": "J.Pool, Steffen Kirchhoff",
+          "bpm": 85,
+          "id": "2wxffPi22y7OrChn7H5gQA",
+          "source": "https://www.beatport.com/artist/jpool/751816/tracks?page=2&per_page=50",
+          "durationSeconds": 452,
+          "review": "candidate",
+          "durationSource": "https://open.spotify.com/embed/track/2wxffPi22y7OrChn7H5gQA"
+        },
+        {
+          "title": "Kululu",
+          "artist": "Olendo",
+          "bpm": 170,
+          "id": "1k2WVxT3R50b4m0bXD8hPV",
+          "source": "https://songbpm.com/@olendo/kululu-9Y4rluldNw",
+          "durationSeconds": 545,
+          "review": "candidate",
+          "durationSource": "https://open.spotify.com/embed/track/1k2WVxT3R50b4m0bXD8hPV"
+        },
+        {
+          "title": "(Y)",
+          "artist": "QOSQI",
+          "bpm": 172,
+          "id": "0XLz5g7gjH5OMh9zKUnXrD",
+          "source": "https://songbpm.com/@qosqi/y-meh0q",
+          "durationSeconds": 534,
+          "review": "candidate",
+          "durationSource": "https://open.spotify.com/embed/track/0XLz5g7gjH5OMh9zKUnXrD"
+        }
+      ]
     }
   ]
 }
