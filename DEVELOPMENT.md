@@ -29,3 +29,5 @@ The four app bands are 165–168, 169–173, 174–178 and 179–182 SPM. Each p
 Spotify copies, incomplete transfers and personal additions are keyed by collection ID and cadence range. Legacy copies remain in storage and are reused only when their saved selection signature matches. A Spotify copy is created only on an explicit listen action. Deep links can use `?playlist=collection-id&cadence=169–173`.
 
 Concrete Poetry has 30 tracks in 169–173 SPM. `tempoSources` preserves the reviewed metadata references and `durationSeconds` comes from each exact public Spotify recording. These are source checks, not full-track listening or running validation. The draft mirrors this finalized selection.
+
+Ethnic Beats is a separate 30-track first listening edition at 169–173 SPM. Its brief and tempo-review limits are stored with the collection. Source checks are not a complete listening/arrangement/run test. `artworkPending` renders a plain text placeholder until a separate cover is approved. Concrete Poetry and previous personal Spotify copies remain unchanged.

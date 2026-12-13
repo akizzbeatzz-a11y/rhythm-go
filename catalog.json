@@ -429,6 +429,415 @@
         }
       ],
       "tempoReview": "Reported tempos checked against linked sources. Exact Spotify recordings and credits checked. Full-track listening and running validation pending."
+    },
+    {
+      "id": "ethnic-beats",
+      "name": "Ethnic Beats",
+      "shelf": "Open Heat",
+      "range": "169–173",
+      "description": "Organic electronics, striking voices and instruments, Middle Eastern melodies and desert edges. A warm, percussive journey through global grooves.",
+      "artworkPending": true,
+      "tempoReview": "Reported tempos checked against linked sources and exact Spotify recording identities verified. First listening edition: full-track listening, groove, arrangement and running validation pending.",
+      "curationBrief": {
+        "sound": "Electronic and organic, centred on Middle Eastern sounds with room for other regions. Groovy energy, vocals or distinctive instruments, and musical development. Desert blues and Gnawa influences welcome.",
+        "exclude": "Latin American folktronica; static beats with only minor variations.",
+        "referenceLabels": [
+          "Cosmic Awakenings",
+          "Cosmovision Records",
+          "Shango Records",
+          "Lump Records"
+        ],
+        "artwork": "Pending. Create and review one human-inclusive cover separately."
+      },
+      "tracks": [
+        {
+          "id": "52ovkFvGrskjFuolZPIyTm",
+          "bpm": 85,
+          "source": "https://www.beatport.com/artist/ben-vincent/998552/tracks?page=2&per_page=25",
+          "title": "Naked Spirit",
+          "artist": "Ben & Vincent",
+          "durationSeconds": 458,
+          "review": "source-checked",
+          "tempoSources": [
+            "https://www.beatport.com/artist/ben-vincent/998552/tracks?page=2&per_page=25"
+          ]
+        },
+        {
+          "title": "Dune",
+          "artist": "Zedjue, Archikilla",
+          "bpm": 85,
+          "id": "5Kq1aeoKzGbBX0v6e1Zrcp",
+          "source": "https://www.beatport.com/artist/zedjue/1062924/tracks?page=1&per_page=25&preorders=false",
+          "durationSeconds": 348,
+          "review": "source-checked",
+          "durationSource": "https://open.spotify.com/embed/track/5Kq1aeoKzGbBX0v6e1Zrcp",
+          "tempoSources": [
+            "https://www.beatport.com/artist/zedjue/1062924/tracks?page=1&per_page=25&preorders=false",
+            "https://volumo.com/album/853567051417-cold-sun"
+          ]
+        },
+        {
+          "id": "1uB16grQRKxqba9wetxAJB",
+          "bpm": 85,
+          "source": "https://www.beatport.com/track/time-will-heal/20283390",
+          "title": "Time Will Heal",
+          "artist": "Gilarden",
+          "durationSeconds": 349,
+          "review": "source-checked",
+          "tempoSources": [
+            "https://www.beatport.com/track/time-will-heal/20283390"
+          ]
+        },
+        {
+          "id": "44DEQzply5dlpnzpAmz0wX",
+          "bpm": 86,
+          "source": "https://www.beatport.com/label/cosmovision-records/81394/tracks",
+          "title": "Raga Step",
+          "artist": "Somko, MAGISUS, Benny Langfur",
+          "durationSeconds": 349,
+          "review": "source-checked",
+          "tempoSources": [
+            "https://www.beatport.com/label/cosmovision-records/81394/tracks"
+          ]
+        },
+        {
+          "title": "Habibi - Jose Solano Remix",
+          "artist": "Jota Karloza, Jose Solano",
+          "bpm": 85,
+          "id": "31kXHR08A4JG6cNYixcvai",
+          "source": "https://www.beatport.com/artist/jota-karloza/523230/tracks",
+          "durationSeconds": 418,
+          "review": "source-checked",
+          "durationSource": "https://open.spotify.com/embed/track/31kXHR08A4JG6cNYixcvai",
+          "tempoSources": [
+            "https://www.beatport.com/artist/jota-karloza/523230/tracks"
+          ]
+        },
+        {
+          "id": "6RYbux7rG5Lwqxz4mV3L0R",
+          "bpm": 170,
+          "source": "https://tunebat.com/Info/SKY-KNIGHT-FEARSTbeats/6cENwDGJsuMsrTyBW7LC9e",
+          "title": "Gates of Samsara",
+          "artist": "Azam Ali, Sinan Cem Eroglu",
+          "durationSeconds": 235,
+          "review": "source-checked",
+          "tempoSources": [
+            "https://tunebat.com/Info/SKY-KNIGHT-FEARSTbeats/6cENwDGJsuMsrTyBW7LC9e"
+          ],
+          "tempoEvidenceNote": "170 BPM is listed in the related-track table of the linked source; direct recording tempo page was unavailable."
+        },
+        {
+          "title": "Apano Stin Triantafylia - Olendo remix",
+          "artist": "Pausis, Olendo",
+          "id": "24xkY79ESKj6ItRGIAb974",
+          "bpm": 86,
+          "source": "https://volumo.com/track/6076766-apano-stin-triantafylia-olendo-remix",
+          "review": "source-checked",
+          "durationSeconds": 509,
+          "durationSource": "https://open.spotify.com/embed/track/24xkY79ESKj6ItRGIAb974",
+          "tempoSources": [
+            "https://volumo.com/track/6076766-apano-stin-triantafylia-olendo-remix"
+          ]
+        },
+        {
+          "title": "Salda",
+          "artist": "Stephane Salerno, Eretna",
+          "bpm": 86,
+          "id": "7HkiYHrEdGZrZ5k8zkkBAq",
+          "source": "https://www.beatport.com/artist/stephane-salerno/722347/tracks?page=1&per_page=150",
+          "durationSeconds": 369,
+          "review": "source-checked",
+          "durationSource": "https://open.spotify.com/embed/track/7HkiYHrEdGZrZ5k8zkkBAq",
+          "tempoSources": [
+            "https://www.beatport.com/artist/stephane-salerno/722347/tracks?page=1&per_page=150"
+          ]
+        },
+        {
+          "title": "Shemirane",
+          "artist": "Ko Shin Moon, Ali Tekbaş",
+          "bpm": 85,
+          "id": "6pGSuqxHLJBB6hlDbTiPXG",
+          "source": "https://www.beatport.com/track/shemirane-feat-ali-tekbas/16652074",
+          "durationSeconds": 240,
+          "review": "source-checked",
+          "durationSource": "https://open.spotify.com/embed/track/6pGSuqxHLJBB6hlDbTiPXG",
+          "tempoSources": [
+            "https://www.beatport.com/track/shemirane-feat-ali-tekbas/16652074"
+          ]
+        },
+        {
+          "title": "Kum",
+          "artist": "islandman",
+          "bpm": 170,
+          "id": "2yAkWxOQwAqhC15vBK6ylR",
+          "source": "https://songbpm.com/@islandman/kum-MHgLpIdIig",
+          "durationSeconds": 385,
+          "review": "source-checked",
+          "durationSource": "https://open.spotify.com/embed/track/2yAkWxOQwAqhC15vBK6ylR",
+          "tempoSources": [
+            "https://songbpm.com/@islandman/kum-MHgLpIdIig",
+            "https://trackify.am/track/2yAkWxOQwAqhC15vBK6ylR/tempo"
+          ]
+        },
+        {
+          "id": "7swoU0iXOo8m84oclQkmP4",
+          "bpm": 85,
+          "source": "https://trackify.am/track/7swoU0iXOo8m84oclQkmP4/tempo",
+          "title": "Medahat",
+          "artist": "Acid Arab",
+          "durationSeconds": 271,
+          "review": "source-checked",
+          "tempoSources": [
+            "https://trackify.am/track/7swoU0iXOo8m84oclQkmP4/tempo",
+            "https://radiostars.fr/morceau/acid-arab-medahat-3832290"
+          ]
+        },
+        {
+          "title": "Tzenni",
+          "artist": "Noura Mint Seymali",
+          "bpm": 173,
+          "id": "3qkme5ETAF9SPxFu54OIJT",
+          "source": "https://songdata.io/track/3qkme5ETAF9SPxFu54OIJT/Tzenni-by-Noura-Mint-Seymali",
+          "durationSeconds": 315,
+          "review": "source-checked",
+          "tempoSources": [
+            "https://songdata.io/track/3qkme5ETAF9SPxFu54OIJT/Tzenni-by-Noura-Mint-Seymali",
+            "https://songbpm.com/@noura-mint-seymali/tzenni"
+          ]
+        },
+        {
+          "id": "4ZzCJrN0uKNn9prstV03Ob",
+          "bpm": 85,
+          "source": "https://chordu.com/chords-tabs-the-lantern-id_IVFfjus6BtQ",
+          "title": "The Lantern",
+          "artist": "Beats Antique",
+          "durationSeconds": 238,
+          "review": "source-checked",
+          "tempoSources": [
+            "https://chordu.com/chords-tabs-the-lantern-id_IVFfjus6BtQ",
+            "https://jog.fm/world-workout-songs.168?bpm=168&sort=popularity"
+          ]
+        },
+        {
+          "id": "0ZRw5nTv9rzBI31Zc7QS9O",
+          "bpm": 85,
+          "source": "https://www.beatport.com/label/black-swan/25260/tracks?page=1&per_page=150&preorders=false",
+          "title": "Wandering Sadhu (Jef Stott Remix)",
+          "artist": "Desert Dwellers, Jef Stott",
+          "durationSeconds": 394,
+          "review": "source-checked",
+          "tempoSources": [
+            "https://www.beatport.com/label/black-swan/25260/tracks?page=1&per_page=150&preorders=false"
+          ]
+        },
+        {
+          "id": "1bQ2CTGo2F2JmctK3ieGET",
+          "bpm": 85,
+          "source": "https://www.beatport.com/artist/sahale/598169/tracks?page=1&per_page=100",
+          "title": "Who we are",
+          "artist": "Sahalé",
+          "durationSeconds": 393,
+          "review": "source-checked",
+          "tempoSources": [
+            "https://www.beatport.com/artist/sahale/598169/tracks?page=1&per_page=100"
+          ]
+        },
+        {
+          "title": "6hz",
+          "artist": "Seventh Soul",
+          "id": "0CxD5OCAqNXb0q0NyOnDJg",
+          "bpm": 85,
+          "source": "https://www.beatport.com/track/6hz/15634722",
+          "review": "source-checked",
+          "durationSeconds": 463,
+          "durationSource": "https://open.spotify.com/embed/track/0CxD5OCAqNXb0q0NyOnDJg",
+          "tempoSources": [
+            "https://www.beatport.com/track/6hz/15634722"
+          ]
+        },
+        {
+          "title": "N.mor",
+          "artist": "Dvniel Mx",
+          "id": "48T8FrZUoPZoYujl7kIXbA",
+          "bpm": 86,
+          "source": "https://www.beatport.com/artist/dvniel-mx/1163385/tracks?page=1&per_page=100",
+          "review": "source-checked",
+          "durationSeconds": 409,
+          "durationSource": "https://open.spotify.com/embed/track/48T8FrZUoPZoYujl7kIXbA",
+          "tempoSources": [
+            "https://www.beatport.com/artist/dvniel-mx/1163385/tracks?page=1&per_page=100",
+            "https://volumo.com/artist/372668-dvniel-mx/tracks"
+          ]
+        },
+        {
+          "id": "1Ei61bv3tXyPMCi3xj46P0",
+          "bpm": 86,
+          "source": "https://www.beatport.com/label/cosmovision-records/81394/tracks?page=2&per_page=100&preorders=false",
+          "title": "Water Spell - Dvniel Remix",
+          "artist": "Firas Nassri, Sasha Theodora, Dvniel Mx",
+          "durationSeconds": 404,
+          "review": "source-checked",
+          "tempoSources": [
+            "https://www.beatport.com/label/cosmovision-records/81394/tracks?page=2&per_page=100&preorders=false"
+          ]
+        },
+        {
+          "title": "The Lost City - DVNIEL Remix",
+          "artist": "Juliano Gomez, Dvniel Mx",
+          "id": "7pYioRTkxieEqiRPS6cfae",
+          "bpm": 85,
+          "source": "https://www.beatport.com/artist/juliano-gomez/724225/tracks?page=2&per_page=50&preorders=false",
+          "review": "source-checked",
+          "durationSeconds": 460,
+          "durationSource": "https://open.spotify.com/embed/track/7pYioRTkxieEqiRPS6cfae",
+          "tempoSources": [
+            "https://www.beatport.com/artist/juliano-gomez/724225/tracks?page=2&per_page=50&preorders=false",
+            "https://www.beatport.com/artist/juliano-gomez/724225/tracks?page=4&per_page=25&preorders=false"
+          ]
+        },
+        {
+          "title": "Natural Thoughts - DVNIEL Remix",
+          "artist": "YannaY, Dvniel Mx",
+          "id": "1pHY39TUCc4EfxMFXz1Ld2",
+          "bpm": 86,
+          "source": "https://www.beatport.com/artist/yannay/838769/tracks",
+          "review": "source-checked",
+          "durationSeconds": 502,
+          "durationSource": "https://open.spotify.com/embed/track/1pHY39TUCc4EfxMFXz1Ld2",
+          "tempoSources": [
+            "https://www.beatport.com/artist/yannay/838769/tracks"
+          ]
+        },
+        {
+          "id": "6BNgy3Q6w7veQ2JOGZJrPM",
+          "bpm": 85,
+          "source": "https://www.beatport.com/artist/tahum/1006205/tracks?page=1&per_page=100",
+          "title": "Ma'at",
+          "artist": "Tahüm",
+          "durationSeconds": 198,
+          "review": "source-checked",
+          "tempoSources": [
+            "https://www.beatport.com/artist/tahum/1006205/tracks?page=1&per_page=100"
+          ]
+        },
+        {
+          "id": "1xABPjO5jQOZLhuBSsFKAC",
+          "bpm": 85,
+          "source": "https://www.beatport.com/track/light-of-the-north/16480598",
+          "title": "Light of the North (Vocal Version)",
+          "artist": "Kalya Scintilla, Marya Stark",
+          "durationSeconds": 330,
+          "review": "source-checked",
+          "tempoSources": [
+            "https://www.beatport.com/track/light-of-the-north/16480598"
+          ]
+        },
+        {
+          "id": "1lTJeLNwgDRWi26gf6Rc1H",
+          "bpm": 85,
+          "source": "https://www.beatport.com/track/myth-of-the-cave/16818139",
+          "title": "Myth of the Cave",
+          "artist": "Deya Dova",
+          "durationSeconds": 437,
+          "review": "source-checked",
+          "tempoSources": [
+            "https://www.beatport.com/track/myth-of-the-cave/16818139"
+          ]
+        },
+        {
+          "id": "1B8Q1X5U8aUtPQyt1xz0cx",
+          "bpm": 85,
+          "source": "https://set79.com/tracklist/soundcloud.com/desert-trax/desert-dwellers-saraswatis-twerkaba-clozee-lusid-remix",
+          "title": "Saraswati Twerkaba (CloZee & LuSiD Remix)",
+          "artist": "Desert Dwellers, CloZee, LuSiD",
+          "durationSeconds": 235,
+          "review": "source-checked",
+          "tempoSources": [
+            "https://set79.com/tracklist/soundcloud.com/desert-trax/desert-dwellers-saraswatis-twerkaba-clozee-lusid-remix",
+            "https://www.mixgraph.io/artists/desert-dwellers"
+          ]
+        },
+        {
+          "id": "0oxdNdKjREbNoMoxGRr9Gk",
+          "bpm": 85,
+          "source": "https://www.beatport.com/artist/pere/946528/tracks?page=1&per_page=50&preorders=false",
+          "title": "Riding Through - Geometrae Remix",
+          "artist": "Liquid Bloom, PERE, Geometrae",
+          "durationSeconds": 291,
+          "review": "source-checked",
+          "tempoSources": [
+            "https://www.beatport.com/artist/pere/946528/tracks?page=1&per_page=50&preorders=false"
+          ]
+        },
+        {
+          "title": "Bèldere",
+          "artist": "Dvniel Mx",
+          "id": "4pe83bT1ALFi12FEOkdgRP",
+          "bpm": 86,
+          "source": "https://www.beatport.com/artist/dvniel-mx/1163385/tracks?page=1&per_page=100",
+          "review": "source-checked",
+          "durationSeconds": 502,
+          "durationSource": "https://open.spotify.com/embed/track/4pe83bT1ALFi12FEOkdgRP",
+          "tempoSources": [
+            "https://www.beatport.com/artist/dvniel-mx/1163385/tracks?page=1&per_page=100",
+            "https://www.beatport.com/label/baikal-nomads/75542/tracks?facets%5B0%5D=artistName%3ATheo+Gramal&facets%5B1%5D=currentStatus%3AExclusive&page=4&perPage=50&per_page=100&sortBy=publishDate+DESC%2C+releaseId+DESC"
+          ]
+        },
+        {
+          "title": "Kululu",
+          "artist": "Olendo",
+          "bpm": 170,
+          "id": "1k2WVxT3R50b4m0bXD8hPV",
+          "source": "https://songbpm.com/@olendo/kululu-9Y4rluldNw",
+          "durationSeconds": 545,
+          "review": "source-checked",
+          "durationSource": "https://open.spotify.com/embed/track/1k2WVxT3R50b4m0bXD8hPV",
+          "tempoSources": [
+            "https://songbpm.com/@olendo/kululu-9Y4rluldNw",
+            "https://open.music-worx.com/ru/track/kululu/1418960"
+          ]
+        },
+        {
+          "title": "Totem - Steffen Kirchhoff Revision",
+          "artist": "J.Pool, Steffen Kirchhoff",
+          "bpm": 85,
+          "id": "2wxffPi22y7OrChn7H5gQA",
+          "source": "https://www.beatport.com/artist/jpool/751816/tracks?page=2&per_page=50",
+          "durationSeconds": 452,
+          "review": "source-checked",
+          "durationSource": "https://open.spotify.com/embed/track/2wxffPi22y7OrChn7H5gQA",
+          "tempoSources": [
+            "https://www.beatport.com/artist/jpool/751816/tracks?page=2&per_page=50",
+            "https://www.beatport.com/artist/steffen-kirchhoff/123293/tracks"
+          ]
+        },
+        {
+          "title": "Komorebi",
+          "artist": "Joaquín Cornejo, Wabi Sabi",
+          "bpm": 86,
+          "id": "6Oq4ZZzD2zIKWRX3FMIhNR",
+          "source": "https://www.beatport.com/track/komorebi/13475527",
+          "durationSeconds": 339,
+          "review": "source-checked",
+          "durationSource": "https://open.spotify.com/embed/track/6Oq4ZZzD2zIKWRX3FMIhNR",
+          "tempoSources": [
+            "https://www.beatport.com/track/komorebi/13475527"
+          ]
+        },
+        {
+          "title": "ChillNopedie",
+          "artist": "Jose Solano",
+          "bpm": 85,
+          "id": "29UuJ24Ji2KUdQf0DwLhjg",
+          "source": "https://www.beatport.com/artist/jose-solano/224153/tracks?page=3&per_page=25&preorders=false",
+          "durationSeconds": 253,
+          "review": "source-checked",
+          "durationSource": "https://open.spotify.com/embed/track/29UuJ24Ji2KUdQf0DwLhjg",
+          "tempoSources": [
+            "https://www.beatport.com/artist/jose-solano/224153/tracks?page=3&per_page=25&preorders=false"
+          ]
+        }
+      ]
     }
   ]
 }

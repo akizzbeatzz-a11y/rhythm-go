@@ -4,6 +4,10 @@ from playwright.sync_api import sync_playwright
 url=sys.argv[1];repo=Path(__file__).resolve().parents[1]
 collection=json.loads((repo/'catalog.json').read_text())['collections'][0]
 assert collection['range']=='169–173'
+ethnic=json.loads((repo/'catalog.json').read_text())['collections'][1]
+assert ethnic['id']=='ethnic-beats' and ethnic['range']=='169–173' and ethnic['artworkPending']
+assert len(ethnic['tracks'])==len({t['id'] for t in ethnic['tracks']})==30
+assert all(any(169<=v<=173 for v in [t['bpm'],t['bpm']*2,t['bpm']/2]) for t in ethnic['tracks'])
 tracks=collection['tracks'];assert len(tracks)==len({t['id'] for t in tracks})==30
 assert all(any(169<=v<=173 for v in [t['bpm'],t['bpm']*2,t['bpm']/2]) for t in tracks)
 assert all(t['durationSeconds']>=120 and t['tempoSources'] and t['review']=='source-checked' for t in tracks)
@@ -16,20 +20,25 @@ with sync_playwright() as pw:
   p=b.new_page(viewport={'width':w,'height':850},ignore_https_errors=True)
   p.add_init_script("localStorage.setItem('rhythm-go-v1',JSON.stringify({tempo:'170–175',custom:'keep'}))")
   p.route('**/*',lambda r:r.continue_() if r.request.url.startswith(url) else r.abort())
-  p.goto(url);p.locator('.record-open').wait_for()
+  p.goto(url);p.get_by_role('button',name='Concrete Poetry',exact=False).wait_for()
   assert p.locator('#tempos button').all_inner_texts()==['165–168','169–173','174–178','179–182']
   assert p.locator('#cad').inner_text()=='169–173 SPM'
   for band,count,half in [('165–168',0,'82.5–84'),('169–173',30,'84.5–86.5'),('174–178',0,'87–89'),('179–182',0,'89.5–91')]:
    p.get_by_role('button',name=band,exact=True).click();assert p.locator('#half').inner_text().startswith(half)
    assert p.evaluate('document.documentElement.scrollWidth<=innerWidth')
    if count:
-    p.locator('.record-open').click();assert p.locator('#detailTracks .track-row').count()==count;assert p.locator('#detailRange').inner_text()==band+' SPM';p.locator('#detailBack').click()
+    assert p.locator('.record-open').count()==2
+    p.get_by_role('button',name='Concrete Poetry',exact=False).click();assert p.locator('#detailTracks .track-row').count()==count;assert p.locator('#detailRange').inner_text()==band+' SPM';p.locator('#detailBack').click()
    else:assert p.locator('.record-open').count()==0;assert p.locator('.empty').is_visible()
   assert p.evaluate("JSON.parse(localStorage.getItem('rhythm-go-v1')).custom")=='keep'
   assert p.evaluate('catalog.collections[0]')==collection
   # Old shared links must open the complete fixed playlist, never a renamed subset.
   p.goto(url+'?playlist=concrete-poetry&cadence=174–178');p.locator('#detailTitle').wait_for()
   assert p.locator('#detailRange').inner_text()=='169–173 SPM';assert p.locator('#detailTracks .track-row').count()==30
+  p.locator('#detailBack').click();p.get_by_role('button',name='Ethnic Beats',exact=False).click()
+  assert p.locator('#detailTracks .track-row').count()==30 and p.locator('#detailRange').inner_text()=='169–173 SPM'
+  assert p.locator('#detailArt').inner_text()=='Cover to follow'
+  assert p.evaluate("(()=>{let d=document.querySelector('#playlistDetail');return d.scrollWidth<=d.clientWidth})()")
   p.close();print(w,'fixed range, legacy selection, deep link and storage OK',flush=True)
  p=b.new_page(ignore_https_errors=True);created=[];adds={}
  legacy={'version':'old-19-track-selection','url':'https://open.spotify.com/playlist/'+'L'*22}
@@ -42,7 +51,7 @@ with sync_playwright() as pw:
    assert 'L'*22 not in u and 'O'*22 not in u,'Existing personal playlist was accessed'
    if '/v1/me/playlists' in u:
     if method=='GET':return r.fulfill(json={'items':[]})
-    body=r.request.post_data_json;id='A'*22;created.append((id,body));adds[id]=[];return r.fulfill(json={'id':id,'external_urls':{'spotify':'https://open.spotify.com/playlist/'+id}})
+    body=r.request.post_data_json;id=chr(65+len(created))*22;created.append((id,body));adds[id]=[];return r.fulfill(json={'id':id,'external_urls':{'spotify':'https://open.spotify.com/playlist/'+id}})
    if u.endswith('/v1/me'):return r.fulfill(json={'id':'test-owner'})
    if '/items' in u:
     id=u.split('/playlists/')[1].split('/')[0]
@@ -50,7 +59,7 @@ with sync_playwright() as pw:
     adds[id].extend(r.request.post_data_json['uris']);return r.fulfill(json={'snapshot_id':'saved'})
    return r.fulfill(json={'images':[]})
   return r.continue_() if u.startswith(url) else r.abort()
- p.route('**/*',route);p.goto(url);p.locator('#disconnect').wait_for();p.locator('.record-open').wait_for()
+ p.route('**/*',route);p.goto(url);p.locator('#disconnect').wait_for();p.get_by_role('button',name='Concrete Poetry',exact=False).wait_for()
  assert not created,'Loading the app created a Spotify copy'
  def make_playlist():return p.evaluate("async()=>await make(catalog.collections[0],document.createElement('button'),document.createElement('p'))")
  a=make_playlist();assert len(created)==1;assert make_playlist()==a;assert len(created)==1
@@ -60,6 +69,11 @@ with sync_playwright() as pw:
  assert stored['playlistCopies']['concrete-poetry|174–178']==other
  assert stored['playlistCopies']['concrete-poetry|169–173']['url']==a
  assert stored['custom']=='keep' and stored['favorites']['concrete-poetry']
+ other_copy=p.evaluate("async()=>await make(catalog.collections[1],document.createElement('button'),document.createElement('p'))")
+ assert len(created)==2 and other_copy!=a and created[1][1]['name']=='dig&run. / Ethnic Beats · 169–173'
+ assert adds[created[1][0]]==['spotify:track:'+t['id'] for t in ethnic['tracks']]
+ stored=json.loads(p.evaluate("localStorage.getItem('rhythm-go-v1')"));assert stored['playlistCopies']['concrete-poetry|169–173']['url']==a
+ assert stored['playlistCopies']['ethnic-beats|169–173']['url']==other_copy
  p.evaluate("sessionStorage.setItem('dig-open-after-login','concrete-poetry');sessionStorage.setItem('dig-range-after-login','174–178');reopenPending()")
  assert p.locator('#detailRange').inner_text()=='169–173 SPM';assert p.locator('#detailTracks .track-row').count()==30
  print('Mocked exact 30-track Spotify transfer/order, reuse, old-copy protection and OAuth resume OK',flush=True)
