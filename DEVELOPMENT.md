@@ -1,0 +1,23 @@
+# dig&run development
+
+The app stays static on Render. No framework, database or extra hosted service is required for these features.
+
+- `index.html` holds the existing catalogue and Spotify copy flow.
+- `app-features.js` adds the support placeholder, manual update control, artist views and personal Spotify additions.
+- `artists.json` is fetched only when an artist is opened. Spotify IDs come from exact track credits. Short biographies carry their artist or label source. Others show the catalogue selection and a direct artist link. Photos are fetched only on demand while connected to Spotify.
+- Spotify additions are read-only imports from the user's saved personal playlist copy. They are scoped by Spotify account in local storage on that device. They have no inferred BPM and never enter `accepted()` or change the shared catalogue. Sync failures preserve the last successful snapshot. No background polling or scheduled sync is added.
+- The support button has no payment link yet.
+- `build.json` and `APP_BUILD` in `app-features.js` and the version query on the CSS/JS links in `index.html` must receive the same new version on app releases. A foreground version check offers a refresh without clearing user storage. Regular app changes do not require reinstalling a Home Screen shortcut. iOS may still cache the shortcut's icon or name separately.
+- The approved logo, Home Screen icon and current playlist artworks are unchanged by this release. Future cover edits are reviewed individually and must include a human presence.
+
+## Checks
+
+Install Playwright in a development environment and its Chromium browser. Serve the repository with `python -m http.server 8090`, then run:
+
+```sh
+python tests/browser_features.py http://127.0.0.1:8090/
+```
+
+Set `CHROMIUM_PATH` if using a separately installed Chromium executable. The test covers responsive layouts, artist loading, support messaging, deep links, read-only paginated Spotify additions, preservation of personal data, failure and retry behaviour, removals and update notices. Spotify responses are simulated; this does not prove access for a real user's developer allowlist/account.
+
+The Playlist Studio in ChatGPT is an editorial workspace. Editing a Page does not directly write to the public app; ask ChatGPT to publish the intended changes, verify tempos, test and deploy. The catalogue automation remains paused.

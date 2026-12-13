@@ -1,0 +1,50 @@
+/* Small, on-demand features. No background Spotify polling or new framework. */
+const APP_BUILD='2026-12-13.5';
+function el(tag,text,className){const x=document.createElement(tag);if(text!==undefined)x.textContent=text;if(className)x.className=className;return x}
+function externalLink(label,url){const a=el('a',label);a.href=url;a.target='_blank';a.rel='noopener';return a}
+function safeHttps(url){try{const u=new URL(url);return u.protocol==='https:'?u.href:null}catch{return null}}
+function smallDialog(id,title){const d=el('dialog',undefined,'small-dialog');d.id=id;const h=el('h2',title);h.id=id+'Title';d.setAttribute('aria-labelledby',h.id);const close=button('Close',()=>d.close());close.className='close';d.append(close,h);document.body.append(d);return d}
+const supportDialog=smallDialog('supportDialog','Support the digging');supportDialog.append(el('p','Help keep dig&run. independent and the record digging going.'),el('p','A way to contribute is coming soon.'));
+$('#support').onclick=()=>supportDialog.showModal();
+const updateControls=el('div',undefined,'update-controls'),refreshButton=button('Update app',()=>{const u=new URL(location.href);u.searchParams.set('refresh',Date.now().toString());if(detailCollection)u.searchParams.set('playlist',detailCollection.id);location.replace(u.href)}),buildLabel=el('small','No reinstall needed for app updates.');updateControls.append(refreshButton,buildLabel);$('footer').append(updateControls);
+let lastBuildCheck=0;async function checkForUpdate(){if(Date.now()-lastBuildCheck<60000)return;lastBuildCheck=Date.now();try{const r=await fetch('build.json',{cache:'no-store'});if(!r.ok)return;const b=await r.json();if(b.version!==APP_BUILD&&!$('#updateBanner')){const banner=el('div','A fresh version is ready.','update-banner');banner.id='updateBanner';banner.setAttribute('role','status');banner.append(button('Update app',()=>refreshButton.click()));$('main').prepend(banner)}}catch{}}
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)checkForUpdate()});checkForUpdate();
+let artistIndexPromise=null;function artistIndex(){return artistIndexPromise||(artistIndexPromise=fetch('artists.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('Artist index unavailable');return r.json()}).catch(()=>{artistIndexPromise=null;return {artists:{},trackArtists:{}}}))}
+function bylineNames(t){return (t.artist||'Unknown artist').split(/,|\s+\/\s+/).map(x=>x.trim()).filter(Boolean)}
+function canonicalName(s){return s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/ı/g,'i')}
+const artistDialog=smallDialog('artistDetail','Artist'),artistBody=el('div');artistDialog.append(artistBody);let artistRequest=0;artistDialog.addEventListener('close',()=>artistRequest++);
+function artistButtons(host,t){host.className='artist-byline';host.replaceChildren(...bylineNames(t).map(name=>{const b=button(name,()=>openArtist(name,t));b.className='artist-link';return b}))}
+async function openArtist(name,track){const request=++artistRequest;$('#artistDetailTitle').textContent=name;artistBody.replaceChildren(el('p','Loading artist…'));if(!artistDialog.open)artistDialog.showModal();const index=await artistIndex();if(request!==artistRequest||!artistDialog.open)return;
+ const mapped=(index.trackArtists[track.id]||[]).find(a=>canonicalName(a.name)===canonicalName(name));
+ let profile=(mapped&&index.artists[mapped.id])||Object.values(index.artists).find(a=>canonicalName(a.name)===canonicalName(name))||{name};
+ const artistName=profile.name||name,spotify=profile.spotifyId?'https://open.spotify.com/artist/'+profile.spotifyId:'https://open.spotify.com/search/'+encodeURIComponent(artistName);
+ const selections=catalog.collections.flatMap(c=>c.tracks.filter(t=>bylineNames(t).some(n=>canonicalName(n)===canonicalName(name))).map(t=>({c,t}))),unique=[...new Map(selections.map(x=>[x.t.id,x])).values()];
+ const first=el('div',artistName.split(/\s+/).map(x=>x[0]).slice(0,2).join(''),'artist-initial');first.setAttribute('aria-hidden','true');artistBody.replaceChildren(first);
+ if(profile.bio)artistBody.append(el('p',profile.bio));
+ artistBody.append(el('p',unique.length?unique.length+' '+(unique.length===1?'track':'tracks')+' selected in dig&run. Across '+[...new Set(selections.map(x=>x.c.name))].join(', ')+'.':'A personal Spotify find. Tempo still needs checking.','artist-note'));
+ const links=el('div',undefined,'artist-links');const spotifyLink=externalLink('Open artist on Spotify ↗',spotify),spotifyIcon=el('img');spotifyIcon.src='assets/spotify-icon-black.svg';spotifyIcon.alt='';spotifyIcon.width=24;spotifyIcon.height=24;spotifyLink.prepend(spotifyIcon);links.append(spotifyLink);
+ if(safeHttps(profile.website))links.append(externalLink('Artist website ↗',profile.website));
+ const buy=safeHttps(profile.bandcamp)||selections.map(x=>safeHttps(x.t.bandcamp)).find(Boolean);if(buy)links.append(externalLink('Buy music ↗',buy));
+ artistBody.append(links);if(profile.source)artistBody.append(externalLink('About this artist · source ↗',profile.source));
+ const list=el('ul',undefined,'artist-tracks');for(const {c,t} of unique){const li=el('li');li.append(el('strong',t.title),el('small',c.name+' · '+t.bpm+' BPM'),externalLink('Track on Spotify ↗','https://open.spotify.com/track/'+t.id));list.append(li)}artistBody.append(el('h3','In the collection'),list);
+ // Photos are requested only after this artist page opens, using an exact Spotify ID.
+ if(authReady&&profile.spotifyId){try{const data=await api('/artists/'+profile.spotifyId);if(request!==artistRequest||!artistDialog.open)return;const image=safeHttps(data.images?.find(i=>i.width>=160)?.url||data.images?.[0]?.url);if(image){const img=el('img',undefined,'artist-photo');img.src=image;img.alt=artistName;img.loading='lazy';img.onerror=()=>img.replaceWith(first);first.replaceWith(img)}if(!profile.bio&&data.genres?.length)artistBody.insertBefore(el('p',data.genres.join(' · '),'artist-note'),links)}catch{}}
+}
+const detailTools=el('div',undefined,'sync-tools'),syncButton=button('Sync Spotify additions',()=>syncSpotifyFinds(detailCollection)),syncStatus=el('p');syncButton.id='syncSpotify';syncStatus.id='syncStatus';syncStatus.setAttribute('role','status');detailTools.append(syncButton,syncStatus);$('.listen-bar').after(detailTools);const personalFinds=el('section');personalFinds.id='personalFinds';$('#detailTracks').after(personalFinds);
+let accountPromise=null;function spotifyAccount(){if(!authReady)return Promise.reject(Error('Connect Spotify first.'));return accountPromise||(accountPromise=api('/me').then(me=>{if(!me.id)throw Error('Spotify account unavailable.');return me.id}).catch(e=>{accountPromise=null;throw e}))}
+function personalCopy(c){return valid(playlistCopies[c.id]?.url)||valid(links[c.id+'|'+c.range])||currentCopy(c)}
+let syncRunning=false;
+function showFinds(c,items){if(detailCollection?.id!==c.id)return;items=items?.filter(t=>!c.tracks.some(known=>known.id===t.id));personalFinds.replaceChildren();if(!items?.length)return;personalFinds.append(el('h3','Your Spotify finds'),el('p','Personal additions on this device. Tempo has not been checked; these are kept outside the cadence selection.','finds-note'));
+ for(const t of items){const row=el('div',undefined,'personal-find'),byline=el('div');row.append(el('strong',t.title));artistButtons(byline,t);row.append(byline,el('small','Tempo not checked'),externalLink('Open track on Spotify ↗','https://open.spotify.com/track/'+t.id));personalFinds.append(row)}
+}
+async function restoreFinds(c){personalFinds.replaceChildren();if(!authReady)return;try{const account=await spotifyAccount();showFinds(c,spotifyFinds[account]?.[c.id]?.tracks)}catch{}}
+async function syncSpotifyFinds(c){if(!c||syncRunning)return;if(!authReady){syncStatus.textContent='Connect Spotify, then sync your additions.';return}const url=personalCopy(c);if(!url){syncStatus.textContent='Use Listen on Spotify to create your copy first, then add tracks to that copy in Spotify.';return}
+ syncRunning=true;syncButton.disabled=true;syncStatus.textContent='Reading your Spotify playlist…';const collectionId=c.id;
+ try{const account=await spotifyAccount(),playlistId=new URL(url).pathname.split('/').pop(),tracks=[],seen=new Set(),known=new Set(c.tracks.map(t=>t.id));let offset=0;
+  while(true){const page=await api('/playlists/'+playlistId+'/items?limit=50&offset='+offset);if(!Array.isArray(page.items))throw Error('Spotify returned an incomplete playlist.');for(const entry of page.items){const t=entry.item||entry.track;if(!t||t.type!=='track'||t.is_local||!/^\w{22}$/.test(t.id)||seen.has(t.id)||known.has(t.id))continue;seen.add(t.id);tracks.push({id:t.id,title:t.name,artist:(t.artists||[]).map(a=>a.name).join(', ')||'Unknown artist'})}if(!page.next)break;offset+=50;if(offset>=10000)throw Error('This playlist is too large to sync in one go.');}
+  spotifyFinds[account]||={};spotifyFinds[account][collectionId]={url,tracks,syncedAt:new Date().toISOString()};save();if(detailCollection?.id===collectionId){showFinds(c,tracks);syncStatus.textContent=tracks.length?tracks.length+' personal '+(tracks.length===1?'find':'finds')+' synced. Tempo still needs checking.':'Your copy is up to date. No extra tracks found.'}
+ }catch(e){if(detailCollection?.id===collectionId)syncStatus.textContent=e.message+' Your saved finds have been kept.'}finally{syncRunning=false;syncButton.disabled=false}
+}
+const baseOpenDetail=openDetail;openDetail=function(c,trigger){baseOpenDetail(c,trigger);const rows=$('#detailTracks').children;accepted(c).forEach((t,i)=>{const artist=rows[i]?.querySelector('strong')?.nextElementSibling;if(artist)artistButtons(artist,t)});syncStatus.textContent='';syncButton.disabled=syncRunning;restoreFinds(c)};
+function openSharedCollection(){const id=new URLSearchParams(location.search).get('playlist');const c=catalog.collections.find(p=>p.id===id);if(c){tempo=c.range;render();openDetail(c,null)}}
+document.addEventListener('catalogready',openSharedCollection);if(catalog.collections.length)openSharedCollection();
