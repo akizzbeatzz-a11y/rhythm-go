@@ -524,7 +524,14 @@
           "tempoSources": [
             "https://tunebat.com/Info/SKY-KNIGHT-FEARSTbeats/6cENwDGJsuMsrTyBW7LC9e"
           ],
-          "tempoEvidenceNote": "170 BPM is listed in the related-track table of the linked source; direct recording tempo page was unavailable."
+          "tempoEvidenceNote": "170 BPM is listed in the related-track table of the linked source. An independent rhythmic-periodicity check of a 29.98-second Apple Music preview also supports an approximately 85/170 BPM pulse (peaks near 84.7 and 171.8 BPM). This is a short-preview check, not full-track tempo or arrangement verification.",
+          "previewTempoCheck": {
+            "source": "https://music.apple.com/us/song/1801114687",
+            "previewSeconds": 29.98,
+            "method": "Spectral-flux onset autocorrelation; sample-periodicity estimate, not full-track beat tracking",
+            "strongestPeriodicityBpm": 84.7,
+            "doubleTimePeakBpm": 171.82
+          }
         },
         {
           "title": "Apano Stin Triantafylia - Olendo remix",
