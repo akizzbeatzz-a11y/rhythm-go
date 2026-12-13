@@ -21,3 +21,9 @@ python tests/browser_features.py http://127.0.0.1:8090/
 Set `CHROMIUM_PATH` if using a separately installed Chromium executable. The test covers responsive layouts, artist loading, support messaging, deep links, read-only paginated Spotify additions, preservation of personal data, failure and retry behaviour, removals and update notices. Spotify responses are simulated; this does not prove access for a real user's developer allowlist/account.
 
 The Playlist Studio in ChatGPT is an editorial workspace. Editing a Page does not directly write to the public app; ask ChatGPT to publish the intended changes, verify tempos, test and deploy. The catalogue automation remains paused.
+
+## Cadence selections
+
+The four app bands are 165–168, 169–173, 174–178 and 179–182 SPM. `collectionView()` filters a collection at the chosen cadence without changing its canonical catalogue tracks. Both full-time and half-time BPMs are supported. Empty bands remain honest empty states.
+
+Spotify copies, incomplete transfers and personal additions are keyed by collection ID and cadence range. Legacy copies remain in storage and are reused only when their saved selection signature matches. A Spotify copy is created only on an explicit listen action. Deep links can use `?playlist=collection-id&cadence=169–173`.
