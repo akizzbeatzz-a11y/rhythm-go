@@ -37,104 +37,190 @@
       "id": "concrete-poetry",
       "name": "Concrete Poetry",
       "shelf": "Dust & Grain",
-      "range": "170–175",
+      "range": "169–173",
       "description": "Dusty samples, heavy drums and words with something to say. Underground hip-hop, instrumental beat culture and the unmistakable texture of records made before everything became polished.",
       "legacyKey": "170–175:0",
       "tracks": [
         {
           "title": "Above The Clouds",
-          "artist": "Gang Starr",
+          "artist": "Gang Starr, Inspectah Deck",
           "bpm": 172,
           "id": "3ZBSXNYdTZVaBUQI3E2rF6",
-          "source": "https://tunebat.com/Info/Track/3ZBSXNYdTZVaBUQI3E2rF6"
+          "source": "https://tunebat.com/Info/Track/3ZBSXNYdTZVaBUQI3E2rF6",
+          "tempoSources": [
+            "https://tunebat.com/Info/Track/3ZBSXNYdTZVaBUQI3E2rF6",
+            "https://songbpm.com/@gang-starr/above-the-clouds-cwtf7"
+          ],
+          "durationSeconds": 222,
+          "review": "source-checked"
         },
         {
           "title": "Sucka Nigga",
           "artist": "A Tribe Called Quest",
           "bpm": 86,
           "id": "672y7WaQlbW6Xq4wogFwjj",
-          "source": "https://songbpm.com/@a-tribe-called-quest/sucka-nigga-c9d7ef6c-5a1d-4199-bd23-ee0feba085f3"
+          "source": "https://songbpm.com/@a-tribe-called-quest/sucka-nigga-c9d7ef6c-5a1d-4199-bd23-ee0feba085f3",
+          "tempoSources": [
+            "https://songbpm.com/@a-tribe-called-quest/sucka-nigga-c9d7ef6c-5a1d-4199-bd23-ee0feba085f3",
+            "https://getsongbpm.com/tempo/86-bpm-hip-hop"
+          ],
+          "durationSeconds": 236,
+          "review": "source-checked"
         },
         {
-          "title": "Rather Unique",
-          "artist": "AZ",
-          "bpm": 87,
-          "id": "5vxII6AxXbPsAJE5dAdBo9",
-          "source": "https://tunebat.com/Info/Track/5vxII6AxXbPsAJE5dAdBo9"
+          "id": "3cAmu5g6M8A2EvIySkQ6Qb",
+          "bpm": 86,
+          "source": "https://getsongbpm.com/song/give-love-a-chance/ANNmz",
+          "tempoSources": [
+            "https://getsongbpm.com/song/give-love-a-chance/ANNmz"
+          ],
+          "title": "Give Love A Chance",
+          "artist": "People Under The Stairs",
+          "durationSeconds": 270,
+          "review": "source-checked"
         },
         {
-          "title": "Cradle to the Grave",
-          "artist": "Mobb Deep",
-          "bpm": 87,
-          "id": "2uCMts8MLE3GktieyAIeXu",
-          "source": "https://tunebat.com/Info/Track/2uCMts8MLE3GktieyAIeXu"
+          "id": "0cDUxvPe7BYTCllkCxqSWP",
+          "bpm": 85,
+          "source": "https://songbpm.com/@jeru-the-damaja/whatever-ZrA-h4-ito",
+          "tempoSources": [
+            "https://songbpm.com/@jeru-the-damaja/whatever-ZrA-h4-ito",
+            "https://getsongbpm.com/song/whatever/Q0EwG"
+          ],
+          "title": "Whatever",
+          "artist": "Jeru The Damaja",
+          "durationSeconds": 196,
+          "review": "source-checked"
         },
         {
-          "title": "The Realest",
-          "artist": "Mobb Deep / Kool G Rap",
+          "id": "1wONFA3VAwtJAfMUaaOskg",
+          "bpm": 85,
+          "source": "https://www.beatport.com/track/a-to-g/285377",
+          "tempoSources": [
+            "https://www.beatport.com/track/a-to-g/285377",
+            "https://getsongbpm.com/album/nia/nO005"
+          ],
+          "title": "A To G",
+          "artist": "Blackalicious",
+          "durationSeconds": 144,
+          "review": "source-checked"
+        },
+        {
+          "id": "7FXj7qI1rSovFpvVjleUrE",
+          "bpm": 85,
+          "source": "https://www.beatport.com/track/oakland-blackouts/396338",
+          "tempoSources": [
+            "https://www.beatport.com/track/oakland-blackouts/396338",
+            "https://getsongbpm.com/song/oakland-blackouts/qQN3"
+          ],
+          "title": "Oakland Blackouts",
+          "artist": "Hieroglyphics",
+          "durationSeconds": 271,
+          "review": "source-checked"
+        },
+        {
+          "id": "4dSLfdnCy43DPJiqpoZoKe",
+          "bpm": 85,
+          "source": "https://songdata.io/track/4dSLfdnCy43DPJiqpoZoKe/I-Gave-You-Power-by-Nas",
+          "tempoSources": [
+            "https://songdata.io/track/4dSLfdnCy43DPJiqpoZoKe/I-Gave-You-Power-by-Nas",
+            "https://songbpm.com/@nas/i-gave-you-power-LudIJoQ4Vz"
+          ],
+          "title": "I Gave You Power",
+          "artist": "Nas",
+          "durationSeconds": 233,
+          "review": "source-checked"
+        },
+        {
+          "title": "The Realest (feat. Kool G Rap)",
+          "artist": "Mobb Deep, Kool G Rap",
           "bpm": 172,
           "id": "0GH0acI4Gh0hRwCvNu48zG",
-          "source": "https://tunebat.com/Info/Track/0GH0acI4Gh0hRwCvNu48zG"
-        },
-        {
-          "title": "L.A. L.A. (Original)",
-          "artist": "Tragedy Khadafi / Capone-N-Noreaga / Mobb Deep",
-          "bpm": 87,
-          "id": "2WterWsKDu8ykT3BumA7tj",
-          "source": "https://tunebat.com/Info/Track/2WterWsKDu8ykT3BumA7tj"
-        },
-        {
-          "title": "Danjer",
-          "artist": "O.G.C.",
-          "bpm": 87,
-          "id": "2nGG3PPFjgs5K4bkZvPcY0",
-          "source": "https://tunebat.com/Info/Track/2nGG3PPFjgs5K4bkZvPcY0"
-        },
-        {
-          "title": "Twice Inna Lifetime",
-          "artist": "Black Star",
-          "bpm": 86,
-          "id": "3zlvo38o7gFkrjKi1mtaoV",
-          "source": "https://tunebat.com/Info/Track/3zlvo38o7gFkrjKi1mtaoV"
-        },
-        {
-          "title": "My Downfall (2014 Remaster)",
-          "artist": "The Notorious B.I.G.",
-          "bpm": 86,
-          "id": "30pqIwsiYrnPt6a9lUK9M4",
-          "source": "https://tunebat.com/Info/Track/30pqIwsiYrnPt6a9lUK9M4"
+          "source": "https://tunebat.com/Info/Track/0GH0acI4Gh0hRwCvNu48zG",
+          "tempoSources": [
+            "https://tunebat.com/Info/Track/0GH0acI4Gh0hRwCvNu48zG",
+            "https://getsongbpm.com/song/the-realest/PZ36qn"
+          ],
+          "durationSeconds": 260,
+          "review": "source-checked"
         },
         {
           "title": "Capone Bone",
           "artist": "Capone-N-Noreaga",
           "bpm": 172,
           "id": "0Zg1phEYmRAA98C6MaFV9K",
-          "source": "https://tunebat.com/Info/Track/0Zg1phEYmRAA98C6MaFV9K"
+          "source": "https://tunebat.com/Info/Track/0Zg1phEYmRAA98C6MaFV9K",
+          "tempoSources": [
+            "https://tunebat.com/Info/Track/0Zg1phEYmRAA98C6MaFV9K",
+            "https://www.snaplyrics.com/song/capone-bone-capone-n-noreaga-bpm-key"
+          ],
+          "durationSeconds": 217,
+          "review": "source-checked"
         },
         {
-          "title": "Sound Bwoy Bureill",
-          "artist": "Smif-N-Wessun",
-          "bpm": 174,
-          "id": "3enjxX3aOAsFyaKeH1O9jO",
-          "source": "https://tunebat.com/Info/Track/3enjxX3aOAsFyaKeH1O9jO"
+          "id": "77VyB3Lg1YMnjSSvutM4Al",
+          "bpm": 85,
+          "source": "https://songbpm.com/@nas/suspect",
+          "tempoSources": [
+            "https://songbpm.com/@nas/suspect",
+            "https://getsongbpm.com/album/it-was-written/LgvRW"
+          ],
+          "title": "Suspect",
+          "artist": "Nas",
+          "durationSeconds": 252,
+          "review": "source-checked"
         },
         {
-          "title": "Innovation",
-          "artist": "Guts, Masta Ace",
-          "bpm": 87,
-          "id": "59DJlj1IwH4rq67uHDc1sp",
-          "source": "https://songdata.io/track/59DJlj1IwH4rq67uHDc1sp/Innovation-by-Guts-Masta-Ace",
-          "durationSeconds": 249,
-          "review": "candidate"
+          "id": "5GseQckHgP7uWyaiCd5ZW3",
+          "bpm": 85,
+          "source": "https://songdata.io/track/5GseQckHgP7uWyaiCd5ZW3/Lifestylez-Ov-Da-Poor-Dangerous-by-Big-L",
+          "tempoSources": [
+            "https://songdata.io/track/5GseQckHgP7uWyaiCd5ZW3/Lifestylez-Ov-Da-Poor-Dangerous-by-Big-L",
+            "https://songbpm.com/@big-l/lifestylez-ov-da-poor-dangerous"
+          ],
+          "title": "Lifestylez Ov Da Poor & Dangerous",
+          "artist": "Big L",
+          "durationSeconds": 201,
+          "review": "source-checked"
         },
         {
-          "title": "Escucha Me",
-          "artist": "Guts",
-          "bpm": 87,
-          "id": "6vcN3x0z4jr16epjosq05d",
-          "source": "https://songdata.io/track/6vcN3x0z4jr16epjosq05d/Escucha-Me-by-Guts",
-          "durationSeconds": 105,
-          "review": "candidate"
+          "title": "My Downfall (feat. DMC) - 2014 Remaster",
+          "artist": "The Notorious B.I.G., Darryl \"DMC\" McDaniels",
+          "bpm": 86,
+          "id": "30pqIwsiYrnPt6a9lUK9M4",
+          "source": "https://tunebat.com/Info/Track/30pqIwsiYrnPt6a9lUK9M4",
+          "tempoSources": [
+            "https://tunebat.com/Info/Track/30pqIwsiYrnPt6a9lUK9M4",
+            "https://songdata.io/track/30pqIwsiYrnPt6a9lUK9M4/My-Downfall-feat-DMC-2014-Remaster-by-The-Notorious-BIG-Darryl-DMC-McD"
+          ],
+          "durationSeconds": 327,
+          "review": "source-checked"
+        },
+        {
+          "id": "7b4ophAtdJCfjLXVNicGuM",
+          "bpm": 85,
+          "source": "https://getsongbpm.com/song/a-moment-in-time/31GxLr",
+          "tempoSources": [
+            "https://getsongbpm.com/song/a-moment-in-time/31GxLr",
+            "https://jog.fm/workout-songs/at/172/bpm.172?genre_id=hip-hoprap-61d800ef-83d9-486c-bd40-4f2698014181&page=3"
+          ],
+          "title": "A Moment In Time",
+          "artist": "Evidence, DJ Babu, Planet Asia",
+          "durationSeconds": 288,
+          "review": "source-checked"
+        },
+        {
+          "title": "Twice Inna Lifetime",
+          "artist": "Black Star, Jane Doe, Punchline, Wordsworth",
+          "bpm": 86,
+          "id": "3zlvo38o7gFkrjKi1mtaoV",
+          "source": "https://tunebat.com/Info/Track/3zlvo38o7gFkrjKi1mtaoV",
+          "tempoSources": [
+            "https://tunebat.com/Info/Track/3zlvo38o7gFkrjKi1mtaoV",
+            "https://www.beatport.com/track/twice-inna-lifetime/23293742"
+          ],
+          "durationSeconds": 339,
+          "review": "source-checked"
         },
         {
           "title": "And The Story Goes...",
@@ -142,35 +228,63 @@
           "bpm": 85,
           "id": "29EbZ9HeNHdHRyNI0EwyRm",
           "source": "https://songdata.io/track/29EbZ9HeNHdHRyNI0EwyRm/And-The-Story-Goes-by-Baron-Von-Alias-Skyzoo-Masta-Ace-Smif-N-Wessun-D",
-          "review": "candidate",
-          "durationSeconds": 369
+          "review": "source-checked",
+          "durationSeconds": 369,
+          "tempoSources": [
+            "https://songdata.io/track/29EbZ9HeNHdHRyNI0EwyRm/And-The-Story-Goes-by-Baron-Von-Alias-Skyzoo-Masta-Ace-Smif-N-Wessun-D",
+            "https://mixbanger.com/2026/11/16/hip-hop-16-november-2026/"
+          ]
         },
         {
-          "title": "Hero",
-          "artist": "Masta Ace, Marco Polo, Inspectah Deck",
-          "bpm": 87,
-          "id": "2GADoqcW6DUCqKOw0hFIJM",
-          "source": "https://songdata.io/track/2GADoqcW6DUCqKOw0hFIJM/Hero-by-Masta-Ace-Marco-Polo-Masta-Ace-Marco-Polo-Inspectah-Deck",
-          "review": "candidate",
-          "durationSeconds": 168
-        },
-        {
-          "title": "THE DEAL",
-          "artist": "Lil Supa, Dann Niggaz, Cookin Soul",
-          "bpm": 87,
-          "id": "7256NQZ3pagRvq6vHFrE0w",
-          "source": "https://songdata.io/track/7256NQZ3pagRvq6vHFrE0w/THE-DEAL-by-Lil-Supa-Dann-Niggaz-Cookin-Soul",
-          "review": "candidate",
-          "durationSeconds": 165
-        },
-        {
-          "title": "Real Hip-Hop",
-          "artist": "Monostereo",
+          "id": "646lw6QCR758xoDZQ8ZPvp",
           "bpm": 85,
-          "id": "31jINYb4U8oFxFEx1Iv8TD",
-          "source": "https://songdata.io/track/31jINYb4U8oFxFEx1Iv8TD/Real-Hip-Hop-by-Monostereo",
-          "review": "candidate",
-          "durationSeconds": 208
+          "source": "https://songbpm.com/@freddie-gibbs/feel-no-pain-feat--anderson--paak-raekwon--P3_YFvyxF",
+          "tempoSources": [
+            "https://songbpm.com/@freddie-gibbs/feel-no-pain-feat--anderson--paak-raekwon--P3_YFvyxF",
+            "https://www.snaplyrics.com/song/feel-no-pain-feat-anderson-paak-and-raekwon-freddie-gibbs-bpm-key"
+          ],
+          "title": "Feel No Pain (feat. Anderson .Paak & Raekwon)",
+          "artist": "Freddie Gibbs, Anderson .Paak, Raekwon",
+          "durationSeconds": 198,
+          "review": "source-checked"
+        },
+        {
+          "id": "6rGi0GY8EYym1dZOFpa69f",
+          "bpm": 85,
+          "source": "https://songdata.io/track/6rGi0GY8EYym1dZOFpa69f/Gat-Damn-by-Freddie-Gibbs-Madlib",
+          "tempoSources": [
+            "https://songdata.io/track/6rGi0GY8EYym1dZOFpa69f/Gat-Damn-by-Freddie-Gibbs-Madlib",
+            "https://www.theaudiodb.com/track/35302797-Freddie-Gibbs-Gat-Damn"
+          ],
+          "title": "Gat Damn",
+          "artist": "Freddie Gibbs, Madlib",
+          "durationSeconds": 170,
+          "review": "source-checked"
+        },
+        {
+          "id": "7baHwKZDrbFGsCz2NBKc6Q",
+          "bpm": 85,
+          "source": "https://www.beatport.com/artist/boog-brown/151497/tracks",
+          "tempoSources": [
+            "https://www.beatport.com/artist/boog-brown/151497/tracks"
+          ],
+          "title": "Shining Underdog",
+          "artist": "Wax Tailor, Boog Brown",
+          "durationSeconds": 206,
+          "review": "source-checked"
+        },
+        {
+          "id": "3ELQFADoMHMdFG5ZN2Huso",
+          "bpm": 85,
+          "source": "https://samplesandstems.com/bpm/chinese-man-too-late",
+          "tempoSources": [
+            "https://samplesandstems.com/bpm/chinese-man-too-late",
+            "https://www.mixmachina.com/label/chinese-man-records/"
+          ],
+          "title": "Too Late",
+          "artist": "Chinese Man, Stogie T, KT Gorique, FP",
+          "durationSeconds": 269,
+          "review": "source-checked"
         },
         {
           "title": "ST HIP HOP (feat. SE-JI)",
@@ -178,19 +292,143 @@
           "bpm": 86,
           "id": "1eL4VJdP1H8DMfUrdFvzSO",
           "source": "https://songdata.io/track/1eL4VJdP1H8DMfUrdFvzSO/ST-HIP-HOP-feat-SE-JI-by-IMUHABLACK-SE-JI",
-          "review": "candidate",
-          "durationSeconds": 192
+          "review": "source-checked",
+          "durationSeconds": 193,
+          "tempoSources": [
+            "https://songdata.io/track/1eL4VJdP1H8DMfUrdFvzSO/ST-HIP-HOP-feat-SE-JI-by-IMUHABLACK-SE-JI"
+          ]
         },
         {
-          "title": "Detrás del Miedo",
-          "artist": "Juli Giuliani, Ser G Soul",
-          "bpm": 87,
-          "id": "0vfP9TT69RNek46TLkOYdH",
-          "source": "https://songdata.io/track/0vfP9TT69RNek46TLkOYdH/Detrs-del-Miedo-by-Juli-Giuliani-Ser-G-Soul",
-          "review": "candidate",
-          "durationSeconds": 272
+          "title": "Real Hip-Hop",
+          "artist": "Monostereo",
+          "bpm": 85,
+          "id": "31jINYb4U8oFxFEx1Iv8TD",
+          "source": "https://songdata.io/track/31jINYb4U8oFxFEx1Iv8TD/Real-Hip-Hop-by-Monostereo",
+          "review": "source-checked",
+          "durationSeconds": 208,
+          "tempoSources": [
+            "https://songdata.io/track/31jINYb4U8oFxFEx1Iv8TD/Real-Hip-Hop-by-Monostereo"
+          ]
+        },
+        {
+          "id": "7CpHzlFSAAFegZveUFNHzH",
+          "bpm": 85,
+          "source": "https://www.beatport.com/track/ongoing-thing-feat-oddisee/8942206",
+          "tempoSources": [
+            "https://www.beatport.com/track/ongoing-thing-feat-oddisee/8942206",
+            "https://songbpm.com/@20syl/ongoing-thing"
+          ],
+          "title": "Ongoing Thing",
+          "artist": "20syl, Oddisee",
+          "durationSeconds": 239,
+          "review": "source-checked"
+        },
+        {
+          "id": "0ZzDHYLjrJUCYoStbJMDUp",
+          "bpm": 85,
+          "source": "https://leswatanabe.com/music/songs/eight-y-cinco-chinese-man/",
+          "tempoSources": [
+            "https://leswatanabe.com/music/songs/eight-y-cinco-chinese-man/",
+            "https://getsongbpm.com/song/eight-y-cinco/DkjnLK"
+          ],
+          "title": "Eight y cinco",
+          "artist": "Chinese Man",
+          "durationSeconds": 234,
+          "review": "source-checked"
+        },
+        {
+          "id": "0xcrLb37niLc9vC0bhWo7p",
+          "bpm": 85,
+          "source": "https://www.beatport.com/track/ungodly-fruit/15192498",
+          "tempoSources": [
+            "https://www.beatport.com/track/ungodly-fruit/15192498",
+            "https://www.traxsource.com/track/13649090/ungodly-fruit"
+          ],
+          "title": "Ungodly Fruit",
+          "artist": "Wax Tailor",
+          "durationSeconds": 180,
+          "review": "source-checked"
+        },
+        {
+          "id": "4nyOj2XfLrNhw9BdanuBIp",
+          "bpm": 86,
+          "source": "https://www.beatport.com/track/blue-flowers/3696079",
+          "tempoSources": [
+            "https://www.beatport.com/track/blue-flowers/3696079",
+            "https://getsongbpm.com/tempo/86-bpm-hip-hop"
+          ],
+          "title": "Blue Flowers",
+          "artist": "Dr. Octagon",
+          "durationSeconds": 197,
+          "review": "source-checked"
+        },
+        {
+          "id": "25pl7kV4OxafIc9wPAggYf",
+          "bpm": 85.5,
+          "source": "https://songdata.io/track/25pl7kV4OxafIc9wPAggYf/So-WhatCha-Want-by-Beastie-Boys",
+          "tempoSources": [
+            "https://songdata.io/track/25pl7kV4OxafIc9wPAggYf/So-WhatCha-Want-by-Beastie-Boys",
+            "https://tempopeek.com/song/beastie-boys-so-whatcha-want"
+          ],
+          "title": "So What'Cha Want",
+          "artist": "Beastie Boys",
+          "durationSeconds": 217,
+          "review": "source-checked"
+        },
+        {
+          "id": "2kKYDQ57LZTbqHSH9pxsUm",
+          "bpm": 86,
+          "source": "https://www.beatport.com/track/dark-skin-girls/1502719",
+          "tempoSources": [
+            "https://www.beatport.com/track/dark-skin-girls/1502719",
+            "https://getsongbpm.com/album/i-wish-my-brother-george-was-here/MGoA"
+          ],
+          "title": "Dark Skin Girls",
+          "artist": "Del The Funky Homosapien",
+          "durationSeconds": 269,
+          "review": "source-checked"
+        },
+        {
+          "id": "4HYBrNN9lkQjlOw54Lm9NI",
+          "bpm": 86,
+          "source": "https://songdata.io/track/4HYBrNN9lkQjlOw54Lm9NI/Get-Live-by-Slum-Village",
+          "tempoSources": [
+            "https://songdata.io/track/4HYBrNN9lkQjlOw54Lm9NI/Get-Live-by-Slum-Village",
+            "https://getsongbpm.com/album/trinity-past-present-and-future/wYog"
+          ],
+          "title": "Get Live",
+          "artist": "Slum Village",
+          "durationSeconds": 283,
+          "review": "source-checked"
+        },
+        {
+          "id": "2oLwDI8tZUOh6SmTMRRfKs",
+          "bpm": 85,
+          "source": "https://songdata.io/track/2oLwDI8tZUOh6SmTMRRfKs/Elevators-Me-You-by-Outkast",
+          "tempoSources": [
+            "https://songdata.io/track/2oLwDI8tZUOh6SmTMRRfKs/Elevators-Me-You-by-Outkast",
+            "https://getsongbpm.com/tempo/85-bpm-hip-hop"
+          ],
+          "title": "Elevators (Me & You)",
+          "artist": "Outkast",
+          "durationSeconds": 265,
+          "review": "source-checked"
+        },
+        {
+          "id": "3XEz19qG8WPShr4SGgQVQr",
+          "bpm": 85,
+          "source": "https://www.beatport.com/artist/dj-shadow/21158/tracks?page=3&per_page=50",
+          "tempoSources": [
+            "https://www.beatport.com/artist/dj-shadow/21158/tracks?page=3&per_page=50",
+            "https://bpm-database.tokyo/album/xhWEG8Gj"
+          ],
+          "title": "I've Been Trying",
+          "artist": "DJ Shadow",
+          "durationSeconds": 193,
+          "review": "source-checked"
         }
-      ]
+      ],
+      "tempoReview": "Reported tempos checked against linked sources. Exact Spotify recordings and credits checked. Full-track listening and running validation pending."
     }
   ]
 }

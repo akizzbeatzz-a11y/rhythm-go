@@ -2,8 +2,12 @@ import os,sys,json
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 url=sys.argv[1];repo=Path(__file__).resolve().parents[1]
-original=json.loads((repo/'catalog.json').read_text())['collections'][0]
-old_version=json.dumps([original['name'],original['range'],original['description'],[t['id'] for t in original['tracks']]],ensure_ascii=False,separators=(',',':'))
+collection=json.loads((repo/'catalog.json').read_text())['collections'][0]
+assert collection['range']=='169–173'
+tracks=collection['tracks'];assert len(tracks)==len({t['id'] for t in tracks})==30
+assert all(any(169<=v<=173 for v in [t['bpm'],t['bpm']*2,t['bpm']/2]) for t in tracks)
+assert all(t['durationSeconds']>=120 and t['tempoSources'] and t['review']=='source-checked' for t in tracks)
+assert json.loads((repo/'catalog.draft.json').read_text())==json.loads((repo/'catalog.json').read_text())
 with sync_playwright() as pw:
  opts={'executable_path':os.environ.get('CHROMIUM_PATH',pw.chromium.executable_path),'args':['--no-sandbox']}
  if url.startswith('https'):opts['proxy']={'server':os.environ['HTTPS_PROXY']}
@@ -15,26 +19,30 @@ with sync_playwright() as pw:
   p.goto(url);p.locator('.record-open').wait_for()
   assert p.locator('#tempos button').all_inner_texts()==['165–168','169–173','174–178','179–182']
   assert p.locator('#cad').inner_text()=='169–173 SPM'
-  for band,count,half in [('165–168',0,'82.5–84'),('169–173',9,'84.5–86.5'),('174–178',10,'87–89'),('179–182',0,'89.5–91')]:
+  for band,count,half in [('165–168',0,'82.5–84'),('169–173',30,'84.5–86.5'),('174–178',0,'87–89'),('179–182',0,'89.5–91')]:
    p.get_by_role('button',name=band,exact=True).click();assert p.locator('#half').inner_text().startswith(half)
    assert p.evaluate('document.documentElement.scrollWidth<=innerWidth')
    if count:
     p.locator('.record-open').click();assert p.locator('#detailTracks .track-row').count()==count;assert p.locator('#detailRange').inner_text()==band+' SPM';p.locator('#detailBack').click()
    else:assert p.locator('.record-open').count()==0;assert p.locator('.empty').is_visible()
   assert p.evaluate("JSON.parse(localStorage.getItem('rhythm-go-v1')).custom")=='keep'
-  assert p.evaluate('catalog.collections[0]')==original
-  p.close();print(w,'four cadence selections and preservation OK',flush=True)
- # Saving one cadence selection must not evict another or the legacy copy.
+  assert p.evaluate('catalog.collections[0]')==collection
+  # Old shared links must open the complete fixed playlist, never a renamed subset.
+  p.goto(url+'?playlist=concrete-poetry&cadence=174–178');p.locator('#detailTitle').wait_for()
+  assert p.locator('#detailRange').inner_text()=='169–173 SPM';assert p.locator('#detailTracks .track-row').count()==30
+  p.close();print(w,'fixed range, legacy selection, deep link and storage OK',flush=True)
  p=b.new_page(ignore_https_errors=True);created=[];adds={}
- legacy={'version':old_version,'url':'https://open.spotify.com/playlist/'+'L'*22}
- saved={'tempo':'169–173','playlistCopies':{'concrete-poetry':legacy},'favorites':{'concrete-poetry':True},'custom':'keep'}
+ legacy={'version':'old-19-track-selection','url':'https://open.spotify.com/playlist/'+'L'*22}
+ other={'version':'old-174-selection','url':'https://open.spotify.com/playlist/'+'O'*22}
+ saved={'tempo':'169–173','playlistCopies':{'concrete-poetry':legacy,'concrete-poetry|174–178':other,'concrete-poetry|169–173':legacy},'favorites':{'concrete-poetry':True},'custom':'keep'}
  p.add_init_script("localStorage.setItem('rhythm-go-v1',"+json.dumps(json.dumps(saved))+");sessionStorage.setItem('rg-token',JSON.stringify({access:'test-token',expires:Date.now()+60000}))")
  def route(r):
   u=r.request.url;method=r.request.method
   if u.startswith('https://api.spotify.com/'):
+   assert 'L'*22 not in u and 'O'*22 not in u,'Existing personal playlist was accessed'
    if '/v1/me/playlists' in u:
     if method=='GET':return r.fulfill(json={'items':[]})
-    body=r.request.post_data_json;id=chr(65+len(created))*22;created.append((id,body));adds[id]=[];return r.fulfill(json={'id':id,'external_urls':{'spotify':'https://open.spotify.com/playlist/'+id}})
+    body=r.request.post_data_json;id='A'*22;created.append((id,body));adds[id]=[];return r.fulfill(json={'id':id,'external_urls':{'spotify':'https://open.spotify.com/playlist/'+id}})
    if u.endswith('/v1/me'):return r.fulfill(json={'id':'test-owner'})
    if '/items' in u:
     id=u.split('/playlists/')[1].split('/')[0]
@@ -43,18 +51,16 @@ with sync_playwright() as pw:
    return r.fulfill(json={'images':[]})
   return r.continue_() if u.startswith(url) else r.abort()
  p.route('**/*',route);p.goto(url);p.locator('#disconnect').wait_for();p.locator('.record-open').wait_for()
- def make_band(band):return p.evaluate("async band=>await make(collectionView(catalog.collections[0],band),document.createElement('button'),document.createElement('p'))",band)
- a=make_band('169–173');z=make_band('174–178');assert a!=z;assert len(created)==2
- assert make_band('169–173')==a;assert len(created)==2
- assert [len(adds[x[0]]) for x in created]==[9,10]
- assert set(adds[created[0][0]]).isdisjoint(adds[created[1][0]])
- assert set(adds[created[0][0]]+adds[created[1][0]])=={'spotify:track:'+t['id'] for t in original['tracks']}
+ assert not created,'Loading the app created a Spotify copy'
+ def make_playlist():return p.evaluate("async()=>await make(catalog.collections[0],document.createElement('button'),document.createElement('p'))")
+ a=make_playlist();assert len(created)==1;assert make_playlist()==a;assert len(created)==1
+ assert created[0][1]['name']=='dig&run. / Concrete Poetry · 169–173' and created[0][1]['public'] is False
+ assert adds[created[0][0]]==['spotify:track:'+t['id'] for t in tracks]
  stored=json.loads(p.evaluate("localStorage.getItem('rhythm-go-v1')"));assert stored['playlistCopies']['concrete-poetry']==legacy
+ assert stored['playlistCopies']['concrete-poetry|174–178']==other
  assert stored['playlistCopies']['concrete-poetry|169–173']['url']==a
- assert stored['playlistCopies']['concrete-poetry|174–178']['url']==z
  assert stored['custom']=='keep' and stored['favorites']['concrete-poetry']
- # Deep links and pending auth must restore the intended cadence.
  p.evaluate("sessionStorage.setItem('dig-open-after-login','concrete-poetry');sessionStorage.setItem('dig-range-after-login','174–178');reopenPending()")
- assert p.locator('#detailRange').inner_text()=='174–178 SPM'
- print('Mocked cadence-specific Spotify copies, transfer IDs, re-use, legacy storage and OAuth resume OK',flush=True)
+ assert p.locator('#detailRange').inner_text()=='169–173 SPM';assert p.locator('#detailTracks .track-row').count()==30
+ print('Mocked exact 30-track Spotify transfer/order, reuse, old-copy protection and OAuth resume OK',flush=True)
  b.close()

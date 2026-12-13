@@ -24,6 +24,8 @@ The Playlist Studio in ChatGPT is an editorial workspace. Editing a Page does no
 
 ## Cadence selections
 
-The four app bands are 165–168, 169–173, 174–178 and 179–182 SPM. `collectionView()` filters a collection at the chosen cadence without changing its canonical catalogue tracks. Both full-time and half-time BPMs are supported. Empty bands remain honest empty states.
+The four app bands are 165–168, 169–173, 174–178 and 179–182 SPM. Each playlist has one fixed `range` and its own complete selection. The range selector shows only playlists assigned to that band; it never splits or relabels a playlist. Both full-time and half-time BPMs are supported. Empty bands remain honest empty states. Deep links and OAuth resume use the playlist’s canonical range, even if an old link requests another band.
 
 Spotify copies, incomplete transfers and personal additions are keyed by collection ID and cadence range. Legacy copies remain in storage and are reused only when their saved selection signature matches. A Spotify copy is created only on an explicit listen action. Deep links can use `?playlist=collection-id&cadence=169–173`.
+
+Concrete Poetry has 30 tracks in 169–173 SPM. `tempoSources` preserves the reviewed metadata references and `durationSeconds` comes from each exact public Spotify recording. These are source checks, not full-track listening or running validation. The draft mirrors this finalized selection.
