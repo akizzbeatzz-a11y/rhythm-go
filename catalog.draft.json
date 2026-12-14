@@ -845,6 +845,1510 @@
           ]
         }
       ]
+    },
+    {
+      "id": "no-borders-169-173",
+      "name": "No Borders",
+      "shelf": "World Sounds",
+      "range": "169–173",
+      "description": "Beautiful voices, live strings and earthy grooves across Africa, the Mediterranean and beyond. Soulful songs with room to breathe, carried by a warm running pulse.",
+      "artworkPending": true,
+      "edition": "first-listening",
+      "tempoReview": "First listening edition. Reported tempos and exact Spotify recording identities checked; short Apple Music previews screened where available. Acoustic performances can vary. Full-track listening, groove, arrangement and running validation pending.",
+      "curationBrief": {
+        "sound": "Beautiful, song-led world music without geographic borders. Expressive vocals, memorable instruments and rooted grooves; less electronic production.",
+        "referenceArtists": [
+          "Oum",
+          "Bassekou Kouyaté",
+          "Melina Kana",
+          "Fatoumata Diawara"
+        ],
+        "artwork": "Pending individual review; human presence required and no lettering."
+      },
+      "tracks": [
+        {
+          "title": "Calypso Queen",
+          "artist": "Calypso Rose",
+          "bpm": 84.7,
+          "id": "61iRFcNPdE7dg2RmdhrdZe",
+          "source": "https://radiostars.fr/morceau/calypso-rose-calypso-queen-145229",
+          "tempoSources": [
+            "https://radiostars.fr/morceau/calypso-rose-calypso-queen-145229"
+          ],
+          "durationSeconds": 198,
+          "durationSource": "https://open.spotify.com/track/61iRFcNPdE7dg2RmdhrdZe",
+          "review": "source-checked",
+          "previewRhythmCheck": {
+            "scope": "Short Apple Music preview periodicity estimate only; full-track tempo and running suitability not verified.",
+            "source": "https://music.apple.com/us/song/1095844936",
+            "previewSeconds": 29.98,
+            "periodicityPeaksBpm": [
+              170.83,
+              84.91,
+              112.81
+            ],
+            "recordingDurationDifferenceSeconds": 0,
+            "recordingMatch": "duration-compatible"
+          }
+        },
+        {
+          "title": "Rosa",
+          "artist": "Mayra Andrade",
+          "bpm": 172,
+          "id": "5kRmreAKqM0BkWfIyQnDc4",
+          "source": "https://samplesandstems.com/bpm/mayra-andrade-rosa",
+          "tempoSources": [
+            "https://samplesandstems.com/bpm/mayra-andrade-rosa"
+          ],
+          "durationSeconds": 194,
+          "durationSource": "https://open.spotify.com/track/5kRmreAKqM0BkWfIyQnDc4",
+          "review": "source-checked",
+          "previewRhythmCheck": {
+            "scope": "Short Apple Music preview periodicity estimate only; full-track tempo and running suitability not verified.",
+            "source": "https://music.apple.com/us/song/732121182",
+            "previewSeconds": 29.98,
+            "periodicityPeaksBpm": [
+              85.95,
+              172.61,
+              114.83
+            ],
+            "recordingDurationDifferenceSeconds": 0,
+            "recordingMatch": "duration-compatible"
+          }
+        },
+        {
+          "title": "Aïcha - Version Mixte",
+          "artist": "Khaled",
+          "bpm": 170.2,
+          "id": "2IW7DfMCpz2fJTpsJKQ5Gr",
+          "source": "https://radiostars.fr/morceau/khaled-aicha-version-mixte-971090",
+          "tempoSources": [
+            "https://radiostars.fr/morceau/khaled-aicha-version-mixte-971090"
+          ],
+          "durationSeconds": 260,
+          "durationSource": "https://open.spotify.com/track/2IW7DfMCpz2fJTpsJKQ5Gr",
+          "review": "source-checked",
+          "previewRhythmCheck": {
+            "scope": "Short Apple Music preview periodicity estimate only; full-track tempo and running suitability not verified.",
+            "source": "https://music.apple.com/us/song/1400381844",
+            "previewSeconds": 29.98,
+            "periodicityPeaksBpm": [
+              170.44,
+              84.95,
+              119.54
+            ],
+            "recordingDurationDifferenceSeconds": 1,
+            "recordingMatch": "duration-compatible"
+          }
+        },
+        {
+          "title": "Bitile",
+          "artist": "Habib Koité, Kélétigui Diabaté",
+          "bpm": 86,
+          "id": "77D7MmrIrrebe0Fnp7xK6i",
+          "source": "https://chordify.net/fr/chords/habib-koite-bamada-songs/bitile-chords",
+          "tempoSources": [
+            "https://chordify.net/fr/chords/habib-koite-bamada-songs/bitile-chords"
+          ],
+          "durationSeconds": 356,
+          "durationSource": "https://open.spotify.com/track/77D7MmrIrrebe0Fnp7xK6i",
+          "review": "source-checked",
+          "previewRhythmCheck": {
+            "scope": "Short Apple Music preview periodicity estimate only; full-track tempo and running suitability not verified.",
+            "source": "https://music.apple.com/us/song/307594450",
+            "previewSeconds": 29.98,
+            "periodicityPeaksBpm": [
+              85.18,
+              168.73,
+              66.58
+            ],
+            "recordingDurationDifferenceSeconds": 0,
+            "recordingMatch": "duration-compatible"
+          }
+        },
+        {
+          "title": "Gurbet",
+          "artist": "Derya Yıldırım & Grup Şimşek",
+          "bpm": 86,
+          "id": "51S7Q1z3UFKyS9hEmvJIAU",
+          "source": "https://songbpm.com/@derya-yildirim-grup-simsek/gurbet",
+          "tempoSources": [
+            "https://songbpm.com/@derya-yildirim-grup-simsek/gurbet"
+          ],
+          "durationSeconds": 247,
+          "durationSource": "https://open.spotify.com/track/51S7Q1z3UFKyS9hEmvJIAU",
+          "review": "source-checked",
+          "previewRhythmCheck": {
+            "scope": "Short Apple Music preview periodicity estimate only; full-track tempo and running suitability not verified.",
+            "source": "https://music.apple.com/us/song/1188637060",
+            "previewSeconds": 29.98,
+            "periodicityPeaksBpm": [
+              86.11,
+              171.36,
+              68.46
+            ],
+            "recordingDurationDifferenceSeconds": 0,
+            "recordingMatch": "duration-compatible"
+          }
+        },
+        {
+          "title": "Makeda",
+          "artist": "Les Nubians",
+          "bpm": 86,
+          "id": "1tdh9fJCTHxYtBIdbYrv6D",
+          "source": "https://snaplyrics.com/fr/artist/les-nubians",
+          "tempoSources": [
+            "https://snaplyrics.com/fr/artist/les-nubians"
+          ],
+          "durationSeconds": 295,
+          "durationSource": "https://open.spotify.com/track/1tdh9fJCTHxYtBIdbYrv6D",
+          "review": "source-checked",
+          "previewRhythmCheck": {
+            "scope": "Short Apple Music preview periodicity estimate only; full-track tempo and running suitability not verified.",
+            "source": "https://music.apple.com/us/song/691633647",
+            "previewSeconds": 29.98,
+            "periodicityPeaksBpm": [
+              86.23,
+              172.89,
+              68.92
+            ],
+            "recordingDurationDifferenceSeconds": 0,
+            "recordingMatch": "duration-compatible"
+          }
+        },
+        {
+          "title": "Suma",
+          "artist": "Sona Jobarteh",
+          "bpm": 170,
+          "id": "1W2zpxYjZ0k8fdypjpsXNM",
+          "source": "https://12notez.in/song/suma-sona-jobarteh",
+          "tempoSources": [
+            "https://12notez.in/song/suma-sona-jobarteh"
+          ],
+          "durationSeconds": 326,
+          "durationSource": "https://open.spotify.com/track/1W2zpxYjZ0k8fdypjpsXNM",
+          "review": "source-checked",
+          "previewRhythmCheck": {
+            "scope": "Short Apple Music preview periodicity estimate only; full-track tempo and running suitability not verified.",
+            "source": "https://music.apple.com/us/song/464292971",
+            "previewSeconds": 29.93,
+            "periodicityPeaksBpm": [
+              113.59,
+              170.33,
+              85.04
+            ],
+            "recordingDurationDifferenceSeconds": 0,
+            "recordingMatch": "duration-compatible"
+          }
+        },
+        {
+          "title": "Alger Alger",
+          "artist": "Lili Boniche",
+          "bpm": 86.1,
+          "id": "2FZPW6SEgeLZNgAsVHnXvN",
+          "source": "https://radiostars.fr/morceau/lili-boniche-alger-alger-1591390",
+          "tempoSources": [
+            "https://radiostars.fr/morceau/lili-boniche-alger-alger-1591390"
+          ],
+          "durationSeconds": 317,
+          "durationSource": "https://open.spotify.com/track/2FZPW6SEgeLZNgAsVHnXvN",
+          "review": "source-checked",
+          "previewRhythmCheck": {
+            "scope": "Short Apple Music preview periodicity estimate only; full-track tempo and running suitability not verified.",
+            "source": "https://music.apple.com/us/song/577021063",
+            "previewSeconds": 29.93,
+            "periodicityPeaksBpm": [
+              166.67,
+              100.81,
+              132.45
+            ],
+            "recordingDurationDifferenceSeconds": 1,
+            "recordingMatch": "duration-compatible"
+          }
+        },
+        {
+          "title": "For What It's Worth - Remastered",
+          "artist": "Miriam Makeba",
+          "bpm": 170,
+          "id": "4pVVy9TaURIiDdj5gMcIrx",
+          "source": "https://radiostars.fr/morceau/miriam-makeba-for-what-its-worth-2901",
+          "tempoSources": [
+            "https://radiostars.fr/morceau/miriam-makeba-for-what-its-worth-2901"
+          ],
+          "durationSeconds": 189,
+          "durationSource": "https://open.spotify.com/track/4pVVy9TaURIiDdj5gMcIrx",
+          "review": "source-checked",
+          "previewRhythmCheck": {
+            "scope": "Short Apple Music preview periodicity estimate only; full-track tempo and running suitability not verified.",
+            "source": "https://music.apple.com/us/song/1319430895",
+            "previewSeconds": 29.98,
+            "periodicityPeaksBpm": [
+              169.92,
+              84.73,
+              112.62
+            ],
+            "recordingDurationDifferenceSeconds": 3,
+            "recordingMatch": "duration-compatible"
+          }
+        },
+        {
+          "title": "Calunga",
+          "artist": "Ana Moura",
+          "bpm": 171.9,
+          "id": "3nvwmFSieO8mZdCoKRbnv1",
+          "source": "https://radiostars.fr/morceau/ana-moura-calunga-2811170",
+          "tempoSources": [
+            "https://radiostars.fr/morceau/ana-moura-calunga-2811170"
+          ],
+          "durationSeconds": 208,
+          "durationSource": "https://open.spotify.com/track/3nvwmFSieO8mZdCoKRbnv1",
+          "review": "source-checked",
+          "previewRhythmCheck": {
+            "scope": "Short Apple Music preview periodicity estimate only; full-track tempo and running suitability not verified.",
+            "source": "https://music.apple.com/us/song/1649600881",
+            "previewSeconds": 29.93,
+            "periodicityPeaksBpm": [
+              172.01,
+              114.75,
+              86.02
+            ],
+            "recordingDurationDifferenceSeconds": 0,
+            "recordingMatch": "duration-compatible"
+          }
+        },
+        {
+          "title": "Arawan",
+          "artist": "Tinariwen",
+          "bpm": 85,
+          "id": "5xyHKMREElSvYLz37w3fIE",
+          "source": "https://songbpm.com/@tinariwen/arawan",
+          "tempoSources": [
+            "https://songbpm.com/@tinariwen/arawan"
+          ],
+          "durationSeconds": 249,
+          "durationSource": "https://open.spotify.com/track/5xyHKMREElSvYLz37w3fIE",
+          "review": "source-checked",
+          "previewRhythmCheck": {
+            "scope": "Short Apple Music preview periodicity estimate only; full-track tempo and running suitability not verified.",
+            "source": "https://music.apple.com/us/song/1601645485",
+            "previewSeconds": 29.98,
+            "periodicityPeaksBpm": [
+              171.83,
+              84.95,
+              68.09
+            ],
+            "recordingDurationDifferenceSeconds": 2,
+            "recordingMatch": "duration-compatible"
+          }
+        },
+        {
+          "title": "Teredtchewalehu",
+          "artist": "Alemayehu Eshete",
+          "bpm": 171.1,
+          "id": "15JdzU4AIBytjSnUlUpnCP",
+          "source": "https://radiostars.fr/morceau/alemayehu-eshete-teredtchewalehu-1815315",
+          "tempoSources": [
+            "https://radiostars.fr/morceau/alemayehu-eshete-teredtchewalehu-1815315"
+          ],
+          "durationSeconds": 336,
+          "durationSource": "https://open.spotify.com/track/15JdzU4AIBytjSnUlUpnCP",
+          "review": "source-checked",
+          "previewRhythmCheck": {
+            "scope": "Short Apple Music preview periodicity estimate only; full-track tempo and running suitability not verified.",
+            "source": "https://music.apple.com/us/song/78937991",
+            "previewSeconds": 29.93,
+            "periodicityPeaksBpm": [
+              87.18,
+              171.58,
+              139.73
+            ],
+            "recordingDurationDifferenceSeconds": 0,
+            "recordingMatch": "duration-compatible"
+          }
+        },
+        {
+          "title": "Bektoub Ismak Ya Habibi",
+          "artist": "Fairuz",
+          "bpm": 85.3,
+          "id": "0OgrwAadibZsIz2g1OS7Ig",
+          "source": "https://radiostars.fr/morceau/fairuz-bektob-ismak-ya-habibi-2424384",
+          "tempoSources": [
+            "https://radiostars.fr/morceau/fairuz-bektob-ismak-ya-habibi-2424384"
+          ],
+          "durationSeconds": 279,
+          "durationSource": "https://open.spotify.com/track/0OgrwAadibZsIz2g1OS7Ig",
+          "review": "source-checked",
+          "previewRhythmCheck": {
+            "scope": "Short Apple Music preview periodicity estimate only; full-track tempo and running suitability not verified.",
+            "source": "https://music.apple.com/us/song/1438214793",
+            "previewSeconds": 29.98,
+            "periodicityPeaksBpm": [
+              183.33,
+              85.36,
+              123.46
+            ],
+            "recordingDurationDifferenceSeconds": 0,
+            "recordingMatch": "duration-compatible"
+          }
+        },
+        {
+          "title": "Tuaregue e Nagô",
+          "artist": "Mônica Salmaso",
+          "bpm": 85,
+          "id": "4ExxiHdR2ERx0ClkiEICQO",
+          "source": "https://getsongbpm.com/album/trampolim/lR9M",
+          "tempoSources": [
+            "https://getsongbpm.com/album/trampolim/lR9M"
+          ],
+          "durationSeconds": 338,
+          "durationSource": "https://open.spotify.com/track/4ExxiHdR2ERx0ClkiEICQO",
+          "review": "source-checked",
+          "previewRhythmCheck": {
+            "scope": "Short Apple Music preview periodicity estimate only; full-track tempo and running suitability not verified.",
+            "source": "https://music.apple.com/us/song/1820203793",
+            "previewSeconds": 29.98,
+            "periodicityPeaksBpm": [
+              114.11,
+              85.4,
+              156.75
+            ],
+            "recordingDurationDifferenceSeconds": 0,
+            "recordingMatch": "duration-compatible"
+          }
+        },
+        {
+          "title": "Cache Cache",
+          "artist": "Zap Mama, Erykah Badu, Talib Kweli, Common, ?uestlove",
+          "bpm": 171.3,
+          "id": "23Sqck78zjBvus68YrDFix",
+          "source": "https://radiostars.fr/morceau/zap-mama-cache-cache-413071",
+          "tempoSources": [
+            "https://radiostars.fr/morceau/zap-mama-cache-cache-413071"
+          ],
+          "durationSeconds": 214,
+          "durationSource": "https://open.spotify.com/track/23Sqck78zjBvus68YrDFix",
+          "review": "source-checked",
+          "previewRhythmCheck": {
+            "scope": "Short Apple Music preview periodicity estimate only; full-track tempo and running suitability not verified.",
+            "source": "https://music.apple.com/us/song/318382931",
+            "previewSeconds": 29.93,
+            "periodicityPeaksBpm": [
+              171.67,
+              85.62,
+              68.25
+            ],
+            "recordingDurationDifferenceSeconds": 0,
+            "recordingMatch": "duration-compatible"
+          }
+        },
+        {
+          "title": "N’ba",
+          "artist": "Habib Koité",
+          "bpm": 170,
+          "id": "3q6mYjj0X3G4Buzcxilhc8",
+          "source": "https://www.snaplyrics.com/song/nba-habib-koite-bpm-key",
+          "tempoSources": [
+            "https://www.snaplyrics.com/song/nba-habib-koite-bpm-key"
+          ],
+          "durationSeconds": 280,
+          "durationSource": "https://open.spotify.com/track/3q6mYjj0X3G4Buzcxilhc8",
+          "review": "source-checked",
+          "previewRhythmCheck": {
+            "scope": "Short Apple Music preview periodicity estimate only; full-track tempo and running suitability not verified.",
+            "source": "https://music.apple.com/us/song/262572152",
+            "previewSeconds": 29.98,
+            "periodicityPeaksBpm": [
+              169.6,
+              84.96,
+              107.32
+            ],
+            "recordingDurationDifferenceSeconds": 0,
+            "recordingMatch": "duration-compatible"
+          }
+        },
+        {
+          "title": "Zahri Ouine",
+          "artist": "Raïna Raï",
+          "bpm": 171.7,
+          "id": "5vtBcW57CCBNfeORjIhWzy",
+          "source": "https://radiostars.fr/morceau/raina-rai-zahri-ouine-968389",
+          "tempoSources": [
+            "https://radiostars.fr/morceau/raina-rai-zahri-ouine-968389"
+          ],
+          "durationSeconds": 309,
+          "durationSource": "https://open.spotify.com/track/5vtBcW57CCBNfeORjIhWzy",
+          "review": "source-checked",
+          "previewRhythmCheck": {
+            "scope": "Short Apple Music preview periodicity estimate only; full-track tempo and running suitability not verified.",
+            "source": "https://music.apple.com/us/song/665535553",
+            "previewSeconds": 29.93,
+            "periodicityPeaksBpm": [
+              115.48,
+              68.94,
+              173.25
+            ],
+            "recordingDurationDifferenceSeconds": 1,
+            "recordingMatch": "duration-compatible"
+          }
+        },
+        {
+          "title": "Demain jazz",
+          "artist": "Les Nubians",
+          "bpm": 170,
+          "id": "0rtmcEXOIyDlStrqxR4hk5",
+          "source": "https://snaplyrics.com/fr/artist/les-nubians",
+          "tempoSources": [
+            "https://snaplyrics.com/fr/artist/les-nubians"
+          ],
+          "durationSeconds": 233,
+          "durationSource": "https://open.spotify.com/track/0rtmcEXOIyDlStrqxR4hk5",
+          "review": "source-checked",
+          "previewRhythmCheck": {
+            "scope": "Short Apple Music preview periodicity estimate only; full-track tempo and running suitability not verified.",
+            "source": "https://music.apple.com/us/song/691633642",
+            "previewSeconds": 29.98,
+            "periodicityPeaksBpm": [
+              85.3,
+              72.68,
+              169.78
+            ],
+            "recordingDurationDifferenceSeconds": 0,
+            "recordingMatch": "duration-compatible"
+          }
+        },
+        {
+          "title": "Yana Yana",
+          "artist": "Sabah",
+          "bpm": 85.6,
+          "id": "5hUQKHs3lnt0dU5UO5ozZV",
+          "source": "https://radiostars.fr/morceau/sabah-yana-yana-110270",
+          "tempoSources": [
+            "https://radiostars.fr/morceau/sabah-yana-yana-110270"
+          ],
+          "durationSeconds": 306,
+          "durationSource": "https://open.spotify.com/track/5hUQKHs3lnt0dU5UO5ozZV",
+          "review": "source-checked",
+          "previewRhythmCheck": {
+            "scope": "Short Apple Music preview periodicity estimate only; full-track tempo and running suitability not verified.",
+            "source": "https://music.apple.com/us/song/844594222",
+            "previewSeconds": 29.98,
+            "periodicityPeaksBpm": [
+              85.73,
+              127.88,
+              64.55
+            ],
+            "recordingDurationDifferenceSeconds": 0,
+            "recordingMatch": "duration-compatible"
+          }
+        },
+        {
+          "title": "Qoçəli",
+          "artist": "Rəhman Məmmədli",
+          "bpm": 171,
+          "id": "5jipKskLTvkH7LU3Odwptj",
+          "source": "https://radiostars.fr/morceau/rahman-mammadli-qocali-2924535",
+          "tempoSources": [
+            "https://radiostars.fr/morceau/rahman-mammadli-qocali-2924535"
+          ],
+          "durationSeconds": 245,
+          "durationSource": "https://open.spotify.com/track/5jipKskLTvkH7LU3Odwptj",
+          "review": "source-checked",
+          "previewRhythmCheck": {
+            "status": "not-available",
+            "scope": "Reported tempo only; independent preview check unavailable."
+          }
+        },
+        {
+          "title": "Red Clay",
+          "artist": "Youssou N'Dour",
+          "bpm": 85,
+          "id": "2UJdtYHP9x5zytUXQ9rZTA",
+          "source": "https://getsongbpm.com/album/joko-from-village-to-town/lR59V",
+          "tempoSources": [
+            "https://getsongbpm.com/album/joko-from-village-to-town/lR59V"
+          ],
+          "durationSeconds": 279,
+          "durationSource": "https://open.spotify.com/track/2UJdtYHP9x5zytUXQ9rZTA",
+          "review": "source-checked",
+          "previewRhythmCheck": {
+            "scope": "Short Apple Music preview periodicity estimate only; full-track tempo and running suitability not verified.",
+            "source": "https://music.apple.com/us/song/168741414",
+            "previewSeconds": 29.98,
+            "periodicityPeaksBpm": [
+              85.09,
+              171.06,
+              68.11
+            ],
+            "recordingDurationDifferenceSeconds": 1,
+            "recordingMatch": "duration-compatible"
+          }
+        },
+        {
+          "title": "L'Boudala",
+          "artist": "Brahim Izri",
+          "bpm": 171.4,
+          "id": "76Q89eH4KgxWUBbOqHfTVS",
+          "source": "https://radiostars.fr/morceau/brahim-izri-lboudala-969387",
+          "tempoSources": [
+            "https://radiostars.fr/morceau/brahim-izri-lboudala-969387"
+          ],
+          "durationSeconds": 331,
+          "durationSource": "https://open.spotify.com/track/76Q89eH4KgxWUBbOqHfTVS",
+          "review": "source-checked",
+          "previewRhythmCheck": {
+            "status": "not-available",
+            "scope": "Reported tempo only; independent preview check unavailable."
+          }
+        },
+        {
+          "title": "Le jour se lève",
+          "artist": "Mayra Andrade",
+          "bpm": 86,
+          "id": "5nkdZXeqCnfN3FVIp82vZd",
+          "source": "https://chordify.net/chords/mayra-andrade-songs/le-jour-se-leve-chords",
+          "tempoSources": [
+            "https://chordify.net/chords/mayra-andrade-songs/le-jour-se-leve-chords"
+          ],
+          "durationSeconds": 217,
+          "durationSource": "https://open.spotify.com/track/5nkdZXeqCnfN3FVIp82vZd",
+          "review": "source-checked",
+          "previewRhythmCheck": {
+            "scope": "Short Apple Music preview periodicity estimate only; full-track tempo and running suitability not verified.",
+            "source": "https://music.apple.com/us/song/732121176",
+            "previewSeconds": 29.98,
+            "periodicityPeaksBpm": [
+              85.17,
+              169.31,
+              67.87
+            ],
+            "recordingDurationDifferenceSeconds": 0,
+            "recordingMatch": "duration-compatible"
+          }
+        },
+        {
+          "title": "123 Birds",
+          "artist": "Shay Hazan",
+          "bpm": 85,
+          "id": "5tYp5VAmQiFyBVhRfLCrai",
+          "source": "https://radiostars.fr/morceau/shay-hazan-123-birds-178975",
+          "tempoSources": [
+            "https://radiostars.fr/morceau/shay-hazan-123-birds-178975"
+          ],
+          "durationSeconds": 221,
+          "durationSource": "https://open.spotify.com/track/5tYp5VAmQiFyBVhRfLCrai",
+          "review": "source-checked",
+          "previewRhythmCheck": {
+            "scope": "Short Apple Music preview periodicity estimate only; full-track tempo and running suitability not verified.",
+            "source": "https://music.apple.com/us/song/1590324740",
+            "previewSeconds": 29.93,
+            "periodicityPeaksBpm": [
+              84.59,
+              167.86,
+              67.52
+            ],
+            "recordingDurationDifferenceSeconds": 0,
+            "recordingMatch": "duration-compatible"
+          }
+        },
+        {
+          "title": "Mzee Mandela",
+          "artist": "Khadja Nin",
+          "bpm": 86,
+          "id": "4syNAO6zSIgNO53PmhL9QE",
+          "source": "https://getsongbpm.com/album/yapointpointpoint/0pQv",
+          "tempoSources": [
+            "https://getsongbpm.com/album/yapointpointpoint/0pQv"
+          ],
+          "durationSeconds": 219,
+          "durationSource": "https://open.spotify.com/track/4syNAO6zSIgNO53PmhL9QE",
+          "review": "source-checked",
+          "previewRhythmCheck": {
+            "scope": "Short Apple Music preview periodicity estimate only; full-track tempo and running suitability not verified.",
+            "source": "https://music.apple.com/us/song/43537870",
+            "previewSeconds": 29.93,
+            "periodicityPeaksBpm": [
+              85.94,
+              170.0,
+              116.55
+            ],
+            "recordingDurationDifferenceSeconds": 0,
+            "recordingMatch": "duration-compatible"
+          }
+        },
+        {
+          "title": "Sugar Cane",
+          "artist": "Les Nubians",
+          "bpm": 85,
+          "id": "66yqFbdd8vn3hrDRZT0cKl",
+          "source": "https://getsongbpm.com/tempo/85-bpm-world",
+          "tempoSources": [
+            "https://getsongbpm.com/tempo/85-bpm-world"
+          ],
+          "durationSeconds": 278,
+          "durationSource": "https://open.spotify.com/track/66yqFbdd8vn3hrDRZT0cKl",
+          "review": "source-checked",
+          "previewRhythmCheck": {
+            "scope": "Short Apple Music preview periodicity estimate only; full-track tempo and running suitability not verified.",
+            "source": "https://music.apple.com/us/song/691633817",
+            "previewSeconds": 29.98,
+            "periodicityPeaksBpm": [
+              172.42,
+              86.11,
+              68.7
+            ],
+            "recordingDurationDifferenceSeconds": 0,
+            "recordingMatch": "duration-compatible"
+          }
+        },
+        {
+          "title": "São Vicente di Longe",
+          "artist": "Cesária Evora",
+          "bpm": 171,
+          "id": "5LpROR5hcA2IxJLCocGY20",
+          "source": "https://getsongbpm.com/album/sao-vicente/ZQ28",
+          "tempoSources": [
+            "https://getsongbpm.com/album/sao-vicente/ZQ28"
+          ],
+          "durationSeconds": 256,
+          "durationSource": "https://open.spotify.com/track/5LpROR5hcA2IxJLCocGY20",
+          "review": "source-checked",
+          "previewRhythmCheck": {
+            "scope": "Short Apple Music preview periodicity estimate only; full-track tempo and running suitability not verified.",
+            "source": "https://music.apple.com/us/song/288046073",
+            "previewSeconds": 29.98,
+            "periodicityPeaksBpm": [
+              86.13,
+              171.94,
+              115.39
+            ],
+            "recordingDurationDifferenceSeconds": 0,
+            "recordingMatch": "duration-compatible"
+          }
+        },
+        {
+          "title": "Asimbonanga (Mandela)",
+          "artist": "Johnny Clegg, Savuka",
+          "bpm": 85,
+          "id": "18YsAFjq7HKksL9qufSX0m",
+          "source": "https://songbpm.com/@johnny-clegg/asimbonanga-mandela-XLD6W4sXN3",
+          "tempoSources": [
+            "https://songbpm.com/@johnny-clegg/asimbonanga-mandela-XLD6W4sXN3"
+          ],
+          "durationSeconds": 291,
+          "durationSource": "https://open.spotify.com/track/18YsAFjq7HKksL9qufSX0m",
+          "review": "source-checked",
+          "previewRhythmCheck": {
+            "scope": "Short Apple Music preview periodicity estimate only; full-track tempo and running suitability not verified.",
+            "source": "https://music.apple.com/us/song/693393719",
+            "previewSeconds": 29.98,
+            "periodicityPeaksBpm": [
+              84.76,
+              169.92,
+              112.62
+            ],
+            "recordingDurationDifferenceSeconds": 0,
+            "recordingMatch": "duration-compatible"
+          }
+        },
+        {
+          "title": "Lon",
+          "artist": "Blick Bassy",
+          "bpm": 86,
+          "id": "2RGeMTbLO86QlwBvQjUZk2",
+          "source": "https://chordify.net/chords/blick-bassy-lon",
+          "tempoSources": [
+            "https://chordify.net/chords/blick-bassy-lon"
+          ],
+          "durationSeconds": 180,
+          "durationSource": "https://open.spotify.com/track/2RGeMTbLO86QlwBvQjUZk2",
+          "review": "source-checked",
+          "previewRhythmCheck": {
+            "scope": "Short Apple Music preview periodicity estimate only; full-track tempo and running suitability not verified.",
+            "source": "https://music.apple.com/us/song/1119541126",
+            "previewSeconds": 29.93,
+            "periodicityPeaksBpm": [
+              171.23,
+              85.74,
+              110.65
+            ],
+            "recordingDurationDifferenceSeconds": 0,
+            "recordingMatch": "duration-compatible"
+          }
+        },
+        {
+          "title": "La marée haute",
+          "artist": "Lhasa De Sela",
+          "bpm": 85.9,
+          "id": "7HpWgr1Co0iGwKM3qIjhLU",
+          "source": "https://radiostars.fr/morceau/lhasa-de-sela-la-maree-haute-3193883",
+          "tempoSources": [
+            "https://radiostars.fr/morceau/lhasa-de-sela-la-maree-haute-3193883"
+          ],
+          "durationSeconds": 205,
+          "durationSource": "https://open.spotify.com/track/7HpWgr1Co0iGwKM3qIjhLU",
+          "review": "source-checked",
+          "previewRhythmCheck": {
+            "scope": "Short Apple Music preview periodicity estimate only; full-track tempo and running suitability not verified.",
+            "source": "https://music.apple.com/us/song/1551593636",
+            "previewSeconds": 29.93,
+            "periodicityPeaksBpm": [
+              171.98,
+              95.73,
+              79.66
+            ],
+            "recordingDurationDifferenceSeconds": 1,
+            "recordingMatch": "duration-compatible"
+          }
+        }
+      ]
+    },
+    {
+      "id": "no-borders-174-178",
+      "name": "No Borders",
+      "shelf": "World Sounds",
+      "range": "174–178",
+      "description": "Rooted voices and vivid rhythms, from Moroccan soul and Malian song to Japanese grooves, Indian melodies and Celtic strings. A flowing journey without borders.",
+      "artworkPending": true,
+      "edition": "first-listening",
+      "tempoReview": "First listening edition. Reported tempos and exact Spotify recording identities checked; short Apple Music previews screened where available. Acoustic performances can vary. Full-track listening, groove, arrangement and running validation pending.",
+      "curationBrief": {
+        "sound": "Beautiful, song-led world music without geographic borders. Expressive vocals, memorable instruments and rooted grooves; less electronic production.",
+        "referenceArtists": [
+          "Oum",
+          "Bassekou Kouyaté",
+          "Melina Kana",
+          "Fatoumata Diawara"
+        ],
+        "artwork": "Pending individual review; human presence required and no lettering."
+      },
+      "tracks": [
+        {
+          "title": "Kanou",
+          "artist": "Fatoumata Diawara",
+          "bpm": 87,
+          "id": "5enPH2P00j3xvcXqKH7ayo",
+          "source": "https://songbpm.com/@fatoumata-diawara/kanou-ahFF1Fgn3l",
+          "tempoSources": [
+            "https://songbpm.com/@fatoumata-diawara/kanou-ahFF1Fgn3l"
+          ],
+          "durationSeconds": 233,
+          "durationSource": "https://open.spotify.com/track/5enPH2P00j3xvcXqKH7ayo",
+          "review": "source-checked",
+          "previewRhythmCheck": {
+            "scope": "Short Apple Music preview periodicity estimate only; full-track tempo and running suitability not verified.",
+            "source": "https://music.apple.com/us/song/1474828112",
+            "previewSeconds": 29.98,
+            "periodicityPeaksBpm": [
+              175.33,
+              87.5,
+              117.53
+            ],
+            "recordingDurationDifferenceSeconds": 0,
+            "recordingMatch": "duration-compatible"
+          }
+        },
+        {
+          "title": "Brigadier Sabari",
+          "artist": "Alpha Blondy",
+          "bpm": 88.3,
+          "id": "6SjpABnKaOmgvAgjXe98e0",
+          "source": "https://radiostars.fr/morceau/alpha-blondy-brigadier-sabary-2456",
+          "tempoSources": [
+            "https://radiostars.fr/morceau/alpha-blondy-brigadier-sabary-2456"
+          ],
+          "durationSeconds": 284,
+          "durationSource": "https://open.spotify.com/track/6SjpABnKaOmgvAgjXe98e0",
+          "review": "source-checked",
+          "previewRhythmCheck": {
+            "scope": "Short Apple Music preview periodicity estimate only; full-track tempo and running suitability not verified.",
+            "source": "https://music.apple.com/us/song/957490896",
+            "previewSeconds": 29.93,
+            "periodicityPeaksBpm": [
+              88.37,
+              176.41,
+              117.43
+            ],
+            "recordingDurationDifferenceSeconds": 2,
+            "recordingMatch": "duration-compatible"
+          }
+        },
+        {
+          "title": "Ye te oh",
+          "artist": "Papa Wemba",
+          "bpm": 176,
+          "id": "5UTAGiIQjej6dcKkpsBUPl",
+          "source": "https://radiostars.fr/morceau/papa-wemba-yo-te-oh-80837",
+          "tempoSources": [
+            "https://radiostars.fr/morceau/papa-wemba-yo-te-oh-80837"
+          ],
+          "durationSeconds": 193,
+          "durationSource": "https://open.spotify.com/track/5UTAGiIQjej6dcKkpsBUPl",
+          "review": "source-checked",
+          "previewRhythmCheck": {
+            "scope": "Short Apple Music preview periodicity estimate only; full-track tempo and running suitability not verified.",
+            "source": "https://music.apple.com/us/song/211400101",
+            "previewSeconds": 29.98,
+            "periodicityPeaksBpm": [
+              88.04,
+              176.09,
+              117.54
+            ],
+            "recordingDurationDifferenceSeconds": 0,
+            "recordingMatch": "duration-compatible"
+          }
+        },
+        {
+          "title": "Rakıya Su Katamam",
+          "artist": "Altin Gün",
+          "bpm": 87.8,
+          "id": "3B3nrRcPlut2N9P2bmlQn3",
+          "source": "https://radiostars.fr/morceau/altn-gun-rakya-su-katamam-858506",
+          "tempoSources": [
+            "https://radiostars.fr/morceau/altn-gun-rakya-su-katamam-858506"
+          ],
+          "durationSeconds": 220,
+          "durationSource": "https://open.spotify.com/track/3B3nrRcPlut2N9P2bmlQn3",
+          "review": "source-checked",
+          "previewRhythmCheck": {
+            "scope": "Short Apple Music preview periodicity estimate only; full-track tempo and running suitability not verified.",
+            "source": "https://music.apple.com/us/song/1670520225",
+            "previewSeconds": 29.98,
+            "periodicityPeaksBpm": [
+              87.96,
+              175.73,
+              116.95
+            ],
+            "recordingDurationDifferenceSeconds": 0,
+            "recordingMatch": "duration-compatible"
+          }
+        },
+        {
+          "title": "Nasnusa",
+          "artist": "Sababa 5, Yurika Hanashima",
+          "bpm": 87.8,
+          "id": "2TOkJGuziBgTZyjGny0nVM",
+          "source": "https://radiostars.fr/morceau/sababa-5-yurika-nasnusa-ft-yurika-57387",
+          "tempoSources": [
+            "https://radiostars.fr/morceau/sababa-5-yurika-nasnusa-ft-yurika-57387"
+          ],
+          "durationSeconds": 314,
+          "durationSource": "https://open.spotify.com/track/2TOkJGuziBgTZyjGny0nVM",
+          "review": "source-checked",
+          "previewRhythmCheck": {
+            "scope": "Short Apple Music preview periodicity estimate only; full-track tempo and running suitability not verified.",
+            "source": "https://music.apple.com/us/song/1738064613",
+            "previewSeconds": 29.98,
+            "periodicityPeaksBpm": [
+              120.19,
+              72.85,
+              181.83
+            ],
+            "recordingDurationDifferenceSeconds": 0,
+            "recordingMatch": "duration-compatible"
+          }
+        },
+        {
+          "title": "Yafake",
+          "artist": "Victor Démé",
+          "bpm": 88,
+          "id": "7vDNoF3Aqmn46zKZUEj1rl",
+          "source": "https://radiostars.fr/morceau/victor-deme-yafake-880086",
+          "tempoSources": [
+            "https://radiostars.fr/morceau/victor-deme-yafake-880086"
+          ],
+          "durationSeconds": 234,
+          "durationSource": "https://open.spotify.com/track/7vDNoF3Aqmn46zKZUEj1rl",
+          "review": "source-checked",
+          "previewRhythmCheck": {
+            "scope": "Short Apple Music preview periodicity estimate only; full-track tempo and running suitability not verified.",
+            "source": "https://music.apple.com/us/song/1056811796",
+            "previewSeconds": 29.93,
+            "periodicityPeaksBpm": [
+              87.93,
+              177.16,
+              118.16
+            ],
+            "recordingDurationDifferenceSeconds": 0,
+            "recordingMatch": "duration-compatible"
+          }
+        },
+        {
+          "title": "Africa Taferka (feat. Tiken Jah Fakoly)",
+          "artist": "Idir, Tiken Jah Fakoly",
+          "bpm": 88,
+          "id": "5WcMTDkqqrtO5EuC0yU4PA",
+          "source": "https://radiostars.fr/morceau/idir-tiken-jah-fakoli-africa-taferka-975376",
+          "tempoSources": [
+            "https://radiostars.fr/morceau/idir-tiken-jah-fakoli-africa-taferka-975376"
+          ],
+          "durationSeconds": 220,
+          "durationSource": "https://open.spotify.com/track/5WcMTDkqqrtO5EuC0yU4PA",
+          "review": "source-checked",
+          "previewRhythmCheck": {
+            "scope": "Short Apple Music preview periodicity estimate only; full-track tempo and running suitability not verified.",
+            "source": "https://music.apple.com/us/song/255024167",
+            "previewSeconds": 29.98,
+            "periodicityPeaksBpm": [
+              88.02,
+              176.14,
+              71.66
+            ],
+            "recordingDurationDifferenceSeconds": 0,
+            "recordingMatch": "duration-compatible"
+          }
+        },
+        {
+          "title": "Ya Ahl El Dar",
+          "artist": "Fairuz",
+          "bpm": 87,
+          "id": "4nSS4YgVBEbkTA4GfKCFXx",
+          "source": "https://radiostars.fr/morceau/fairuz-ya-ahl-el-dar-3650674",
+          "tempoSources": [
+            "https://radiostars.fr/morceau/fairuz-ya-ahl-el-dar-3650674"
+          ],
+          "durationSeconds": 192,
+          "durationSource": "https://open.spotify.com/track/4nSS4YgVBEbkTA4GfKCFXx",
+          "review": "source-checked",
+          "previewRhythmCheck": {
+            "scope": "Short Apple Music preview periodicity estimate only; full-track tempo and running suitability not verified.",
+            "source": "https://music.apple.com/us/song/1421908205",
+            "previewSeconds": 29.93,
+            "periodicityPeaksBpm": [
+              178.04,
+              87.44,
+              70.16
+            ],
+            "recordingDurationDifferenceSeconds": 0,
+            "recordingMatch": "duration-compatible"
+          }
+        },
+        {
+          "title": "Madiriche Aliya",
+          "artist": "Cheb Mami",
+          "bpm": 87.9,
+          "id": "1xyMvj2D4LLFriC2grHAVU",
+          "source": "https://radiostars.fr/morceau/cheb-mami-madiriche-aliya-1591500",
+          "tempoSources": [
+            "https://radiostars.fr/morceau/cheb-mami-madiriche-aliya-1591500"
+          ],
+          "durationSeconds": 303,
+          "durationSource": "https://open.spotify.com/track/1xyMvj2D4LLFriC2grHAVU",
+          "review": "source-checked",
+          "previewRhythmCheck": {
+            "scope": "Short Apple Music preview periodicity estimate only; full-track tempo and running suitability not verified.",
+            "source": "https://music.apple.com/us/song/1888989786",
+            "previewSeconds": 29.98,
+            "periodicityPeaksBpm": [
+              117.81,
+              168.21,
+              69.4
+            ],
+            "recordingDurationDifferenceSeconds": 6,
+            "recordingMatch": "alternate-release preview; exact recording not established"
+          }
+        },
+        {
+          "title": "Same Boat (feat. Patrice & Kobo Town)",
+          "artist": "Calypso Rose, Patrice, Kobo Town",
+          "bpm": 87.9,
+          "id": "3uO3DPyyVIi4TRxQ7bkYuz",
+          "source": "https://radiostars.fr/morceau/calypso-rose-same-boat-feat-patrice-et-kobo-town-2608755",
+          "tempoSources": [
+            "https://radiostars.fr/morceau/calypso-rose-same-boat-feat-patrice-et-kobo-town-2608755"
+          ],
+          "durationSeconds": 143,
+          "durationSource": "https://open.spotify.com/track/3uO3DPyyVIi4TRxQ7bkYuz",
+          "review": "source-checked",
+          "previewRhythmCheck": {
+            "scope": "Short Apple Music preview periodicity estimate only; full-track tempo and running suitability not verified.",
+            "source": "https://music.apple.com/us/song/1481574234",
+            "previewSeconds": 29.93,
+            "periodicityPeaksBpm": [
+              117.51,
+              70.41,
+              175.8
+            ],
+            "recordingDurationDifferenceSeconds": 0,
+            "recordingMatch": "duration-compatible"
+          }
+        },
+        {
+          "title": "Inêz",
+          "artist": "Dila",
+          "bpm": 88,
+          "id": "4j4KikLAfuy4KLBVZGGN5L",
+          "source": "https://radiostars.fr/morceau/dila-inez-191910",
+          "tempoSources": [
+            "https://radiostars.fr/morceau/dila-inez-191910"
+          ],
+          "durationSeconds": 155,
+          "durationSource": "https://open.spotify.com/track/4j4KikLAfuy4KLBVZGGN5L",
+          "review": "source-checked",
+          "previewRhythmCheck": {
+            "scope": "Short Apple Music preview periodicity estimate only; full-track tempo and running suitability not verified.",
+            "source": "https://music.apple.com/us/song/1339767361",
+            "previewSeconds": 29.93,
+            "periodicityPeaksBpm": [
+              176.57,
+              87.45,
+              119.06
+            ],
+            "recordingDurationDifferenceSeconds": 0,
+            "recordingMatch": "duration-compatible"
+          }
+        },
+        {
+          "title": "Ch'uwa yaku kawsaypuni",
+          "artist": "Luzmila Carpio",
+          "bpm": 87.4,
+          "id": "7zy7WlWpTDxLMIf2E86vHM",
+          "source": "https://radiostars.fr/morceau/luzmila-carpio-chuwa-yaku-kawasaypuni-5418763",
+          "tempoSources": [
+            "https://radiostars.fr/morceau/luzmila-carpio-chuwa-yaku-kawasaypuni-5418763"
+          ],
+          "durationSeconds": 231,
+          "durationSource": "https://open.spotify.com/track/7zy7WlWpTDxLMIf2E86vHM",
+          "review": "source-checked",
+          "previewRhythmCheck": {
+            "status": "not-available",
+            "scope": "Reported tempo only; independent preview check unavailable."
+          }
+        },
+        {
+          "title": "Maktoube",
+          "artist": "Aziz Sahmaoui, Eric Longsworth, Adhil Mirghani",
+          "bpm": 88,
+          "id": "0q7D4CJjJM3NWw3BfeL6nJ",
+          "source": "https://radiostars.fr/morceau/aziz-sahmaoui-maktoube-4861575",
+          "tempoSources": [
+            "https://radiostars.fr/morceau/aziz-sahmaoui-maktoube-4861575"
+          ],
+          "durationSeconds": 266,
+          "durationSource": "https://open.spotify.com/track/0q7D4CJjJM3NWw3BfeL6nJ",
+          "review": "source-checked",
+          "previewRhythmCheck": {
+            "status": "not-available",
+            "scope": "Reported tempo only; independent preview check unavailable."
+          }
+        },
+        {
+          "title": "Ath Nniya",
+          "artist": "Takfarinas",
+          "bpm": 175.9,
+          "id": "59tpfTR6F4b6a19iX4DLrw",
+          "source": "https://radiostars.fr/morceau/takfarinas-ath-nniya-968393",
+          "tempoSources": [
+            "https://radiostars.fr/morceau/takfarinas-ath-nniya-968393"
+          ],
+          "durationSeconds": 219,
+          "durationSource": "https://open.spotify.com/track/59tpfTR6F4b6a19iX4DLrw",
+          "review": "source-checked",
+          "previewRhythmCheck": {
+            "scope": "Short Apple Music preview periodicity estimate only; full-track tempo and running suitability not verified.",
+            "source": "https://music.apple.com/us/song/254207262",
+            "previewSeconds": 29.93,
+            "periodicityPeaksBpm": [
+              88.05,
+              176.05,
+              74.92
+            ],
+            "recordingDurationDifferenceSeconds": 0,
+            "recordingMatch": "duration-compatible"
+          }
+        },
+        {
+          "title": "Venus In Tweeds",
+          "artist": "Shooglenifty",
+          "bpm": 175,
+          "id": "06vAfVigahpSYMHu3v0fdA",
+          "source": "https://radiostars.fr/morceau/shooglenifty-venus-in-tweeds-2594511",
+          "tempoSources": [
+            "https://radiostars.fr/morceau/shooglenifty-venus-in-tweeds-2594511"
+          ],
+          "durationSeconds": 245,
+          "durationSource": "https://open.spotify.com/track/06vAfVigahpSYMHu3v0fdA",
+          "review": "source-checked",
+          "previewRhythmCheck": {
+            "scope": "Short Apple Music preview periodicity estimate only; full-track tempo and running suitability not verified.",
+            "source": "https://music.apple.com/us/song/359796906",
+            "previewSeconds": 29.93,
+            "periodicityPeaksBpm": [
+              175.42,
+              87.37,
+              116.6
+            ],
+            "recordingDurationDifferenceSeconds": 0,
+            "recordingMatch": "duration-compatible"
+          }
+        },
+        {
+          "title": "Shilela",
+          "artist": "Hailu Mergia",
+          "bpm": 88.6,
+          "id": "14cgCHRM9BlfpWliCgn1yN",
+          "source": "https://radiostars.fr/morceau/hailu-mergia-shilela-191263",
+          "tempoSources": [
+            "https://radiostars.fr/morceau/hailu-mergia-shilela-191263"
+          ],
+          "durationSeconds": 204,
+          "durationSource": "https://open.spotify.com/track/14cgCHRM9BlfpWliCgn1yN",
+          "review": "source-checked",
+          "previewRhythmCheck": {
+            "scope": "Short Apple Music preview periodicity estimate only; full-track tempo and running suitability not verified.",
+            "source": "https://music.apple.com/us/song/656694559",
+            "previewSeconds": 29.98,
+            "periodicityPeaksBpm": [
+              88.49,
+              177.22,
+              117.98
+            ],
+            "recordingDurationDifferenceSeconds": 0,
+            "recordingMatch": "duration-compatible"
+          }
+        },
+        {
+          "title": "Kandja",
+          "artist": "Salif Keita, Ambassadeur International, Kante Manfila",
+          "bpm": 175.1,
+          "id": "2o1y6jog7XhbbcWDXPY2UF",
+          "source": "https://radiostars.fr/morceau/les-ambassadeurs-internationaux-salif-keita-kandja-152543",
+          "tempoSources": [
+            "https://radiostars.fr/morceau/les-ambassadeurs-internationaux-salif-keita-kandja-152543"
+          ],
+          "durationSeconds": 344,
+          "durationSource": "https://open.spotify.com/track/2o1y6jog7XhbbcWDXPY2UF",
+          "review": "source-checked",
+          "previewRhythmCheck": {
+            "scope": "Short Apple Music preview periodicity estimate only; full-track tempo and running suitability not verified.",
+            "source": "https://music.apple.com/us/song/500538517",
+            "previewSeconds": 29.93,
+            "periodicityPeaksBpm": [
+              68.75,
+              171.73,
+              114.46
+            ],
+            "recordingDurationDifferenceSeconds": 0,
+            "recordingMatch": "duration-compatible"
+          }
+        },
+        {
+          "title": "Je T'Aime Mon Amour",
+          "artist": "Rachid Taha",
+          "bpm": 88,
+          "id": "2j6Sy3W5KGQvkigMhNsSta",
+          "source": "https://radiostars.fr/morceau/rachid-taha-je-taime-mon-amour-243988",
+          "tempoSources": [
+            "https://radiostars.fr/morceau/rachid-taha-je-taime-mon-amour-243988"
+          ],
+          "durationSeconds": 241,
+          "durationSource": "https://open.spotify.com/track/2j6Sy3W5KGQvkigMhNsSta",
+          "review": "source-checked",
+          "previewRhythmCheck": {
+            "status": "not-available",
+            "scope": "Reported tempo only; independent preview check unavailable."
+          }
+        },
+        {
+          "title": "Tsukikage no Rendezvous (2022 Remastering)",
+          "artist": "Keiko Mari & Rio Alma",
+          "bpm": 88.2,
+          "id": "2vuYyUEZDkMrrXqF4prmh2",
+          "source": "https://radiostars.fr/morceau/keiko-mari-tsukikaage-no-rendezvous-356574",
+          "tempoSources": [
+            "https://radiostars.fr/morceau/keiko-mari-tsukikaage-no-rendezvous-356574"
+          ],
+          "durationSeconds": 181,
+          "durationSource": "https://open.spotify.com/track/2vuYyUEZDkMrrXqF4prmh2",
+          "review": "source-checked",
+          "previewRhythmCheck": {
+            "scope": "Short Apple Music preview periodicity estimate only; full-track tempo and running suitability not verified.",
+            "source": "https://music.apple.com/us/song/1659328468",
+            "previewSeconds": 29.93,
+            "periodicityPeaksBpm": [
+              176.5,
+              88.65,
+              117.64
+            ],
+            "recordingDurationDifferenceSeconds": 0,
+            "recordingMatch": "duration-compatible"
+          }
+        },
+        {
+          "title": "Tracery",
+          "artist": "Nusrat Fateh Ali Khan",
+          "bpm": 87,
+          "id": "55Nve3ZC7OelEudK2cXERC",
+          "source": "https://getsongbpm.com/album/mustt-mustt/ApEj",
+          "tempoSources": [
+            "https://getsongbpm.com/album/mustt-mustt/ApEj"
+          ],
+          "durationSeconds": 292,
+          "durationSource": "https://open.spotify.com/track/55Nve3ZC7OelEudK2cXERC",
+          "review": "source-checked",
+          "previewRhythmCheck": {
+            "scope": "Short Apple Music preview periodicity estimate only; full-track tempo and running suitability not verified.",
+            "source": "https://music.apple.com/us/song/1653379465",
+            "previewSeconds": 29.98,
+            "periodicityPeaksBpm": [
+              174.69,
+              87.64,
+              104.27
+            ],
+            "recordingDurationDifferenceSeconds": 0,
+            "recordingMatch": "duration-compatible"
+          }
+        },
+        {
+          "title": "Ya malika",
+          "artist": "Gnawa Diffusion",
+          "bpm": 174,
+          "id": "1lCZ0ULlHcJYMPM9f4qvc6",
+          "source": "https://radiostars.fr/morceau/gnawa-diffusion-malika-15763",
+          "tempoSources": [
+            "https://radiostars.fr/morceau/gnawa-diffusion-malika-15763"
+          ],
+          "durationSeconds": 289,
+          "durationSource": "https://open.spotify.com/track/1lCZ0ULlHcJYMPM9f4qvc6",
+          "review": "source-checked",
+          "previewRhythmCheck": {
+            "scope": "Short Apple Music preview periodicity estimate only; full-track tempo and running suitability not verified.",
+            "source": "https://music.apple.com/us/song/1869468623",
+            "previewSeconds": 29.98,
+            "periodicityPeaksBpm": [
+              86.94,
+              116.89,
+              69.29
+            ],
+            "recordingDurationDifferenceSeconds": 0,
+            "recordingMatch": "duration-compatible"
+          }
+        },
+        {
+          "title": "Dounia",
+          "artist": "Rokia Traoré",
+          "bpm": 88,
+          "id": "1V3YW4HwVV4CG2cJVlsKII",
+          "source": "https://chordify.net/de/chords/rokia-traore-songs/dounia-chords",
+          "tempoSources": [
+            "https://chordify.net/de/chords/rokia-traore-songs/dounia-chords"
+          ],
+          "durationSeconds": 381,
+          "durationSource": "https://open.spotify.com/track/1V3YW4HwVV4CG2cJVlsKII",
+          "review": "source-checked",
+          "previewRhythmCheck": {
+            "scope": "Short Apple Music preview periodicity estimate only; full-track tempo and running suitability not verified.",
+            "source": "https://music.apple.com/us/song/289415597",
+            "previewSeconds": 29.93,
+            "periodicityPeaksBpm": [
+              177.72,
+              88.87,
+              59.99
+            ],
+            "recordingDurationDifferenceSeconds": 0,
+            "recordingMatch": "duration-compatible"
+          }
+        },
+        {
+          "title": "Mnama",
+          "artist": "Oum",
+          "bpm": 88,
+          "id": "5JDOduvLjDiSNvFi3W8LJp",
+          "source": "https://getsongbpm.com/song/mnama/q7xxQ0",
+          "tempoSources": [
+            "https://getsongbpm.com/song/mnama/q7xxQ0"
+          ],
+          "durationSeconds": 315,
+          "durationSource": "https://open.spotify.com/track/5JDOduvLjDiSNvFi3W8LJp",
+          "review": "source-checked",
+          "previewRhythmCheck": {
+            "scope": "Short Apple Music preview periodicity estimate only; full-track tempo and running suitability not verified.",
+            "source": "https://music.apple.com/us/song/1722607648",
+            "previewSeconds": 29.98,
+            "periodicityPeaksBpm": [
+              181.96,
+              88.88,
+              162.13
+            ],
+            "recordingDurationDifferenceSeconds": 0,
+            "recordingMatch": "duration-compatible"
+          }
+        },
+        {
+          "title": "Balla Daffe",
+          "artist": "Orchestra Baobab",
+          "bpm": 88,
+          "id": "5nrFxdpsxCfSy8LFVWGVmM",
+          "source": "https://snaplyrics.com/nl/nummer/balla-daffe-orchestra-baobab-bpm-en-toonsoort",
+          "tempoSources": [
+            "https://snaplyrics.com/nl/nummer/balla-daffe-orchestra-baobab-bpm-en-toonsoort"
+          ],
+          "durationSeconds": 439,
+          "durationSource": "https://open.spotify.com/track/5nrFxdpsxCfSy8LFVWGVmM",
+          "review": "source-checked",
+          "previewRhythmCheck": {
+            "scope": "Short Apple Music preview periodicity estimate only; full-track tempo and running suitability not verified.",
+            "source": "https://music.apple.com/us/song/1716606915",
+            "previewSeconds": 29.98,
+            "periodicityPeaksBpm": [
+              177.56,
+              88.23,
+              120.05
+            ],
+            "recordingDurationDifferenceSeconds": 0,
+            "recordingMatch": "duration-compatible"
+          }
+        },
+        {
+          "title": "Mamavatu",
+          "artist": "Susheela Raman",
+          "bpm": 87,
+          "id": "5yaRfjnK7EifLSm3fphrqM",
+          "source": "https://radiostars.fr/morceau/susheela-raman-mamavatu-3106726",
+          "tempoSources": [
+            "https://radiostars.fr/morceau/susheela-raman-mamavatu-3106726"
+          ],
+          "durationSeconds": 233,
+          "durationSource": "https://open.spotify.com/track/5yaRfjnK7EifLSm3fphrqM",
+          "review": "source-checked",
+          "previewRhythmCheck": {
+            "scope": "Short Apple Music preview periodicity estimate only; full-track tempo and running suitability not verified.",
+            "source": "https://music.apple.com/us/song/723409801",
+            "previewSeconds": 29.98,
+            "periodicityPeaksBpm": [
+              87.81,
+              117.6,
+              177.17
+            ],
+            "recordingDurationDifferenceSeconds": 1,
+            "recordingMatch": "duration-compatible"
+          }
+        },
+        {
+          "title": "Embargo",
+          "artist": "Khadja Nin",
+          "bpm": 87,
+          "id": "1geOu9ohMgkLL8U946fHON",
+          "source": "https://getsongbpm.com/album/yapointpointpoint/0pQv",
+          "tempoSources": [
+            "https://getsongbpm.com/album/yapointpointpoint/0pQv"
+          ],
+          "durationSeconds": 265,
+          "durationSource": "https://open.spotify.com/track/1geOu9ohMgkLL8U946fHON",
+          "review": "source-checked",
+          "previewRhythmCheck": {
+            "scope": "Short Apple Music preview periodicity estimate only; full-track tempo and running suitability not verified.",
+            "source": "https://music.apple.com/us/song/43537761",
+            "previewSeconds": 29.93,
+            "periodicityPeaksBpm": [
+              87.41,
+              173.93,
+              117.84
+            ],
+            "recordingDurationDifferenceSeconds": 0,
+            "recordingMatch": "duration-compatible"
+          }
+        },
+        {
+          "title": "Vou dar de beber à dor",
+          "artist": "Amália Rodrigues",
+          "bpm": 87.3,
+          "id": "0SlqjbyCjoOEOu3q27AjxX",
+          "source": "https://radiostars.fr/morceau/amalia-rodrigues-vou-dar-de-beber-a-dor-308815",
+          "tempoSources": [
+            "https://radiostars.fr/morceau/amalia-rodrigues-vou-dar-de-beber-a-dor-308815"
+          ],
+          "durationSeconds": 151,
+          "durationSource": "https://open.spotify.com/track/0SlqjbyCjoOEOu3q27AjxX",
+          "review": "source-checked",
+          "previewRhythmCheck": {
+            "scope": "Short Apple Music preview periodicity estimate only; full-track tempo and running suitability not verified.",
+            "source": "https://music.apple.com/us/song/1394698273",
+            "previewSeconds": 29.93,
+            "periodicityPeaksBpm": [
+              171.19,
+              86.91,
+              117.78
+            ],
+            "recordingDurationDifferenceSeconds": 0,
+            "recordingMatch": "duration-compatible"
+          }
+        },
+        {
+          "title": "Green Lands",
+          "artist": "Dan Ar Braz",
+          "bpm": 177.3,
+          "id": "5LppNo9DpHXcbJzIuo9VTo",
+          "source": "https://radiostars.fr/morceau/dan-ar-braz-green-lands-144252",
+          "tempoSources": [
+            "https://radiostars.fr/morceau/dan-ar-braz-green-lands-144252"
+          ],
+          "durationSeconds": 225,
+          "durationSource": "https://open.spotify.com/track/5LppNo9DpHXcbJzIuo9VTo",
+          "review": "source-checked",
+          "previewRhythmCheck": {
+            "scope": "Short Apple Music preview periodicity estimate only; full-track tempo and running suitability not verified.",
+            "source": "https://music.apple.com/us/song/278669803",
+            "previewSeconds": 29.98,
+            "periodicityPeaksBpm": [
+              88.41,
+              172.01,
+              117.27
+            ],
+            "recordingDurationDifferenceSeconds": 1,
+            "recordingMatch": "duration-compatible"
+          }
+        },
+        {
+          "title": "Historia De Un Amor",
+          "artist": "Cesária Evora, Tania Libertad",
+          "bpm": 88,
+          "id": "0ujEk7aGgn9uLiZtgb251J",
+          "source": "https://chordify.net/chords/cesaria-evora-tania-libertad-songs/historia-de-un-amor-chords",
+          "tempoSources": [
+            "https://chordify.net/chords/cesaria-evora-tania-libertad-songs/historia-de-un-amor-chords"
+          ],
+          "durationSeconds": 236,
+          "durationSource": "https://open.spotify.com/track/0ujEk7aGgn9uLiZtgb251J",
+          "review": "source-checked",
+          "previewRhythmCheck": {
+            "scope": "Short Apple Music preview periodicity estimate only; full-track tempo and running suitability not verified.",
+            "source": "https://music.apple.com/us/song/699574955",
+            "previewSeconds": 29.98,
+            "periodicityPeaksBpm": [
+              87.93,
+              174.41,
+              71.2
+            ],
+            "recordingDurationDifferenceSeconds": 1,
+            "recordingMatch": "duration-compatible"
+          }
+        },
+        {
+          "title": "Only Stories - Acoustic",
+          "artist": "The Breath",
+          "bpm": 87.7,
+          "id": "7ey0w7WLlHNl7oYPyx5gw1",
+          "source": "https://radiostars.fr/morceau/the-breath-only-stories-acoustic-3438455",
+          "tempoSources": [
+            "https://radiostars.fr/morceau/the-breath-only-stories-acoustic-3438455"
+          ],
+          "durationSeconds": 233,
+          "durationSource": "https://open.spotify.com/track/7ey0w7WLlHNl7oYPyx5gw1",
+          "review": "source-checked",
+          "previewRhythmCheck": {
+            "scope": "Short Apple Music preview periodicity estimate only; full-track tempo and running suitability not verified.",
+            "source": "https://music.apple.com/us/song/1653284823",
+            "previewSeconds": 29.93,
+            "periodicityPeaksBpm": [
+              176.61,
+              87.96,
+              118.19
+            ],
+            "recordingDurationDifferenceSeconds": 0,
+            "recordingMatch": "duration-compatible"
+          }
+        }
+      ]
     }
   ]
 }
