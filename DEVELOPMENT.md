@@ -39,3 +39,5 @@ Home Screen release 2026-12-14.9 retains the app beige and off-black ink; the sy
 Home Screen release 2026-12-14.10 uses approved full-tile variation 02: off-black ink extends to all edges, with beige track, hole and tonearm details. Native exports are opaque square tiles; each operating system applies its own corner/mask shape. The in-app circular SVG and app beige theme remain unchanged.
 
 Home Screen release 2026-12-14.11 keeps full-tile variation 02 geometry and uses near-black #111111 with pure-white #FFFFFF details for higher contrast. The in-app circular logo and app colours remain unchanged.
+
+Home Screen release 2026-12-15.1 uses the warm, stronger off-black #30322D and light beige #F2EBDD, with no orange. Full-tile variation 02 geometry, in-app logo and app colours remain unchanged.
