@@ -1,5 +1,5 @@
 /* Small, on-demand features. No background Spotify polling or new framework. */
-const APP_BUILD='2026-12-14.2';
+const APP_BUILD='2026-12-14.3';
 function el(tag,text,className){const x=document.createElement(tag);if(text!==undefined)x.textContent=text;if(className)x.className=className;return x}
 function externalLink(label,url){const a=el('a',label);a.href=url;a.target='_blank';a.rel='noopener';return a}
 function safeHttps(url){try{const u=new URL(url);return u.protocol==='https:'?u.href:null}catch{return null}}
