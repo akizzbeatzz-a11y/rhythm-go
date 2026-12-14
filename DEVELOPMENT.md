@@ -35,3 +35,5 @@ Ethnic Beats is a separate 30-track first listening edition at 169–173 SPM. It
 Icon rendering: native-size lossless PNGs are rendered directly from the flattened vector. General Android/PWA icons and maskable icons have separate purposes and padding. Apple touch icons are provided at 120, 152, 167 and 180 pixels. Distinct asset filenames on this release avoid stale browser resources; an already installed iOS shortcut can still retain its OS-cached icon.
 
 Home Screen release 2026-12-14.9 retains the app beige and off-black ink; the symbol diameter is reduced by 8% within the same tile, including the maskable export. The header vector and its display sizes remain unchanged.
+
+Home Screen release 2026-12-14.10 uses approved full-tile variation 02: off-black ink extends to all edges, with beige track, hole and tonearm details. Native exports are opaque square tiles; each operating system applies its own corner/mask shape. The in-app circular SVG and app beige theme remain unchanged.
