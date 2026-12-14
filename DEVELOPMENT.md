@@ -33,3 +33,5 @@ Concrete Poetry has 30 tracks in 169–173 SPM. `tempoSources` preserves the rev
 Ethnic Beats is a separate 30-track first listening edition at 169–173 SPM. Its brief and tempo-review limits are stored with the collection. Source checks are not a complete listening/arrangement/run test. `artworkPending` renders a plain text placeholder until a separate cover is approved. Concrete Poetry and previous personal Spotify copies remain unchanged.
 
 Icon rendering: native-size lossless PNGs are rendered directly from the flattened vector. General Android/PWA icons and maskable icons have separate purposes and padding. Apple touch icons are provided at 120, 152, 167 and 180 pixels. Distinct asset filenames on this release avoid stale browser resources; an already installed iOS shortcut can still retain its OS-cached icon.
+
+Home Screen release 2026-12-14.9 retains the app beige and off-black ink; the symbol diameter is reduced by 8% within the same tile, including the maskable export. The header vector and its display sizes remain unchanged.
