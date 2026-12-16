@@ -24,15 +24,19 @@ for c in world:
  assert all(t['source'].startswith('https://') and t['durationSeconds']>=120 and artist_index['trackArtists'][t['id']] for t in c['tracks'])
 bosporus=json.loads((repo/'catalog.json').read_text())['collections'][4:]
 assert [(c['id'],c['range'],len(c['tracks'])) for c in bosporus]==[
- ('bosporus-calling-169-173','169–173',21),('bosporus-calling-179-182','179–182',29)]
+ ('bosporus-calling-169-173','169–173',27),('bosporus-calling-179-182','179–182',30)]
 assert not ({t['id'] for t in bosporus[0]['tracks']} & {t['id'] for t in bosporus[1]['tracks']})
 for c in bosporus:
  lo,hi=map(float,c['range'].split('–'))
- assert c['targetTracks']==30 and c['curationStatus']=='building-toward-30' and c['artworkPending']
+ assert c['targetTracks']==30 and c['artworkPending']
+ assert c['curationStatus']==('first-listening-complete' if len(c['tracks'])==30 else 'building-toward-30')
  assert len(c['tracks'])==len({t['id'] for t in c['tracks']})
  assert all(any(lo<=b<=hi for b in [t['bpm'],t['bpm']*2,t['bpm']/2]) for t in c['tracks'])
  assert all(t['durationSeconds']>=120 and t['tempoSources'] and artist_index['trackArtists'][t['id']] for t in c['tracks'])
  assert 'estimates' in c['description'] and 'validation' in c['description']
+discovered=[t for c in bosporus for t in c['tracks'] if t.get('discoverySources')]
+assert len(discovered)==7 and len({t['id'] for t in discovered})==7
+assert all(t['audioRhythmCheck']['recordingDurationDifferenceSeconds']<2 and t['audioRhythmCheck']['windows'] and t['tempoSources'] for t in discovered)
 with sync_playwright() as pw:
  opts={'executable_path':os.environ.get('CHROMIUM_PATH',pw.chromium.executable_path),'args':['--no-sandbox']}
  if url.startswith('https'):opts['proxy']={'server':os.environ['HTTPS_PROXY']}
@@ -50,7 +54,7 @@ with sync_playwright() as pw:
    if count:
     assert p.locator('.record-open').count()==count
     name='Concrete Poetry' if band=='169–173' else 'No Borders' if band=='174–178' else 'Bosporus Calling'
-    p.get_by_role('button',name=name,exact=False).click();assert p.locator('#detailTracks .track-row').count()==(29 if band=='179–182' else 30);assert p.locator('#detailRange').inner_text()==band+' SPM';p.locator('#detailBack').click()
+    p.get_by_role('button',name=name,exact=False).click();assert p.locator('#detailTracks .track-row').count()==30;assert p.locator('#detailRange').inner_text()==band+' SPM';p.locator('#detailBack').click()
    else:assert p.locator('.record-open').count()==0;assert p.locator('.empty').is_visible()
   assert p.evaluate("JSON.parse(localStorage.getItem('rhythm-go-v1')).custom")=='keep'
   assert p.evaluate('catalog.collections[0]')==collection
@@ -70,7 +74,7 @@ with sync_playwright() as pw:
  p=b.new_page(ignore_https_errors=True);created=[];adds={}
  legacy={'version':'old-19-track-selection','url':'https://open.spotify.com/playlist/'+'L'*22}
  other={'version':'old-174-selection','url':'https://open.spotify.com/playlist/'+'O'*22}
- saved={'tempo':'169–173','playlistCopies':{'concrete-poetry':legacy,'concrete-poetry|174–178':other,'concrete-poetry|169–173':legacy},'favorites':{'concrete-poetry':True},'custom':'keep'}
+ saved={'tempo':'169–173','playlistCopies':{'concrete-poetry':legacy,'concrete-poetry|174–178':other,'concrete-poetry|169–173':legacy,'bosporus-calling-169-173|169–173':legacy,'bosporus-calling-179-182|179–182':legacy},'favorites':{'concrete-poetry':True},'custom':'keep'}
  p.add_init_script("localStorage.setItem('rhythm-go-v1',"+json.dumps(json.dumps(saved))+");sessionStorage.setItem('rg-token',JSON.stringify({access:'test-token',expires:Date.now()+60000}))")
  def route(r):
   u=r.request.url;method=r.request.method
@@ -112,5 +116,5 @@ with sync_playwright() as pw:
  assert len({row[0] for row in created})==6
  p.evaluate("sessionStorage.setItem('dig-open-after-login','concrete-poetry');sessionStorage.setItem('dig-range-after-login','174–178');reopenPending()")
  assert p.locator('#detailRange').inner_text()=='169–173 SPM';assert p.locator('#detailTracks .track-row').count()==30
- print('Mocked exact 30-track Spotify transfer/order, reuse, old-copy protection and OAuth resume OK',flush=True)
+ print('Mocked exact ordered Spotify transfers, reuse, stale Bosporus copy replacement, old-copy protection and OAuth resume OK',flush=True)
  b.close()

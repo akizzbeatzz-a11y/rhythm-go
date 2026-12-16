@@ -727,6 +727,26 @@
     "6HgC52zrEuMhWkWdEmqTso": {
       "name": "Turgut Alp Bekoğlu",
       "spotifyId": "6HgC52zrEuMhWkWdEmqTso"
+    },
+    "2XwZWcJJesoUsXZwnSXLSy": {
+      "name": "Eje Eje",
+      "spotifyId": "2XwZWcJJesoUsXZwnSXLSy"
+    },
+    "0sDJfnuudhMaEmFPvALK2e": {
+      "name": "Kutiman",
+      "spotifyId": "0sDJfnuudhMaEmFPvALK2e"
+    },
+    "5Py5TK2D6YiXZeivaPkRhE": {
+      "name": "AySay",
+      "spotifyId": "5Py5TK2D6YiXZeivaPkRhE"
+    },
+    "5YNogRtX8STIHo3YmOTR7r": {
+      "name": "Al-Qasar",
+      "spotifyId": "5YNogRtX8STIHo3YmOTR7r"
+    },
+    "2y1Se69lBJcw9GPYEJKQVj": {
+      "name": "Ouzo Bazooka",
+      "spotifyId": "2y1Se69lBJcw9GPYEJKQVj"
     }
   },
   "trackArtists": {
@@ -2016,6 +2036,52 @@
       {
         "name": "Ayyuka",
         "id": "0wVMkLE2htJSq6K3AYMuig"
+      }
+    ],
+    "1JOCgGleDgvj5QD9kBSjcY": [
+      {
+        "name": "Eje Eje",
+        "id": "2XwZWcJJesoUsXZwnSXLSy"
+      }
+    ],
+    "2Zerz4gsPOnU4zycnSmOkv": [
+      {
+        "name": "Kutiman",
+        "id": "0sDJfnuudhMaEmFPvALK2e"
+      },
+      {
+        "name": "Melike Şahin",
+        "id": "16GyR4WfCnIT2XST4ZLl2B"
+      }
+    ],
+    "02OJNfi8V7A8QF102NV9jx": [
+      {
+        "name": "AySay",
+        "id": "5Py5TK2D6YiXZeivaPkRhE"
+      }
+    ],
+    "6kBVNBADiz5QrsNnzkG5HG": [
+      {
+        "name": "Al-Qasar",
+        "id": "5YNogRtX8STIHo3YmOTR7r"
+      }
+    ],
+    "3UHRLB5rgkJBIYDzu9Hm8G": [
+      {
+        "name": "Ouzo Bazooka",
+        "id": "2y1Se69lBJcw9GPYEJKQVj"
+      }
+    ],
+    "4TMHcqvohNiifD2orreFWH": [
+      {
+        "name": "Kutiman",
+        "id": "0sDJfnuudhMaEmFPvALK2e"
+      }
+    ],
+    "6SV9zwWbAjveEnxkgd8vhB": [
+      {
+        "name": "Al-Qasar",
+        "id": "5YNogRtX8STIHo3YmOTR7r"
       }
     ]
   }
