@@ -12,7 +12,7 @@ tracks=collection['tracks'];assert len(tracks)==len({t['id'] for t in tracks})==
 assert all(any(169<=v<=173 for v in [t['bpm'],t['bpm']*2,t['bpm']/2]) for t in tracks)
 assert all(t['durationSeconds']>=120 and t['tempoSources'] and t['review']=='source-checked' for t in tracks)
 assert json.loads((repo/'catalog.draft.json').read_text())==json.loads((repo/'catalog.json').read_text())
-world=json.loads((repo/'catalog.json').read_text())['collections'][2:]
+world=json.loads((repo/'catalog.json').read_text())['collections'][2:4]
 assert [c['id'] for c in world]==['no-borders-169-173','no-borders-174-178']
 assert not ({t['id'] for t in world[0]['tracks']} & {t['id'] for t in world[1]['tracks']})
 artist_index=json.loads((repo/'artists.json').read_text())
@@ -22,6 +22,17 @@ for c in world:
  assert len(c['tracks'])==len({t['id'] for t in c['tracks']})==30
  assert all(any(lo<=v<=hi for v in [t['bpm'],t['bpm']*2,t['bpm']/2]) for t in c['tracks'])
  assert all(t['source'].startswith('https://') and t['durationSeconds']>=120 and artist_index['trackArtists'][t['id']] for t in c['tracks'])
+bosporus=json.loads((repo/'catalog.json').read_text())['collections'][4:]
+assert [(c['id'],c['range'],len(c['tracks'])) for c in bosporus]==[
+ ('bosporus-calling-169-173','169–173',21),('bosporus-calling-179-182','179–182',29)]
+assert not ({t['id'] for t in bosporus[0]['tracks']} & {t['id'] for t in bosporus[1]['tracks']})
+for c in bosporus:
+ lo,hi=map(float,c['range'].split('–'))
+ assert c['targetTracks']==30 and c['curationStatus']=='building-toward-30' and c['artworkPending']
+ assert len(c['tracks'])==len({t['id'] for t in c['tracks']})
+ assert all(any(lo<=b<=hi for b in [t['bpm'],t['bpm']*2,t['bpm']/2]) for t in c['tracks'])
+ assert all(t['durationSeconds']>=120 and t['tempoSources'] and artist_index['trackArtists'][t['id']] for t in c['tracks'])
+ assert 'estimates' in c['description'] and 'validation' in c['description']
 with sync_playwright() as pw:
  opts={'executable_path':os.environ.get('CHROMIUM_PATH',pw.chromium.executable_path),'args':['--no-sandbox']}
  if url.startswith('https'):opts['proxy']={'server':os.environ['HTTPS_PROXY']}
@@ -33,13 +44,13 @@ with sync_playwright() as pw:
   p.goto(url);p.get_by_role('button',name='Concrete Poetry',exact=False).wait_for()
   assert p.locator('#tempos button').all_inner_texts()==['165–168','169–173','174–178','179–182']
   assert p.locator('#cad').inner_text()=='169–173 SPM'
-  for band,count,half in [('165–168',0,'82.5–84'),('169–173',3,'84.5–86.5'),('174–178',1,'87–89'),('179–182',0,'89.5–91')]:
+  for band,count,half in [('165–168',0,'82.5–84'),('169–173',4,'84.5–86.5'),('174–178',1,'87–89'),('179–182',1,'89.5–91')]:
    p.get_by_role('button',name=band,exact=True).click();assert p.locator('#half').inner_text().startswith(half)
    assert p.evaluate('document.documentElement.scrollWidth<=innerWidth')
    if count:
     assert p.locator('.record-open').count()==count
-    name='Concrete Poetry' if band=='169–173' else 'No Borders'
-    p.get_by_role('button',name=name,exact=False).click();assert p.locator('#detailTracks .track-row').count()==30;assert p.locator('#detailRange').inner_text()==band+' SPM';p.locator('#detailBack').click()
+    name='Concrete Poetry' if band=='169–173' else 'No Borders' if band=='174–178' else 'Bosporus Calling'
+    p.get_by_role('button',name=name,exact=False).click();assert p.locator('#detailTracks .track-row').count()==(29 if band=='179–182' else 30);assert p.locator('#detailRange').inner_text()==band+' SPM';p.locator('#detailBack').click()
    else:assert p.locator('.record-open').count()==0;assert p.locator('.empty').is_visible()
   assert p.evaluate("JSON.parse(localStorage.getItem('rhythm-go-v1')).custom")=='keep'
   assert p.evaluate('catalog.collections[0]')==collection
@@ -50,10 +61,10 @@ with sync_playwright() as pw:
   assert p.locator('#detailTracks .track-row').count()==30 and p.locator('#detailRange').inner_text()=='169–173 SPM'
   assert p.locator('#detailArt').inner_text()=='Cover to follow'
   assert p.evaluate("(()=>{let d=document.querySelector('#playlistDetail');return d.scrollWidth<=d.clientWidth})()")
-  for c in world:
+  for c in world+bosporus:
    p.goto(url+'?playlist='+c['id']+'&cadence=165–168');p.locator('#detailTitle').wait_for()
    assert p.locator('#detailRange').inner_text()==c['range']+' SPM'
-   assert p.locator('#detailTracks .track-row').count()==30 and p.locator('#detailArt').inner_text()=='Cover to follow'
+   assert p.locator('#detailTracks .track-row').count()==len(c['tracks']) and p.locator('#detailArt').inner_text()=='Cover to follow'
    assert p.evaluate("(()=>{let d=document.querySelector('#playlistDetail');return d.scrollWidth<=d.clientWidth})()")
   p.close();print(w,'fixed range, legacy selection, deep link and storage OK',flush=True)
  p=b.new_page(ignore_https_errors=True);created=[];adds={}
@@ -90,15 +101,15 @@ with sync_playwright() as pw:
  assert adds[created[1][0]]==['spotify:track:'+t['id'] for t in ethnic['tracks']]
  stored=json.loads(p.evaluate("localStorage.getItem('rhythm-go-v1')"));assert stored['playlistCopies']['concrete-poetry|169–173']['url']==a
  assert stored['playlistCopies']['ethnic-beats|169–173']['url']==other_copy
- for i,c in enumerate(world,2):
+ for i,c in enumerate(world+bosporus,2):
   copied=p.evaluate("async i=>await make(catalog.collections[i],document.createElement('button'),document.createElement('p'))",i)
-  assert len(created)==i+1 and created[i][1]['name']=='dig&run. / No Borders · '+c['range']
+  assert len(created)==i+1 and created[i][1]['name']=='dig&run. / '+c['name']+' · '+c['range']
   assert adds[created[i][0]]==['spotify:track:'+t['id'] for t in c['tracks']]
   assert p.evaluate("async i=>await make(catalog.collections[i],document.createElement('button'),document.createElement('p'))",i)==copied
   assert len(created)==i+1
   stored=json.loads(p.evaluate("localStorage.getItem('rhythm-go-v1')"))
   assert stored['playlistCopies'][c['id']+'|'+c['range']]['url']==copied
- assert len({row[0] for row in created})==4
+ assert len({row[0] for row in created})==6
  p.evaluate("sessionStorage.setItem('dig-open-after-login','concrete-poetry');sessionStorage.setItem('dig-range-after-login','174–178');reopenPending()")
  assert p.locator('#detailRange').inner_text()=='169–173 SPM';assert p.locator('#detailTracks .track-row').count()==30
  print('Mocked exact 30-track Spotify transfer/order, reuse, old-copy protection and OAuth resume OK',flush=True)

@@ -2349,6 +2349,785 @@
           }
         }
       ]
+    },
+    {
+      "id": "bosporus-calling-169-173",
+      "name": "Bosporus Calling",
+      "shelf": "Side Routes",
+      "range": "169–173",
+      "description": "Anatolian voices, electric saz, bright guitars and psychedelic funk, with organic dub and Istanbul grooves. First listening edition: tempos are estimates; full-song listening and running validation remain pending.",
+      "artworkPending": true,
+      "edition": "first-listening",
+      "curationStatus": "building-toward-30",
+      "targetTracks": 30,
+      "tempoReview": "Exact Spotify identities and durations checked. Reported tempos checked; selected additional recordings computationally screened across public full-length artist streams. Estimates are not Spotify audio-feature verification or human listening/running validation. Ambiguous preview-only matches were withheld.",
+      "curationBrief": {
+        "sound": "Clean, groovy, funky modern Turkish psychedelia and related Anatolian funk, dub, psychedelic rock and Istanbul jazz grooves. Memorable voices and instruments; musical development rather than generic loop tracks.",
+        "referenceArtists": [
+          "Altın Gün",
+          "Derya Yıldırım & Grup Şimşek"
+        ],
+        "artwork": "Pending individual review; human presence required and no lettering."
+      },
+      "tracks": [
+        {
+          "title": "Esmerim Güzelim",
+          "artist": "Altin Gün",
+          "bpm": 86,
+          "id": "0IqAlM1u6YQmjTGT2H9yi4",
+          "source": "https://songbpm.com/@altin-gun/esmerim-guzelim",
+          "tempoSources": [
+            "https://songbpm.com/@altin-gun/esmerim-guzelim"
+          ],
+          "durationSeconds": 152,
+          "durationSource": "https://open.spotify.com/track/0IqAlM1u6YQmjTGT2H9yi4",
+          "review": "source-checked"
+        },
+        {
+          "title": "Hop Bico",
+          "artist": "Derya Yıldırım & Grup Şimşek",
+          "bpm": 169,
+          "id": "0qypjMGickS0Jsyxe9Ip4T",
+          "source": "https://songbpm.com/@derya-yildirim-grup-simsek/hop-bico-l0kmr",
+          "tempoSources": [
+            "https://songbpm.com/@derya-yildirim-grup-simsek/hop-bico-l0kmr"
+          ],
+          "durationSeconds": 168,
+          "durationSource": "https://open.spotify.com/track/0qypjMGickS0Jsyxe9Ip4T",
+          "review": "source-checked"
+        },
+        {
+          "title": "Komalı",
+          "artist": "Ayyuka",
+          "bpm": 85,
+          "id": "4blBjI3CXg2khTZi99Asp4",
+          "source": "https://ayyuka.bandcamp.com/track/komal",
+          "tempoSources": [
+            "https://ayyuka.bandcamp.com/track/komal"
+          ],
+          "durationSeconds": 260,
+          "durationSource": "https://open.spotify.com/track/4blBjI3CXg2khTZi99Asp4",
+          "review": "audio-screened-estimate",
+          "audioRhythmCheck": {
+            "scope": "Computational periodicity screen across 30-second sections of the public artist-authorized stream; not human listening or a running validation.",
+            "source": "https://ayyuka.bandcamp.com/track/komal",
+            "analyzedSeconds": 259.92,
+            "windowCount": 8,
+            "periodicityPeaksBpm": [
+              85.2,
+              84.9,
+              169.77,
+              84.91,
+              169.7,
+              84.78,
+              84.9,
+              85.16
+            ],
+            "recordingMatch": "title and duration compatible"
+          }
+        },
+        {
+          "title": "Aynı Bokun Mavisi",
+          "artist": "Lalalar",
+          "bpm": 170,
+          "id": "0YgWa07NJvzxbvEFaqphCe",
+          "source": "https://songbpm.com/@lalalar/ayni-bokun-mavisi-SOCCXEG6mF",
+          "tempoSources": [
+            "https://songbpm.com/@lalalar/ayni-bokun-mavisi-SOCCXEG6mF"
+          ],
+          "durationSeconds": 265,
+          "durationSource": "https://open.spotify.com/track/0YgWa07NJvzxbvEFaqphCe",
+          "review": "source-checked"
+        },
+        {
+          "title": "Istanbul Lockdown",
+          "artist": "islandman",
+          "bpm": 85,
+          "id": "4XB2UcddsRYiQedupgacNP",
+          "source": "https://songbpm.com/@islandman/istanbul-lockdown-05YuUh_Zjp",
+          "tempoSources": [
+            "https://songbpm.com/@islandman/istanbul-lockdown-05YuUh_Zjp"
+          ],
+          "durationSeconds": 264,
+          "durationSource": "https://open.spotify.com/track/4XB2UcddsRYiQedupgacNP",
+          "review": "source-checked"
+        },
+        {
+          "title": "Elegy for Love",
+          "artist": "Kit Sebastian",
+          "bpm": 170,
+          "id": "6fyAYtlwjVS3Je7O3yohDA",
+          "source": "https://songbpm.com/@kit-sebastian/elegy-for-love-6c4hSBYWvN",
+          "tempoSources": [
+            "https://songbpm.com/@kit-sebastian/elegy-for-love-6c4hSBYWvN"
+          ],
+          "durationSeconds": 218,
+          "durationSource": "https://open.spotify.com/track/6fyAYtlwjVS3Je7O3yohDA",
+          "review": "source-checked"
+        },
+        {
+          "title": "Badi Sabah Olmadan",
+          "artist": "Altin Gün",
+          "bpm": 172.1,
+          "id": "0clHX7YnFCB2prSGUKIXOs",
+          "source": "https://songbpm.com/@altin-gun/badi-sabah-olmadan-CGnWpJUFK-",
+          "tempoSources": [
+            "https://songbpm.com/@altin-gun/badi-sabah-olmadan-CGnWpJUFK-"
+          ],
+          "durationSeconds": 283,
+          "durationSource": "https://open.spotify.com/track/0clHX7YnFCB2prSGUKIXOs",
+          "review": "source-checked"
+        },
+        {
+          "title": "Ala Geyik",
+          "artist": "islandman",
+          "bpm": 170,
+          "id": "3g53KBsgAxPefitoHQv3OG",
+          "source": "https://songbpm.com/@islandman/ala-geyik-ouufu",
+          "tempoSources": [
+            "https://songbpm.com/@islandman/ala-geyik-ouufu"
+          ],
+          "durationSeconds": 337,
+          "durationSource": "https://open.spotify.com/track/3g53KBsgAxPefitoHQv3OG",
+          "review": "source-checked"
+        },
+        {
+          "title": "Yapamam",
+          "artist": "Palmiyeler",
+          "bpm": 85,
+          "id": "39bSb5uL7q17IqxSV3ZGQ5",
+          "source": "https://songbpm.com/@palmiyeler/yapamam",
+          "tempoSources": [
+            "https://songbpm.com/@palmiyeler/yapamam"
+          ],
+          "durationSeconds": 141,
+          "durationSource": "https://open.spotify.com/track/39bSb5uL7q17IqxSV3ZGQ5",
+          "review": "source-checked"
+        },
+        {
+          "title": "Galata",
+          "artist": "Ilhan Ersahin, Alp Ersönmez, İzzet Kızıl, Turgut Alp Bekoğlu",
+          "bpm": 172,
+          "id": "41uhUXxJs50VUQJFYAMxQ9",
+          "source": "https://ilhanersahin.bandcamp.com/track/galata",
+          "tempoSources": [
+            "https://ilhanersahin.bandcamp.com/track/galata"
+          ],
+          "durationSeconds": 279,
+          "durationSource": "https://open.spotify.com/track/41uhUXxJs50VUQJFYAMxQ9",
+          "review": "audio-screened-estimate",
+          "audioRhythmCheck": {
+            "scope": "Computational periodicity screen across 30-second sections of the public artist-authorized stream; not human listening or a running validation.",
+            "source": "https://ilhanersahin.bandcamp.com/track/galata",
+            "analyzedSeconds": 278.99,
+            "windowCount": 8,
+            "periodicityPeaksBpm": [
+              171.98,
+              86.02,
+              114.01,
+              86.12,
+              172.0,
+              86.04,
+              172.47,
+              170.01
+            ],
+            "recordingMatch": "title and duration compatible"
+          }
+        },
+        {
+          "title": "Gurbet",
+          "artist": "Derya Yıldırım & Grup Şimşek",
+          "bpm": 86,
+          "id": "51S7Q1z3UFKyS9hEmvJIAU",
+          "source": "https://songbpm.com/@derya-yildirim-grup-simsek/gurbet",
+          "tempoSources": [
+            "https://songbpm.com/@derya-yildirim-grup-simsek/gurbet"
+          ],
+          "durationSeconds": 247,
+          "durationSource": "https://open.spotify.com/track/51S7Q1z3UFKyS9hEmvJIAU",
+          "review": "source-checked"
+        },
+        {
+          "title": "Kum",
+          "artist": "islandman",
+          "bpm": 170,
+          "id": "2yAkWxOQwAqhC15vBK6ylR",
+          "source": "https://songbpm.com/@islandman/kum-MHgLpIdIig",
+          "tempoSources": [
+            "https://songbpm.com/@islandman/kum-MHgLpIdIig"
+          ],
+          "durationSeconds": 385,
+          "durationSource": "https://open.spotify.com/track/2yAkWxOQwAqhC15vBK6ylR",
+          "review": "source-checked"
+        },
+        {
+          "title": "Mega Hafıza 2",
+          "artist": "Elektro Hafiz, Grup Ses",
+          "bpm": 85,
+          "id": "79tcJl3Ev6l5OGOd9Fpcot",
+          "source": "https://songbpm.com/@elektro-hafiz/mega-hafiza-2",
+          "tempoSources": [
+            "https://songbpm.com/@elektro-hafiz/mega-hafiza-2"
+          ],
+          "durationSeconds": 181,
+          "durationSource": "https://open.spotify.com/track/79tcJl3Ev6l5OGOd9Fpcot",
+          "review": "source-checked"
+        },
+        {
+          "title": "Şerefe",
+          "artist": "Gaye Su Akyol",
+          "bpm": 86,
+          "id": "1o1gqd9NoDMv9KtEpc2D2Y",
+          "source": "https://songbpm.com/@gaye-su-akyol/serefe-Xu7peqSKTX",
+          "tempoSources": [
+            "https://songbpm.com/@gaye-su-akyol/serefe-Xu7peqSKTX"
+          ],
+          "durationSeconds": 314,
+          "durationSource": "https://open.spotify.com/track/1o1gqd9NoDMv9KtEpc2D2Y",
+          "review": "source-checked"
+        },
+        {
+          "title": "Karşılama",
+          "artist": "Ayyuka",
+          "bpm": 171,
+          "id": "6YWr273BQc6unA1rj7P0p8",
+          "source": "https://ayyuka.bandcamp.com/track/kar-lama",
+          "tempoSources": [
+            "https://ayyuka.bandcamp.com/track/kar-lama"
+          ],
+          "durationSeconds": 235,
+          "durationSource": "https://open.spotify.com/track/6YWr273BQc6unA1rj7P0p8",
+          "review": "audio-screened-estimate",
+          "audioRhythmCheck": {
+            "scope": "Computational periodicity screen across 30-second sections of the public artist-authorized stream; not human listening or a running validation.",
+            "source": "https://ayyuka.bandcamp.com/track/kar-lama",
+            "analyzedSeconds": 234.53,
+            "windowCount": 7,
+            "periodicityPeaksBpm": [
+              170.98,
+              171.03,
+              171.25,
+              170.62,
+              170.67,
+              171.36,
+              85.54
+            ],
+            "recordingMatch": "title and duration compatible"
+          }
+        },
+        {
+          "title": "Self Hypnosis",
+          "artist": "islandman",
+          "bpm": 170,
+          "id": "6opwC6PK5zmG5Wqu30EsL7",
+          "source": "https://songbpm.com/@islandman/self-hypnosis-_rgGqLEAuR",
+          "tempoSources": [
+            "https://songbpm.com/@islandman/self-hypnosis-_rgGqLEAuR"
+          ],
+          "durationSeconds": 348,
+          "durationSource": "https://open.spotify.com/track/6opwC6PK5zmG5Wqu30EsL7",
+          "review": "source-checked"
+        },
+        {
+          "title": "Platonik",
+          "artist": "MERVE",
+          "bpm": 172.1,
+          "id": "0HVIFqM9i0095qFAYueFkT",
+          "source": "https://radiostars.fr/morceau/merve-platonik-23910",
+          "tempoSources": [
+            "https://radiostars.fr/morceau/merve-platonik-23910"
+          ],
+          "durationSeconds": 201,
+          "durationSource": "https://open.spotify.com/track/0HVIFqM9i0095qFAYueFkT",
+          "review": "source-checked"
+        },
+        {
+          "title": "Agit - Maugli Remix",
+          "artist": "islandman, MAUGLI",
+          "bpm": 170,
+          "id": "3byXwaZEKIkYZNiYYjW2jv",
+          "source": "https://songbpm.com/@islandman/agit-maugli-remix",
+          "tempoSources": [
+            "https://songbpm.com/@islandman/agit-maugli-remix"
+          ],
+          "durationSeconds": 508,
+          "durationSource": "https://open.spotify.com/track/3byXwaZEKIkYZNiYYjW2jv",
+          "review": "source-checked"
+        },
+        {
+          "title": "Kurt Kapma",
+          "artist": "Baba Zula",
+          "bpm": 170,
+          "id": "7ES3WVYHl4umo9MiWFAPUY",
+          "source": "https://songbpm.com/@baba-zula/kurt-kapma-Uqo2HtqQXO",
+          "tempoSources": [
+            "https://songbpm.com/@baba-zula/kurt-kapma-Uqo2HtqQXO"
+          ],
+          "durationSeconds": 193,
+          "durationSource": "https://open.spotify.com/track/7ES3WVYHl4umo9MiWFAPUY",
+          "review": "source-checked"
+        },
+        {
+          "title": "Zebra",
+          "artist": "islandman",
+          "bpm": 170,
+          "id": "1FDxabar5dSw3d46h40BKK",
+          "source": "https://songbpm.com/@islandman/zebra",
+          "tempoSources": [
+            "https://songbpm.com/@islandman/zebra"
+          ],
+          "durationSeconds": 406,
+          "durationSource": "https://open.spotify.com/track/1FDxabar5dSw3d46h40BKK",
+          "review": "source-checked"
+        },
+        {
+          "title": "Ah Be Baba",
+          "artist": "Ayyuka",
+          "bpm": 86,
+          "id": "6bP8JfcTFcWCX5W5NyxF81",
+          "source": "https://ayyuka.bandcamp.com/track/ah-be-baba",
+          "tempoSources": [
+            "https://ayyuka.bandcamp.com/track/ah-be-baba"
+          ],
+          "durationSeconds": 257,
+          "durationSource": "https://open.spotify.com/track/6bP8JfcTFcWCX5W5NyxF81",
+          "review": "audio-screened-estimate",
+          "audioRhythmCheck": {
+            "scope": "Computational periodicity screen across 30-second sections of the public artist-authorized stream; not human listening or a running validation.",
+            "source": "https://ayyuka.bandcamp.com/track/ah-be-baba",
+            "analyzedSeconds": 256.55,
+            "windowCount": 8,
+            "periodicityPeaksBpm": [
+              86.15,
+              172.39,
+              86.25,
+              85.71,
+              86.09,
+              172.03,
+              172.54,
+              86.05
+            ],
+            "recordingMatch": "title and duration compatible"
+          }
+        }
+      ]
+    },
+    {
+      "id": "bosporus-calling-179-182",
+      "name": "Bosporus Calling",
+      "shelf": "Side Routes",
+      "range": "179–182",
+      "description": "Anatolian voices, electric saz, bright guitars and psychedelic funk, with organic dub and Istanbul grooves. First listening edition: tempos are estimates; full-song listening and running validation remain pending.",
+      "artworkPending": true,
+      "edition": "first-listening",
+      "curationStatus": "building-toward-30",
+      "targetTracks": 30,
+      "tempoReview": "Exact Spotify identities and durations checked. Reported tempos checked; selected additional recordings computationally screened across public full-length artist streams. Estimates are not Spotify audio-feature verification or human listening/running validation. Ambiguous preview-only matches were withheld.",
+      "curationBrief": {
+        "sound": "Clean, groovy, funky modern Turkish psychedelia and related Anatolian funk, dub, psychedelic rock and Istanbul jazz grooves. Memorable voices and instruments; musical development rather than generic loop tracks.",
+        "referenceArtists": [
+          "Altın Gün",
+          "Derya Yıldırım & Grup Şimşek"
+        ],
+        "artwork": "Pending individual review; human presence required and no lettering."
+      },
+      "tracks": [
+        {
+          "title": "Güzelliğin On Para Etmez",
+          "artist": "Altin Gün",
+          "bpm": 180,
+          "id": "2ep9FW2KBErhsl6HXAlgzr",
+          "source": "https://songbpm.com/@altin-gun/guzelligin-on-para-etmez-aR_EmhA-XN",
+          "tempoSources": [
+            "https://songbpm.com/@altin-gun/guzelligin-on-para-etmez-aR_EmhA-XN"
+          ],
+          "durationSeconds": 227,
+          "durationSource": "https://open.spotify.com/track/2ep9FW2KBErhsl6HXAlgzr",
+          "review": "source-checked"
+        },
+        {
+          "title": "Gel Yanıma Gel",
+          "artist": "Gaye Su Akyol",
+          "bpm": 180,
+          "id": "7g1xu68gpomV2QXweKdSVj",
+          "source": "https://songbpm.com/@gaye-su-akyol/gel-yanima-gel-S5ruKcBLLU",
+          "tempoSources": [
+            "https://songbpm.com/@gaye-su-akyol/gel-yanima-gel-S5ruKcBLLU"
+          ],
+          "durationSeconds": 151,
+          "durationSource": "https://open.spotify.com/track/7g1xu68gpomV2QXweKdSVj",
+          "review": "source-checked"
+        },
+        {
+          "title": "Anason Radyo",
+          "artist": "Ayyuka",
+          "bpm": 90,
+          "id": "46N0H9VCCVDT3UmGDrc221",
+          "source": "https://ayyuka.bandcamp.com/track/anason-radyo",
+          "tempoSources": [
+            "https://ayyuka.bandcamp.com/track/anason-radyo"
+          ],
+          "durationSeconds": 257,
+          "durationSource": "https://open.spotify.com/track/46N0H9VCCVDT3UmGDrc221",
+          "review": "audio-screened-estimate",
+          "audioRhythmCheck": {
+            "scope": "Computational periodicity screen across 30-second sections of the public artist-authorized stream; not human listening or a running validation.",
+            "source": "https://ayyuka.bandcamp.com/track/anason-radyo",
+            "analyzedSeconds": 256.68,
+            "windowCount": 8,
+            "periodicityPeaksBpm": [
+              89.86,
+              90.0,
+              89.86,
+              90.02,
+              89.94,
+              90.07,
+              89.97,
+              89.95
+            ],
+            "recordingMatch": "title and duration compatible"
+          }
+        },
+        {
+          "title": "Yanimda Kal",
+          "artist": "Kit Sebastian",
+          "bpm": 90,
+          "id": "3GvQJFfJi8Pfcvb9Zs0XBv",
+          "source": "https://songbpm.com/@kit-sebastian/yanimda-kal",
+          "tempoSources": [
+            "https://songbpm.com/@kit-sebastian/yanimda-kal"
+          ],
+          "durationSeconds": 283,
+          "durationSource": "https://open.spotify.com/track/3GvQJFfJi8Pfcvb9Zs0XBv",
+          "review": "source-checked"
+        },
+        {
+          "title": "Hayat Bu Malum",
+          "artist": "Elektro Hafiz",
+          "bpm": 90,
+          "id": "3BZL9YosAb0zdA0DNm373z",
+          "source": "https://songbpm.com/@elektro-hafiz/hayat-bu-malum-mQ0jKw6aiE",
+          "tempoSources": [
+            "https://songbpm.com/@elektro-hafiz/hayat-bu-malum-mQ0jKw6aiE"
+          ],
+          "durationSeconds": 178,
+          "durationSource": "https://open.spotify.com/track/3BZL9YosAb0zdA0DNm373z",
+          "review": "source-checked"
+        },
+        {
+          "title": "Hold Your Breath",
+          "artist": "islandman",
+          "bpm": 90,
+          "id": "3SJc0O9JF3uiO2zHbXyEq6",
+          "source": "https://songbpm.com/@islandman/hold-your-breath-oqIR1mGwNd",
+          "tempoSources": [
+            "https://songbpm.com/@islandman/hold-your-breath-oqIR1mGwNd"
+          ],
+          "durationSeconds": 186,
+          "durationSource": "https://open.spotify.com/track/3SJc0O9JF3uiO2zHbXyEq6",
+          "review": "source-checked"
+        },
+        {
+          "title": "Yarın Yokmuş Gibi",
+          "artist": "Lalalar",
+          "bpm": 91,
+          "id": "09DIEWH9Kmfgx8O6dbNNVB",
+          "source": "https://songbpm.com/@lalalar/yarin-yokmus-gibi-yAmlV37dqV",
+          "tempoSources": [
+            "https://songbpm.com/@lalalar/yarin-yokmus-gibi-yAmlV37dqV"
+          ],
+          "durationSeconds": 225,
+          "durationSource": "https://open.spotify.com/track/09DIEWH9Kmfgx8O6dbNNVB",
+          "review": "source-checked"
+        },
+        {
+          "title": "Kalehan",
+          "artist": "Palmiyeler",
+          "bpm": 180,
+          "id": "69Agsu2DKKvAbE2Map6nDo",
+          "source": "https://songbpm.com/@palmiyeler/kalehan-e5yYLlg_8r",
+          "tempoSources": [
+            "https://songbpm.com/@palmiyeler/kalehan-e5yYLlg_8r"
+          ],
+          "durationSeconds": 269,
+          "durationSource": "https://open.spotify.com/track/69Agsu2DKKvAbE2Map6nDo",
+          "review": "source-checked"
+        },
+        {
+          "title": "Hasat",
+          "artist": "Hey! Douglas",
+          "bpm": 91,
+          "id": "2AozWD8d95Q39J740Ba070",
+          "source": "https://songbpm.com/@hey-douglas/hasat-ihwoQh5u9c",
+          "tempoSources": [
+            "https://songbpm.com/@hey-douglas/hasat-ihwoQh5u9c"
+          ],
+          "durationSeconds": 195,
+          "durationSource": "https://open.spotify.com/track/2AozWD8d95Q39J740Ba070",
+          "review": "source-checked"
+        },
+        {
+          "title": "Kara Toprak",
+          "artist": "Altin Gün",
+          "bpm": 90,
+          "id": "5ghWGfFeloyl7M0Xw9px2v",
+          "source": "https://songbpm.com/@altin-gun/kara-toprak",
+          "tempoSources": [
+            "https://songbpm.com/@altin-gun/kara-toprak"
+          ],
+          "durationSeconds": 252,
+          "durationSource": "https://open.spotify.com/track/5ghWGfFeloyl7M0Xw9px2v",
+          "review": "source-checked"
+        },
+        {
+          "title": "Lamani",
+          "artist": "islandman",
+          "bpm": 91,
+          "id": "67MkVCLl70rYn9qb688myt",
+          "source": "https://songbpm.com/@islandman/lamani",
+          "tempoSources": [
+            "https://songbpm.com/@islandman/lamani"
+          ],
+          "durationSeconds": 233,
+          "durationSource": "https://open.spotify.com/track/67MkVCLl70rYn9qb688myt",
+          "review": "source-checked"
+        },
+        {
+          "title": "Abdülcanbaz",
+          "artist": "Baba Zula",
+          "bpm": 90,
+          "id": "6OQOspoWEQqsM3QAexUqlZ",
+          "source": "https://songbpm.com/@baba-zula/abdulcanbaz",
+          "tempoSources": [
+            "https://songbpm.com/@baba-zula/abdulcanbaz"
+          ],
+          "durationSeconds": 317,
+          "durationSource": "https://open.spotify.com/track/6OQOspoWEQqsM3QAexUqlZ",
+          "review": "source-checked"
+        },
+        {
+          "title": "Su Sızıyor - Remix",
+          "artist": "Altin Gün, Chris Bruining, Jasper Verhulst",
+          "bpm": 180,
+          "id": "18LjwlSTTflAlL9GAy7KbO",
+          "source": "https://songbpm.com/@altin-gun/su-siziyor-remix-as1jm",
+          "tempoSources": [
+            "https://songbpm.com/@altin-gun/su-siziyor-remix-as1jm"
+          ],
+          "durationSeconds": 251,
+          "durationSource": "https://open.spotify.com/track/18LjwlSTTflAlL9GAy7KbO",
+          "review": "source-checked"
+        },
+        {
+          "title": "San Anemos",
+          "artist": "Elektro Hafiz, Eleni Vratti",
+          "bpm": 180,
+          "id": "4FA5p9nCWjsbId1hijjR55",
+          "source": "https://songbpm.com/@elektro-hafiz/san-anemos-zh90h",
+          "tempoSources": [
+            "https://songbpm.com/@elektro-hafiz/san-anemos-zh90h"
+          ],
+          "durationSeconds": 269,
+          "durationSource": "https://open.spotify.com/track/4FA5p9nCWjsbId1hijjR55",
+          "review": "source-checked"
+        },
+        {
+          "title": "Kara Toprak",
+          "artist": "islandman, Jacob Gurevitsch",
+          "bpm": 90,
+          "id": "1IC64TUrnd71fEWEe3ELNR",
+          "source": "https://songbpm.com/@islandman/kara-toprak",
+          "tempoSources": [
+            "https://songbpm.com/@islandman/kara-toprak"
+          ],
+          "durationSeconds": 311,
+          "durationSource": "https://open.spotify.com/track/1IC64TUrnd71fEWEe3ELNR",
+          "review": "source-checked"
+        },
+        {
+          "title": "Lokomotif",
+          "artist": "Hey! Douglas",
+          "bpm": 180,
+          "id": "2IG6lmqJEPBR6QFDRLViDJ",
+          "source": "https://songbpm.com/@hey-douglas/lokomotif",
+          "tempoSources": [
+            "https://songbpm.com/@hey-douglas/lokomotif"
+          ],
+          "durationSeconds": 347,
+          "durationSource": "https://open.spotify.com/track/2IG6lmqJEPBR6QFDRLViDJ",
+          "review": "source-checked"
+        },
+        {
+          "title": "Laziko",
+          "artist": "Gaye Su Akyol",
+          "bpm": 91,
+          "id": "0djg0A4KHxEVhfBPwtpfUQ",
+          "source": "https://songbpm.com/@gaye-su-akyol/laziko",
+          "tempoSources": [
+            "https://songbpm.com/@gaye-su-akyol/laziko"
+          ],
+          "durationSeconds": 245,
+          "durationSource": "https://open.spotify.com/track/0djg0A4KHxEVhfBPwtpfUQ",
+          "review": "source-checked"
+        },
+        {
+          "title": "Rest In Space",
+          "artist": "islandman",
+          "bpm": 90,
+          "id": "1VQnRQwgoO2HldXOAsIf2v",
+          "source": "https://songbpm.com/@islandman/rest-in-space",
+          "tempoSources": [
+            "https://songbpm.com/@islandman/rest-in-space"
+          ],
+          "durationSeconds": 306,
+          "durationSource": "https://open.spotify.com/track/1VQnRQwgoO2HldXOAsIf2v",
+          "review": "source-checked"
+        },
+        {
+          "title": "FIDAYDA - Radio Edit",
+          "artist": "islandman, Muhlis Berberoğlu, Okay Temiz",
+          "bpm": 180,
+          "id": "3oxAthlt0WXH42Z75DoKP1",
+          "source": "https://songbpm.com/@islandman/fidayda---radio-edit-6OlqiihWbF",
+          "tempoSources": [
+            "https://songbpm.com/@islandman/fidayda---radio-edit-6OlqiihWbF"
+          ],
+          "durationSeconds": 307,
+          "durationSource": "https://open.spotify.com/track/3oxAthlt0WXH42Z75DoKP1",
+          "review": "source-checked"
+        },
+        {
+          "title": "Pençe",
+          "artist": "Melike Şahin",
+          "bpm": 90,
+          "id": "1ol3ppkqUsSfMTJ9gv3bWP",
+          "source": "https://songbpm.com/@melike-sahin/pence-LGxXiz-FG6",
+          "tempoSources": [
+            "https://songbpm.com/@melike-sahin/pence-LGxXiz-FG6"
+          ],
+          "durationSeconds": 229,
+          "durationSource": "https://open.spotify.com/track/1ol3ppkqUsSfMTJ9gv3bWP",
+          "review": "source-checked"
+        },
+        {
+          "title": "Khepre",
+          "artist": "islandman",
+          "bpm": 90,
+          "id": "7GxHXx5KLlKomNVJjxMCxa",
+          "source": "https://songbpm.com/@islandman/khepre",
+          "tempoSources": [
+            "https://songbpm.com/@islandman/khepre"
+          ],
+          "durationSeconds": 392,
+          "durationSource": "https://open.spotify.com/track/7GxHXx5KLlKomNVJjxMCxa",
+          "review": "source-checked"
+        },
+        {
+          "title": "Direnis Destani",
+          "artist": "Baba Zula",
+          "bpm": 180,
+          "id": "0oh0gKLJt29FMEGJ52yJfV",
+          "source": "https://songbpm.com/@baba-zula/direnis-destani-dnnl5",
+          "tempoSources": [
+            "https://songbpm.com/@baba-zula/direnis-destani-dnnl5"
+          ],
+          "durationSeconds": 361,
+          "durationSource": "https://open.spotify.com/track/0oh0gKLJt29FMEGJ52yJfV",
+          "review": "source-checked"
+        },
+        {
+          "title": "Marakesh",
+          "artist": "islandman",
+          "bpm": 90,
+          "id": "5VYKhRCS63fNY590BWzlUk",
+          "source": "https://songbpm.com/@islandman/marakesh",
+          "tempoSources": [
+            "https://songbpm.com/@islandman/marakesh"
+          ],
+          "durationSeconds": 211,
+          "durationSource": "https://open.spotify.com/track/5VYKhRCS63fNY590BWzlUk",
+          "review": "source-checked"
+        },
+        {
+          "title": "Unutursam",
+          "artist": "Ayyuka",
+          "bpm": 91,
+          "id": "73VQtSwdThfBktl0pbKaZy",
+          "source": "https://getsongbpm.com/album/ayyuka/JWBRy",
+          "tempoSources": [
+            "https://getsongbpm.com/album/ayyuka/JWBRy",
+            "https://chordify.net/nl/chords/ayyuka-songs/unutursam-chords"
+          ],
+          "durationSeconds": 258,
+          "durationSource": "https://open.spotify.com/track/73VQtSwdThfBktl0pbKaZy",
+          "review": "source-checked"
+        },
+        {
+          "title": "Sattava",
+          "artist": "islandman",
+          "bpm": 90,
+          "id": "1q06SPCUVQ5pxTwMwldBtn",
+          "source": "https://songbpm.com/@islandman/sattava-V_69v_WzfF",
+          "tempoSources": [
+            "https://songbpm.com/@islandman/sattava-V_69v_WzfF"
+          ],
+          "durationSeconds": 285,
+          "durationSource": "https://open.spotify.com/track/1q06SPCUVQ5pxTwMwldBtn",
+          "review": "source-checked"
+        },
+        {
+          "title": "Radio Pirata - Cosmic Metal Mother Mix",
+          "artist": "Baba Zula, Cosmic Metal Mother",
+          "bpm": 180,
+          "id": "21K6alKEHbmCR1ckXBvB6w",
+          "source": "https://songbpm.com/@baba-zula/radio-pirata-cosmic-metal-mother-mix-ki4eh",
+          "tempoSources": [
+            "https://songbpm.com/@baba-zula/radio-pirata-cosmic-metal-mother-mix-ki4eh"
+          ],
+          "durationSeconds": 403,
+          "durationSource": "https://open.spotify.com/track/21K6alKEHbmCR1ckXBvB6w",
+          "review": "source-checked"
+        },
+        {
+          "title": "Yorgunum Kaptan",
+          "artist": "islandman, Cem Karaca",
+          "bpm": 91,
+          "id": "4jSLy6yaQLomhIpcpxCryu",
+          "source": "https://songbpm.com/@islandman/yorgunum-kaptan-gH1-bG_SFS",
+          "tempoSources": [
+            "https://songbpm.com/@islandman/yorgunum-kaptan-gH1-bG_SFS"
+          ],
+          "durationSeconds": 268,
+          "durationSource": "https://open.spotify.com/track/4jSLy6yaQLomhIpcpxCryu",
+          "review": "source-checked"
+        },
+        {
+          "title": "Temptation",
+          "artist": "Baba Zula",
+          "bpm": 90,
+          "id": "1O48AB9aDHxkBW1NyU021z",
+          "source": "https://songbpm.com/@baba-zula/temptation-Kxj0sifQoX",
+          "tempoSources": [
+            "https://songbpm.com/@baba-zula/temptation-Kxj0sifQoX"
+          ],
+          "durationSeconds": 270,
+          "durationSource": "https://open.spotify.com/track/1O48AB9aDHxkBW1NyU021z",
+          "review": "source-checked"
+        },
+        {
+          "title": "Ser Ver Sır Ver - Dub Mix",
+          "artist": "Baba Zula, Mad Professor",
+          "bpm": 90,
+          "id": "14FH1QZlHbQRz2jfetmvTR",
+          "source": "https://songbpm.com/@baba-zula/your-secrets-sacrifice-yourself---dub-mix",
+          "tempoSources": [
+            "https://songbpm.com/@baba-zula/your-secrets-sacrifice-yourself---dub-mix"
+          ],
+          "durationSeconds": 371,
+          "durationSource": "https://open.spotify.com/track/14FH1QZlHbQRz2jfetmvTR",
+          "review": "source-checked"
+        }
+      ]
     }
   ]
 }
