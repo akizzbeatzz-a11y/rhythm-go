@@ -1,0 +1,36 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import vm from 'node:vm';
+const root=new URL('../',import.meta.url);
+const html=fs.readFileSync(new URL('index.html',root),'utf8');
+const catalog=JSON.parse(fs.readFileSync(new URL('catalog.json',root)));
+const register=JSON.parse(fs.readFileSync(new URL('spotify-playlists.json',root)));
+const inline=html.match(/<script>([\s\S]*?)<\/script>/)[1];
+new vm.Script(inline);
+new vm.Script(fs.readFileSync(new URL('app-features.js',root),'utf8'));
+const valid=inline.slice(inline.indexOf('function valid('),inline.indexOf('function matches('));
+const matches=inline.slice(inline.indexOf('function matches('),inline.indexOf('function accepted('));
+const accepted=inline.slice(inline.indexOf('function accepted('),inline.indexOf('function collectionView('));
+const current=inline.match(/function currentCopy\(c\)\{[^\n]+/)[0];
+const make=inline.slice(inline.indexOf('async function make('));
+const context=vm.createContext({URL,Number,console});
+vm.runInContext(valid+matches+accepted+current+make,context);
+for(const entry of register.collections){
+ const c=catalog.collections.find(c=>c.id===entry.id);
+ assert.deepEqual(c.tracks.map(t=>t.id),entry.trackIds);
+ context.collection=c;
+ assert.equal(vm.runInContext('accepted(collection).length',context),entry.trackIds.length);
+ assert.equal(vm.runInContext('currentCopy(collection)',context),c.spotifyUrl.split('?')[0]);
+ const result=await vm.runInContext('make({...collection,name:"renamed",description:"changed",tracks:[]},{},{})',context);
+ assert.equal(result,c.spotifyUrl.split('?')[0]);
+}
+context.collection={tracks:[{id:'A'.repeat(22),source:'https://example.com',bpm:null}],range:'169–173',spotifyPlaylistId:'B'.repeat(22)};
+assert.equal(vm.runInContext('accepted(collection).length',context),1,'Unchecked Spotify additions must remain visible');
+const result=await vm.runInContext('make({tracks:[],range:"169–173"},{}, {})',context);
+assert.equal(result,null,'Unpublished drafts must not create copies');
+assert(!inline.includes("api('/me/playlists','POST'"),'Listen must not create Spotify copies');
+assert(!inline.includes('if(copy?.version===version)'),'Stale local signatures must not override official IDs');
+assert(html.includes("'185–190':'92.5–95'"));
+assert.equal(new Set(register.collections.map(c=>c.spotifyPlaylistId)).size,register.collections.length);
+assert.equal(new Set(catalog.collections.map(c=>c.id)).size,catalog.collections.length);
+console.log(`Verified ${register.collections.length} permanent playlists, exact track order/counts, unchecked additions, renamed selections, no copy creation and JavaScript syntax.`);

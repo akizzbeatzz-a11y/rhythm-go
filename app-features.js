@@ -1,5 +1,5 @@
 /* Small, on-demand features. No background Spotify polling or new framework. */
-const APP_BUILD='2026-12-16.5';
+const APP_BUILD='2026-12-19.1';
 function el(tag,text,className){const x=document.createElement(tag);if(text!==undefined)x.textContent=text;if(className)x.className=className;return x}
 function externalLink(label,url){const a=el('a',label);a.href=url;a.target='_blank';a.rel='noopener';return a}
 function safeHttps(url){try{const u=new URL(url);return u.protocol==='https:'?u.href:null}catch{return null}}
@@ -32,7 +32,7 @@ async function openArtist(name,track){const request=++artistRequest;$('#artistDe
 }
 const detailTools=el('div',undefined,'sync-tools'),syncButton=button('Sync Spotify additions',()=>syncSpotifyFinds(detailCollection)),syncStatus=el('p');syncButton.id='syncSpotify';syncStatus.id='syncStatus';syncStatus.setAttribute('role','status');detailTools.append(syncButton,syncStatus);$('.listen-bar').after(detailTools);const personalFinds=el('section');personalFinds.id='personalFinds';$('#detailTracks').after(personalFinds);
 let accountPromise=null;function spotifyAccount(){if(!authReady)return Promise.reject(Error('Connect Spotify first.'));return accountPromise||(accountPromise=api('/me').then(me=>{if(!me.id)throw Error('Spotify account unavailable.');return me.id}).catch(e=>{accountPromise=null;throw e}))}
-function personalCopy(c){return valid(playlistCopies[copyKey(c)]?.url)||valid(links[copyKey(c)])||currentCopy(c)}
+function personalCopy(c){return currentCopy(c)||valid(playlistCopies[copyKey(c)]?.url)||valid(links[copyKey(c)])}
 let syncRunning=false;
 function showFinds(c,items){if(!detailCollection||copyKey(detailCollection)!==copyKey(c))return;items=items?.filter(t=>!accepted(c).some(known=>known.id===t.id));personalFinds.replaceChildren();if(!items?.length)return;personalFinds.append(el('h3','Your Spotify finds'),el('p','Personal additions on this device. Tempo has not been checked; these are kept outside the cadence selection.','finds-note'));
  for(const t of items){const row=el('div',undefined,'personal-find'),byline=el('div');row.append(el('strong',t.title));artistButtons(byline,t);row.append(byline,el('small','Tempo not checked'),externalLink('Open track on Spotify ↗','https://open.spotify.com/track/'+t.id));personalFinds.append(row)}
